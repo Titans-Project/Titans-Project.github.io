@@ -697,7 +697,7 @@
             },
             {
               "name": "Akazamzarak's Spare Hat",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Chapeau de rechange d'Akazamzarak",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helmet_120.jpg",
               "wowhead": "item=147838"
@@ -984,7 +984,7 @@
             },
             {
               "name": "Bloodmane Charm",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Charme crin-de-sang",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/ability_druid_disembowel.jpg",
               "wowhead": "item=113096"
@@ -998,7 +998,7 @@
             },
             {
               "name": "Blue Crashin' Thrashin' Racer Controller",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Commande du Cogn'Baff de course bleu",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_gizmo_goblingtonkcontroller.jpg",
               "wowhead": "item=54343"
@@ -1236,42 +1236,42 @@
             },
             {
               "name": "Crashin' Thrashin' Cannon Controller",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Commande de Cogn'Baff à canon",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/ability_ironmaidens_bombardment.jpg",
               "wowhead": "item=108633"
             },
             {
               "name": "Crashin' Thrashin' Flamer Controller",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Commande de Cogn'Baff lance-flammes",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/ability_ironmaidens_deployturret.jpg",
               "wowhead": "item=108632"
             },
             {
               "name": "Crashin' Thrashin' Flyer Controller",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Commande du Cogn'Baff volant",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_enggizmos_20.jpg",
               "wowhead": "item=104318"
             },
             {
               "name": "Crashin' Thrashin' Killdozer Controller",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Commande de Cogn'Baff excavatueur",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/achievement_boss_ironjuggernaut.jpg",
               "wowhead": "item=108635"
             },
             {
               "name": "Crashin' Thrashin' Mortar Controller",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Commande de Cogn'Baff mortier",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/ability_ironmaidens_incindiarydevice.jpg",
               "wowhead": "item=108634"
             },
             {
               "name": "Crashin' Thrashin' Racer Controller",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Commande du Cogn'Baff de course",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_gizmo_goblingtonkcontroller.jpg",
               "wowhead": "item=37710"
@@ -1285,14 +1285,14 @@
             },
             {
               "name": "Crashin' Thrashin' Roller Controller",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Commande de Cogn'Baff compresseur",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/ability_garrosh_siege_engine.jpg",
               "wowhead": "item=108631"
             },
             {
               "name": "Crashin' Thrashin' Shredder Controller",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Commande du Cogn'Baff déchiqueteur",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/ability_mount_shreddermount.jpg",
               "wowhead": "item=116763"
@@ -1418,7 +1418,7 @@
             },
             {
               "name": "Darkmoon Gazer",
-              "status": "untested",
+              "status": "partial",
               "name_fr": "Contemplateur de Sombrelune",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_darkmoon_eye.jpg",
               "wowhead": "item=122121"
@@ -1439,7 +1439,7 @@
             },
             {
               "name": "Darkmoon Tonk Controller",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Commande de chariotte de Sombrelune",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_gizmo_goblingtonkcontroller.jpg",
               "wowhead": "item=122122"
@@ -1481,7 +1481,7 @@
             },
             {
               "name": "Death's Door Charm",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Charme de la porte de la mort",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_crystallized_water.jpg",
               "wowhead": "item=129149"
@@ -1775,7 +1775,7 @@
             },
             {
               "name": "Farwater Conch",
-              "status": "untested",
+              "status": "partial",
               "name_fr": "Conque de Guette-Loin",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_coin_14.jpg",
               "wowhead": "item=86581"
@@ -1824,7 +1824,7 @@
             },
             {
               "name": "Flaming Hoop",
-              "status": "untested",
+              "status": "partial",
               "name_fr": "Cerceau enflammé",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_leatherworking_70_flaminghoop.jpg",
               "wowhead": "item=129961"
@@ -1880,7 +1880,7 @@
             },
             {
               "name": "Foxicopter Controller",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Commande d'héligoupil",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_gizmo_goblingtonkcontroller.jpg",
               "wowhead": "item=88802"
@@ -1943,7 +1943,7 @@
             },
             {
               "name": "Ghostly Iron Buccaneer's Hat",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Chapeau de boucanier de Fer fantomatique",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helmet_66.jpg",
               "wowhead": "item=127659"
@@ -2104,14 +2104,14 @@
             },
             {
               "name": "Hearthstation",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Console Hearthstone",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_gobstationx.jpg",
-              "wowhead": "item=151343"
+              "wowhead": "item=151344"
             },
             {
               "name": "Hearthstation",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Console Hearthstone",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_gnomefundo86.jpg",
               "wowhead": "item=151343"
@@ -2265,7 +2265,7 @@
             },
             {
               "name": "Iron Buccaneer's Hat",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Chapeau de boucanier de Fer",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helmet_66.jpg",
               "wowhead": "item=118244"
@@ -2566,7 +2566,7 @@
             },
             {
               "name": "Micro-Artillery Controller",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Contrôleur de micro-artillerie",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/spell_fire_felpyroblast.jpg",
               "wowhead": "item=153126"
@@ -2580,7 +2580,7 @@
             },
             {
               "name": "MiniZep Controller",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Contrôles de minizep",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_gizmo_goblingtonkcontroller.jpg",
               "wowhead": "item=46709"
@@ -2671,7 +2671,7 @@
             },
             {
               "name": "Mushroom Chair",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Chaise champignon",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_mushroom_05.jpg",
               "wowhead": "item=70161"
@@ -2699,7 +2699,7 @@
             },
             {
               "name": "Mystical Frosh Hat",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Chapeau de bizut mystique",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helm_cloth_witchhat_b_01.jpg",
               "wowhead": "item=138873"
@@ -2727,7 +2727,7 @@
             },
             {
               "name": "Never Ending Toy Chest",
-              "status": "untested",
+              "status": "partial",
               "name_fr": "Coffre à jouets sans fin",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/garrison_bronzechest.jpg",
               "wowhead": "item=130209"
@@ -2741,7 +2741,7 @@
             },
             {
               "name": "Noble's Eternal Elementium Signet",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Chevalière noble éternelle en élémentium",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_72.jpg",
               "wowhead": "item=134004"
@@ -2951,7 +2951,7 @@
             },
             {
               "name": "Power Converter",
-              "status": "untested",
+              "status": "broken",
               "name_fr": "Convertisseur de puissance",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_battery_02.jpg",
               "wowhead": "item=30690"
@@ -3049,7 +3049,7 @@
             },
             {
               "name": "Rime of the Time-Lost Mariner",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Complainte du marin au temps figé",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/spell_warlock_soulburn.jpg",
               "wowhead": "item=104294"
@@ -3385,7 +3385,7 @@
             },
             {
               "name": "Stackable Stag",
-              "status": "untested",
+              "status": "broken",
               "name_fr": "Cerf empilable",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/trade_archaeology_antleredcloakclasp.jpg",
               "wowhead": "item=91904"
@@ -3861,7 +3861,7 @@
             },
             {
               "name": "Vixx's Chest of Tricks",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Coffre à malice de Vixx",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_treasurechest05d.jpg",
               "wowhead": "item=152982"

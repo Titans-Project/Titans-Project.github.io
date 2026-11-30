@@ -11,34 +11,40 @@
               "name": "Artifacts",
               "status": "working",
               "name_fr": "Armes prodigieuses",
+              "name_zh": "神器",
               "icon": "images/systemes/inv_artifact_xp05.jpg"
             },
             {
               "name": "Mythic+ (with the weekly chest)",
               "status": "working",
               "name_fr": "Mythique+ (avec le coffre hebdomadaire)",
+              "name_zh": "史诗钥石地下城（含每周宝箱）",
               "icon": "images/systemes/inv_relics_hourglass.jpg"
             },
             {
               "name": "Timewalking",
               "status": "working",
               "name_fr": "Marcheurs du temps",
+              "name_zh": "时光漫游",
               "icon": "images/systemes/spell_holy_borrowedtime.jpg"
             },
             {
               "name": "Dungeon and Raid Finder",
               "status": "working",
               "name_fr": "Recherche de groupe (donjons et raids)",
+              "name_zh": "地下城和团队副本查找器",
               "icon": "images/systemes/inv_misc_groupneedmore.jpg"
             },
             {
               "name": "Adventure Guide",
               "status": "working",
               "name_fr": "Guide de l’aventurier",
+              "name_zh": "冒险指南",
               "icon": "images/systemes/inv_misc_book_07.jpg"
             },
             {
               "name": "Transmogrification",
+              "name_zh": "幻化",
               "status": "working",
               "icon": "images/systemes/inv_arcane_orb.jpg"
             },
@@ -46,77 +52,90 @@
               "name": "Pet battles",
               "status": "working",
               "name_fr": "Combats de mascottes",
+              "name_zh": "宠物对战",
               "icon": "images/systemes/inv_pet_battlepettraining.jpg"
             },
             {
               "name": "Reputations",
               "status": "working",
               "name_fr": "Réputations",
+              "name_zh": "声望",
               "icon": "images/systemes/achievement_reputation_01.jpg"
             },
             {
               "name": "Guilds",
               "status": "working",
               "name_fr": "Guildes",
+              "name_zh": "公会",
               "icon": "images/systemes/inv_shirt_guildtabard_01.jpg"
             },
             {
               "name": "Auction house",
               "status": "working",
               "name_fr": "Hôtel des ventes",
+              "name_zh": "拍卖行",
               "icon": "images/systemes/inv_misc_coin_02.jpg"
             },
             {
               "name": "Mail",
               "status": "working",
               "name_fr": "Courrier",
+              "name_zh": "邮件",
               "icon": "images/systemes/inv_letter_15.jpg"
             },
             {
               "name": "Calendar",
               "status": "working",
               "name_fr": "Calendrier",
+              "name_zh": "日历",
               "icon": "images/systemes/inv_misc_pocketwatch_01.jpg"
             },
             {
               "name": "Battlegrounds and arenas",
               "status": "working",
               "name_fr": "Champs de bataille et arènes",
+              "name_zh": "战场与竞技场",
               "icon": "images/systemes/achievement_arena_3v3_7.jpg"
             },
             {
               "name": "Honor levels, prestige and PvP talents",
               "status": "working",
               "name_fr": "Niveaux d’honneur, prestige et talents d’honneur",
+              "name_zh": "荣誉等级、威望与 PvP 天赋",
               "icon": "images/systemes/ability_pvp_gladiatormedallion.jpg"
             },
             {
               "name": "PvP seasons",
               "status": "progress",
               "name_fr": "Saisons JcJ",
+              "name_zh": "PvP 赛季",
               "icon": "images/systemes/achievement_featsofstrength_gladiator_10.jpg"
             },
             {
               "name": "World Quests",
               "status": "working",
               "name_fr": "Expéditions",
+              "name_zh": "世界任务",
               "icon": "images/systemes/inv_misc_map08.jpg"
             },
             {
               "name": "Template characters",
               "name_fr": "Personnages modèles",
+              "name_zh": "模板角色",
               "status": "working",
               "icon": "images/systemes/achievement_level_110.jpg"
             },
             {
               "name": "Character boost",
               "name_fr": "Sésame",
+              "name_zh": "角色提升",
               "status": "working",
               "icon": "images/systemes/ui_promotion_characterboost.jpg"
             },
             {
               "name": "Class trial",
               "name_fr": "Essai de classe",
+              "name_zh": "职业试玩",
               "status": "broken",
               "also": "progress",
               "icon": "images/systemes/achievement_level_100.jpg"
@@ -125,6 +144,7 @@
         }
       ],
       "title_fr": "Systèmes",
+      "title_zh": "系统",
       "icon": "images/sections/inv_misc_gear_01.jpg",
       "era": "general"
     },
@@ -138,6 +158,7 @@
               "name": "Starting zones",
               "status": "working",
               "name_fr": "Zones de départ",
+              "name_zh": "新手区域",
               "icon": "images/systemes/inv_misc_map_01.jpg"
             }
           ]
@@ -145,35 +166,41 @@
         {
           "title": "Allied races",
           "title_fr": "Races alliées",
+          "title_zh": "同盟种族",
           "items": [
             {
               "name": "Void Elf",
               "status": "untested",
               "name_fr": "Elfe du Vide",
+              "name_zh": "虚空精灵",
               "icon": "images/races/voidelf.png"
             },
             {
               "name": "Lightforged Draenei",
               "status": "untested",
               "name_fr": "Draeneï sancteforgé",
+              "name_zh": "光铸德莱尼",
               "icon": "images/races/lightforged.png"
             },
             {
               "name": "Highmountain Tauren",
               "status": "untested",
               "name_fr": "Tauren de Haut-Roc",
+              "name_zh": "至高岭牛头人",
               "icon": "images/races/highmountain.png"
             },
             {
               "name": "Nightborne",
               "status": "untested",
               "name_fr": "Sacrenuit",
+              "name_zh": "夜之子",
               "icon": "images/races/nightborne.png"
             }
           ]
         }
       ],
       "title_fr": "Montée en niveau",
+      "title_zh": "升级",
       "icon": "images/systemes/achievement_level_110.jpg",
       "era": "general"
     },
@@ -187,6 +214,7 @@
               "name": "Class spells and talents",
               "status": "working",
               "name_fr": "Sorts et talents de classe",
+              "name_zh": "职业法术与天赋",
               "icon": "images/classes/inv_misc_book_09.jpg"
             }
           ]
@@ -194,10 +222,12 @@
         {
           "title": "Introductions",
           "title_fr": "Introductions",
+          "title_zh": "介绍",
           "items": [
             {
               "name": "Monk introduction",
               "name_fr": "Introduction du moine",
+              "name_zh": "武僧职业介绍",
               "status": "untested",
               "icon": "images/classes/classicon_monk.jpg"
             },
@@ -205,18 +235,21 @@
               "name": "Death Knight introduction",
               "status": "working",
               "name_fr": "Introduction du chevalier de la mort",
+              "name_zh": "死亡骑士职业介绍",
               "icon": "images/classes/classicon_deathknight.jpg"
             },
             {
               "name": "Demon Hunter introduction",
               "status": "working",
               "name_fr": "Introduction du chasseur de démons",
+              "name_zh": "恶魔猎手职业介绍",
               "icon": "images/classes/classicon_demonhunter.jpg"
             }
           ]
         }
       ],
       "title_fr": "Classes et introductions",
+      "title_zh": "职业与介绍",
       "icon": "images/classes/inv_misc_book_09.jpg",
       "era": "general"
     },
@@ -230,88 +263,103 @@
               "name": "Lunar Festival",
               "status": "partial",
               "name_fr": "Fête lunaire",
+              "name_zh": "春节",
               "icon": "images/fetes/lunarfestivalstart.jpg"
             },
             {
               "name": "Love is in the Air",
               "status": "partial",
               "name_fr": "De l'amour dans l'air",
+              "name_zh": "情人节",
               "icon": "images/fetes/loveintheairstart.jpg"
             },
             {
               "name": "Noblegarden",
               "status": "partial",
               "name_fr": "Le Jardin des nobles",
+              "name_zh": "复活节",
               "icon": "images/fetes/noblegardenstart.jpg"
             },
             {
               "name": "Children's Week",
               "status": "partial",
               "name_fr": "Semaine des enfants",
+              "name_zh": "儿童周",
               "icon": "images/fetes/childrensweekstart.jpg"
             },
             {
               "name": "Midsummer Fire Festival",
               "status": "partial",
               "name_fr": "Fête du Feu du solstice d'été",
+              "name_zh": "仲夏火焰节",
               "icon": "images/fetes/midsummerstart.jpg"
             },
             {
               "name": "Pirates' Day",
               "status": "partial",
               "name_fr": "Jour des pirates",
+              "name_zh": "海盗日",
               "icon": "images/fetes/piratesday.jpg"
             },
             {
               "name": "Brewfest",
               "status": "partial",
               "name_fr": "Fête des Brasseurs",
+              "name_zh": "美酒节",
               "icon": "images/fetes/brewfeststart.jpg"
             },
             {
               "name": "Harvest Festival",
               "status": "partial",
               "name_fr": "Fête des moissons",
+              "name_zh": "收获节",
               "icon": "images/fetes/harvestfestivalstart.jpg"
             },
             {
               "name": "Hallow's End",
               "status": "working",
               "name_fr": "Sanssaint",
+              "name_zh": "万圣节",
               "icon": "images/fetes/hallowsendstart.jpg"
             },
             {
               "name": "Day of the Dead",
               "status": "partial",
               "name_fr": "Jour des morts",
+              "name_zh": "亡者节",
               "icon": "images/fetes/dayofthedeadstart.jpg"
             },
             {
               "name": "Pilgrim's Bounty",
               "status": "partial",
               "name_fr": "Les Bienfaits du pèlerin",
+              "name_zh": "感恩节",
               "icon": "images/fetes/harvestfestivalstart.jpg"
             },
             {
               "name": "Feast of Winter Veil",
               "status": "working",
               "name_fr": "Voile d'hiver",
+              "name_zh": "冬幕节",
               "icon": "images/fetes/winterveilstart.jpg"
             },
             {
               "name": "Darkmoon Faire",
               "status": "working",
               "name_fr": "Foire de Sombrelune",
+              "name_zh": "暗月马戏团",
               "icon": "images/fetes/darkmoonfaireelwynnstart.jpg"
             },
             {
               "name": "WoW's Anniversary",
               "status": "broken",
               "name_fr": "Anniversaire de WoW",
+              "name_zh": "魔兽世界周年庆",
               "icon": "images/fetes/anniversarystart.jpg"
             }
           ],
-          "title_fr": "Fêtes"
+          "title_fr": "Fêtes",
+          "title_zh": "节日"
         },
         {
           "title": "Micro-holidays",
@@ -320,167 +368,196 @@
               "name": "Auction House Dance Party",
               "status": "working",
               "name_fr": "Fête dansante de l’hôtel des ventes",
+              "name_zh": "拍卖行舞会",
               "icon": "images/fetes/danceday.jpg"
             },
             {
               "name": "Call of the Scarab",
               "status": "working",
               "name_fr": "Appel du Scarabée",
+              "name_zh": "甲虫的召唤",
               "icon": "images/fetes/callofthescarabstart.jpg"
             },
             {
               "name": "Darkmoon Faire Concert",
               "status": "working",
               "name_fr": "Concert de la foire de Sombrelune",
+              "name_zh": "暗月马戏团音乐会",
               "icon": "images/fetes/inv_misc_drum_01.jpg"
             },
             {
               "name": "Glowcap Festival",
               "status": "working",
               "name_fr": "Fête des chapeluisants",
+              "name_zh": "荧光菇节",
               "icon": "images/fetes/glowcapfestival.jpg"
             },
             {
               "name": "Great Gnomeregan Run",
               "status": "working",
               "name_fr": "Le Grand Prix de Gnomeregan",
+              "name_zh": "诺莫瑞根大赛跑",
               "icon": "images/fetes/runningofthegnomesstart.jpg"
             },
             {
               "name": "Hatching of the Hippogryphs",
               "status": "working",
               "name_fr": "Naissance des hippogriffes",
+              "name_zh": "角鹰兽孵化",
               "icon": "images/fetes/hatchingofthehippogryphs.jpg"
             },
             {
               "name": "Kirin Tor Tavern Crawl",
               "status": "working",
               "name_fr": "Tournée des tavernes du Kirin Tor",
+              "name_zh": "肯瑞托酒馆巡游",
               "icon": "images/fetes/taverncrawl.jpg"
             },
             {
               "name": "March of the Tadpoles",
               "status": "working",
               "name_fr": "Marche des têtards",
+              "name_zh": "蝌蚪大游行",
               "icon": "images/fetes/marchofthetadpoles.jpg"
             },
             {
               "name": "Moonkin Festival",
               "status": "working",
               "name_fr": "Fête des Séléniens",
+              "name_zh": "枭兽节",
               "icon": "images/fetes/moonkinfestival.jpg"
             },
             {
               "name": "Spring Balloon Festival",
               "status": "working",
               "name_fr": "Printemps des montgolfières",
+              "name_zh": "春季气球节",
               "icon": "images/fetes/springballoonfestivalstart.jpg"
             },
             {
               "name": "Thousand Boat Bash",
               "status": "working",
               "name_fr": "Embarquement pour les Mille pointes",
+              "name_zh": "千舟狂欢",
               "icon": "images/fetes/thousandboatbashstart.jpg"
             },
             {
               "name": "Trial of Style",
               "status": "working",
               "name_fr": "Épreuve du style",
+              "name_zh": "风格试炼",
               "icon": "images/fetes/transmogpopularityconteststart.jpg"
             },
             {
               "name": "Un'Goro Madness",
               "status": "working",
               "name_fr": "Paléon’Goro",
+              "name_zh": "安戈洛狂热",
               "icon": "images/fetes/ungoromadnessstart.jpg"
             },
             {
               "name": "Volunteer Guard Day",
               "status": "working",
               "name_fr": "Journée des gardes volontaires",
+              "name_zh": "志愿守卫日",
               "icon": "images/fetes/volunteerguardday.jpg"
             }
           ],
-          "title_fr": "Micro-fêtes"
+          "title_fr": "Micro-fêtes",
+          "title_zh": "小型节日"
         }
       ],
       "title_fr": "Fêtes et micro-fêtes",
+      "title_zh": "节日与小型节日",
       "icon": "images/fetes/winterveilstart.jpg",
       "era": "general"
     },
     {
       "title": "Professions",
       "title_fr": "Métiers",
+      "title_zh": "专业技能",
       "icon": "https://wow.zamimg.com/images/wow/icons/large/trade_blacksmithing.jpg",
       "groups": [
         {
           "title": "Primary professions",
           "title_fr": "Métiers principaux",
+          "title_zh": "主要专业技能",
           "items": [
             {
               "name": "Alchemy",
               "status": "working",
               "name_fr": "Alchimie",
+              "name_zh": "炼金术",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/trade_alchemy.jpg"
             },
             {
               "name": "Blacksmithing",
               "status": "working",
               "name_fr": "Forge",
+              "name_zh": "锻造",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/trade_blacksmithing.jpg"
             },
             {
               "name": "Enchanting",
               "status": "working",
               "name_fr": "Enchantement",
+              "name_zh": "附魔",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/trade_engraving.jpg"
             },
             {
               "name": "Engineering",
               "status": "working",
               "name_fr": "Ingénierie",
+              "name_zh": "工程学",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/trade_engineering.jpg"
             },
             {
               "name": "Herbalism",
               "status": "working",
               "name_fr": "Herboristerie",
+              "name_zh": "草药学",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/spell_nature_naturetouchgrow.jpg"
             },
             {
               "name": "Inscription",
               "status": "working",
               "name_fr": "Calligraphie",
+              "name_zh": "铭文",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_inscription_tradeskill01.jpg"
             },
             {
               "name": "Jewelcrafting",
               "status": "working",
               "name_fr": "Joaillerie",
+              "name_zh": "珠宝加工",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_gem_01.jpg"
             },
             {
               "name": "Leatherworking",
               "status": "working",
               "name_fr": "Travail du cuir",
+              "name_zh": "制皮",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_armorkit_17.jpg"
             },
             {
               "name": "Mining",
               "status": "working",
               "name_fr": "Minage",
+              "name_zh": "采矿",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/trade_mining.jpg"
             },
             {
               "name": "Skinning",
               "status": "working",
               "name_fr": "Dépeçage",
+              "name_zh": "剥皮",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_pelt_wolf_01.jpg"
             },
             {
               "name": "Tailoring",
               "status": "working",
               "name_fr": "Couture",
+              "name_zh": "裁缝",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/trade_tailoring.jpg"
             }
           ]
@@ -488,29 +565,34 @@
         {
           "title": "Secondary professions",
           "title_fr": "Métiers secondaires",
+          "title_zh": "次要专业技能",
           "items": [
             {
               "name": "Cooking",
               "status": "untested",
               "name_fr": "Cuisine",
+              "name_zh": "烹饪",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_food_15.jpg"
             },
             {
               "name": "Fishing and the Underlight Angler",
               "status": "untested",
               "name_fr": "Pêche et la Canne à pêche de Lumineau",
+              "name_zh": "钓鱼与幽光垂钓者",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/trade_fishing.jpg"
             },
             {
               "name": "First Aid",
               "status": "untested",
               "name_fr": "Secourisme",
+              "name_zh": "急救",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/spell_holy_sealofsacrifice.jpg"
             },
             {
               "name": "Archaeology",
               "status": "untested",
               "name_fr": "Archéologie",
+              "name_zh": "考古学",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/trade_archaeology.jpg"
             }
           ]
@@ -521,6 +603,7 @@
     {
       "title": "Toys",
       "title_fr": "Jouets",
+      "title_zh": "玩具",
       "optional": true,
       "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_toy_10.jpg",
       "groups": [
@@ -4015,6 +4098,7 @@
               "name": "Brawler's Guild",
               "status": "working",
               "name_fr": "Guilde des Bastonneurs",
+              "name_zh": "搏击俱乐部",
               "icon": "images/autres/inv_tabard_brawlersguildalliance.jpg"
             },
             {
@@ -4022,7 +4106,9 @@
               "status": "untested",
               "note": "Base code in place, untested",
               "name_fr": "Ouverture de l'île du Tonnerre",
+              "name_zh": "雷神岛开放",
               "note_fr": "Code de base en place, non testé",
+              "note_zh": "基础代码已就绪，尚未测试",
               "icon": "images/autres/spell_nature_callstorm.jpg"
             }
           ]
@@ -4030,168 +4116,203 @@
         {
           "title": "Pet battles",
           "title_fr": "Combats de mascottes",
+          "title_zh": "宠物对战",
           "items": [
             {
               "name": "Broken Isles tamers",
               "status": "untested",
               "name_fr": "Dresseurs des Îles Brisées",
+              "name_zh": "破碎群岛训练师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pet_battlepettraining.jpg"
             },
             {
               "name": "Celestial Tournament",
               "status": "untested",
               "name_fr": "Tournoi céleste",
+              "name_zh": "天神锦标赛",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_celestialserpentmount.jpg"
             },
             {
               "name": "Wailing Caverns pet battle dungeon",
               "status": "untested",
               "name_fr": "Cavernes des Lamentations (combats de mascottes)",
+              "name_zh": "哀嚎洞穴宠物对战地下城",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pet_achievement_win10pvp.jpg"
             },
             {
               "name": "Deadmines pet battle dungeon",
               "status": "untested",
               "name_fr": "Mortemines (combats de mascottes)",
+              "name_zh": "死亡矿井宠物对战地下城",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pet_achievement_win5000pvp.jpg"
             }
           ]
         }
       ],
       "title_fr": "Autres",
+      "title_zh": "其他",
       "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_bag_10.jpg",
       "era": "general"
     },
     {
       "title": "Broken Isles",
       "title_fr": "Îles Brisées",
+      "title_zh": "破碎群岛",
       "icon": "https://wow.zamimg.com/images/wow/icons/large/achievement_zone_brokenshore.jpg",
       "groups": [
         {
           "title": "Legion introduction",
           "title_fr": "Introduction de Legion",
+          "title_zh": "军团再临介绍",
           "items": [
             {
               "name": "Assault on the Broken Shore (scenario)",
               "status": "partial",
-              "name_fr": "Assaut sur le rivage Brisé (scénario)"
+              "name_fr": "Assaut sur le rivage Brisé (scénario)",
+              "name_zh": "突袭破碎海滩（场景战役）"
             },
             {
               "name": "Arrival in Dalaran",
               "status": "working",
-              "name_fr": "Arrivée à Dalaran"
+              "name_fr": "Arrivée à Dalaran",
+              "name_zh": "抵达达拉然"
             }
           ]
         },
         {
           "title": "Zones",
           "title_fr": "Zones",
+          "title_zh": "区域",
           "items": [
             {
               "name": "Azsuna",
               "status": "untested",
               "name_fr": "Azsuna",
+              "name_zh": "阿苏纳",
               "detail": "Zone story",
-              "detail_fr": "Histoire de la zone"
+              "detail_fr": "Histoire de la zone",
+              "detail_zh": "区域剧情"
             },
             {
               "name": "Val'sharah",
               "status": "untested",
               "name_fr": "Val’sharah",
+              "name_zh": "瓦尔莎拉",
               "detail": "Zone story",
-              "detail_fr": "Histoire de la zone"
+              "detail_fr": "Histoire de la zone",
+              "detail_zh": "区域剧情"
             },
             {
               "name": "Highmountain",
               "status": "untested",
               "name_fr": "Haut-Roc",
+              "name_zh": "至高岭",
               "detail": "Zone story",
-              "detail_fr": "Histoire de la zone"
+              "detail_fr": "Histoire de la zone",
+              "detail_zh": "区域剧情"
             },
             {
               "name": "Stormheim",
               "status": "untested",
               "name_fr": "Tornheim",
+              "name_zh": "风暴峡湾",
               "detail": "Zone story",
-              "detail_fr": "Histoire de la zone"
+              "detail_fr": "Histoire de la zone",
+              "detail_zh": "区域剧情"
             },
             {
               "name": "Suramar",
               "status": "untested",
               "name_fr": "Suramar",
+              "name_zh": "苏拉玛",
               "detail": "Zone story",
-              "detail_fr": "Histoire de la zone"
+              "detail_fr": "Histoire de la zone",
+              "detail_zh": "区域剧情"
             },
             {
               "name": "Broken Shore",
               "status": "untested",
               "name_fr": "Rivage Brisé",
+              "name_zh": "破碎海滩",
               "detail": "Breach of the Broken Shore (7.2)",
-              "detail_fr": "Percée sur le rivage Brisé (7.2)"
+              "detail_fr": "Percée sur le rivage Brisé (7.2)",
+              "detail_zh": "破碎海滩的裂口（7.2）"
             }
           ]
         },
         {
           "title": "Suramar",
           "title_fr": "Suramar",
+          "title_zh": "苏拉玛",
           "items": [
             {
               "name": "Nightfallen campaign",
               "status": "untested",
-              "name_fr": "Campagne des Souffrenuit"
+              "name_fr": "Campagne des Souffrenuit",
+              "name_zh": "夜落精灵战役"
             },
             {
               "name": "Insurrection (7.1)",
               "status": "untested",
-              "name_fr": "Insurrection (7.1)"
+              "name_fr": "Insurrection (7.1)",
+              "name_zh": "起义（7.1）"
             },
             {
               "name": "Suramar City: disguises and guards",
               "status": "untested",
-              "name_fr": "Ville de Suramar : déguisements et gardes"
+              "name_fr": "Ville de Suramar : déguisements et gardes",
+              "name_zh": "苏拉玛城：伪装与守卫"
             },
             {
               "name": "Ancient mana and leylines",
               "status": "untested",
-              "name_fr": "Mana ancien et lignes telluriques"
+              "name_fr": "Mana ancien et lignes telluriques",
+              "name_zh": "远古魔力与魔力线"
             },
             {
               "name": "Shal'Aran and the Nightfallen reputation",
               "status": "untested",
-              "name_fr": "Shal'Aran et la réputation des Souffrenuit"
+              "name_fr": "Shal'Aran et la réputation des Souffrenuit",
+              "name_zh": "沙拉兰与夜落精灵声望"
             }
           ]
         },
         {
           "title": "World quests",
           "title_fr": "Expéditions",
+          "title_zh": "世界任务",
           "items": [
             {
               "name": "Emissaries",
               "status": "working",
-              "name_fr": "Émissaires"
+              "name_fr": "Émissaires",
+              "name_zh": "使者"
             }
           ]
         },
         {
           "title": "Flying",
           "title_fr": "Vol",
+          "title_zh": "飞行",
           "items": [
             {
               "name": "Broken Isles Pathfinder, Part One",
               "status": "untested",
-              "name_fr": "Explorateur des Îles Brisées, premier volet"
+              "name_fr": "Explorateur des Îles Brisées, premier volet",
+              "name_zh": "破碎群岛探路者（第一部分）"
             },
             {
               "name": "Broken Isles Pathfinder, Part Two",
               "status": "untested",
-              "name_fr": "Explorateur des Îles Brisées, second volet"
+              "name_fr": "Explorateur des Îles Brisées, second volet",
+              "name_zh": "破碎群岛探路者（第二部分）"
             }
           ]
         },
         {
           "title": "Mage Tower challenges",
           "title_fr": "Défis de la Tour des mages",
+          "title_zh": "法师塔挑战",
           "items": [
             {
               "name": "An Impossible Foe",
@@ -4243,11 +4364,14 @@
               "name": "Class hall systems",
               "status": "progress",
               "name_fr": "Systèmes des domaines de classe",
+              "name_zh": "职业大厅系统",
               "note": "Artifact forge, appearances, missions and champions",
-              "note_fr": "Forge d'arme prodigieuse, apparences, missions et champions"
+              "note_fr": "Forge d'arme prodigieuse, apparences, missions et champions",
+              "note_zh": "神器熔炉、外观、任务和勇士"
             }
           ],
-          "title_fr": "Systèmes des domaines"
+          "title_fr": "Systèmes des domaines",
+          "title_zh": "职业大厅系统"
         },
         {
           "title": "Class hall campaigns",
@@ -4256,10 +4380,12 @@
               "name": "Warrior",
               "status": "untested",
               "name_fr": "Guerrier",
+              "name_zh": "战士",
               "icon": "images/classes/classicon_warrior.jpg"
             },
             {
               "name": "Paladin",
+              "name_zh": "圣骑士",
               "status": "untested",
               "icon": "images/classes/classicon_paladin.jpg"
             },
@@ -4267,28 +4393,33 @@
               "name": "Hunter",
               "status": "untested",
               "name_fr": "Chasseur",
+              "name_zh": "猎人",
               "icon": "images/classes/classicon_hunter.jpg"
             },
             {
               "name": "Rogue",
               "status": "untested",
               "name_fr": "Voleur",
+              "name_zh": "潜行者",
               "icon": "images/classes/classicon_rogue.jpg"
             },
             {
               "name": "Priest",
               "status": "untested",
               "name_fr": "Prêtre",
+              "name_zh": "牧师",
               "icon": "images/classes/classicon_priest.jpg"
             },
             {
               "name": "Shaman",
               "status": "untested",
               "name_fr": "Chaman",
+              "name_zh": "萨满祭司",
               "icon": "images/classes/classicon_shaman.jpg"
             },
             {
               "name": "Mage",
+              "name_zh": "法师",
               "status": "untested",
               "icon": "images/classes/classicon_mage.jpg"
             },
@@ -4296,34 +4427,40 @@
               "name": "Warlock",
               "status": "untested",
               "name_fr": "Démoniste",
+              "name_zh": "术士",
               "icon": "images/classes/classicon_warlock.jpg"
             },
             {
               "name": "Monk",
               "status": "untested",
               "name_fr": "Moine",
+              "name_zh": "武僧",
               "icon": "images/classes/classicon_monk.jpg"
             },
             {
               "name": "Druid",
               "status": "untested",
               "name_fr": "Druide",
+              "name_zh": "德鲁伊",
               "icon": "images/classes/classicon_druid.jpg"
             },
             {
               "name": "Death Knight",
               "status": "untested",
               "name_fr": "Chevalier de la mort",
+              "name_zh": "死亡骑士",
               "icon": "images/classes/classicon_deathknight.jpg"
             },
             {
               "name": "Demon Hunter",
               "status": "untested",
               "name_fr": "Chasseur de démons",
+              "name_zh": "恶魔猎手",
               "icon": "images/classes/classicon_demonhunter.jpg"
             }
           ],
-          "title_fr": "Campagnes de domaine"
+          "title_fr": "Campagnes de domaine",
+          "title_zh": "职业大厅战役"
         },
         {
           "title": "Artifact weapon quests",
@@ -4335,7 +4472,9 @@
               "status": "untested",
               "name_fr": "Strom’kar, le Brise-Guerre",
               "detail_fr": "Armes",
+              "detail_zh": "武器",
               "group_fr": "Guerrier",
+              "group_zh": "战士",
               "icon": "images/armes/inv_sword_2h_artifactarathor_d_01.jpg"
             },
             {
@@ -4345,31 +4484,39 @@
               "status": "untested",
               "name_fr": "Épées de guerre des Valarjar",
               "detail_fr": "Fureur",
+              "detail_zh": "狂怒",
               "group_fr": "Guerrier",
+              "group_zh": "战士",
               "icon": "images/armes/inv_sword_1h_artifactvigfus_d_01.jpg"
             },
             {
               "name": "Scale of the Earth-Warder",
               "group": "Warrior",
               "detail": "Protection",
+              "detail_zh": "防护",
               "status": "untested",
               "name_fr": "Écaille du Gardeterre",
               "group_fr": "Guerrier",
+              "group_zh": "战士",
               "icon": "images/armes/inv_shield_1h_artifactmagnar_d_01.jpg"
             },
             {
               "name": "The Silver Hand",
               "group": "Paladin",
+              "group_zh": "圣骑士",
               "detail": "Holy",
               "status": "untested",
               "name_fr": "Main-d’Argent",
               "detail_fr": "Sacré",
+              "detail_zh": "神圣",
               "icon": "images/armes/inv_mace_2h_artifactsilverhand_d_01.jpg"
             },
             {
               "name": "Truthguard",
               "group": "Paladin",
+              "group_zh": "圣骑士",
               "detail": "Protection",
+              "detail_zh": "防护",
               "status": "untested",
               "name_fr": "Garde-Vérité",
               "icon": "images/armes/inv_shield_1h_artifactnorgannon_d_01.jpg"
@@ -4377,10 +4524,13 @@
             {
               "name": "Ashbringer",
               "group": "Paladin",
+              "group_zh": "圣骑士",
               "detail": "Retribution",
               "status": "untested",
               "name_fr": "Porte-Cendres",
+              "name_zh": "灰烬使者",
               "detail_fr": "Vindicte",
+              "detail_zh": "惩戒",
               "icon": "images/armes/inv_sword_2h_artifactashbringer_d_01.jpg"
             },
             {
@@ -4390,7 +4540,9 @@
               "status": "untested",
               "name_fr": "Choc des Titans",
               "detail_fr": "Maîtrise des bêtes",
+              "detail_zh": "野兽控制",
               "group_fr": "Chasseur",
+              "group_zh": "猎人",
               "icon": "images/armes/inv_firearm_2h_artifactlegion_d_01.jpg"
             },
             {
@@ -4400,7 +4552,9 @@
               "status": "untested",
               "name_fr": "Thas’dorah, héritage des Coursevent",
               "detail_fr": "Précision",
+              "detail_zh": "射击",
               "group_fr": "Chasseur",
+              "group_zh": "猎人",
               "icon": "images/armes/inv_bow_1h_artifactwindrunner_d_02.jpg"
             },
             {
@@ -4410,7 +4564,9 @@
               "status": "untested",
               "name_fr": "Griffe-Serre",
               "detail_fr": "Survie",
+              "detail_zh": "生存",
               "group_fr": "Chasseur",
+              "group_zh": "猎人",
               "icon": "images/armes/inv_polearm_2h_artifacteagle_d_01.jpg"
             },
             {
@@ -4420,7 +4576,9 @@
               "status": "untested",
               "name_fr": "Les Régicides",
               "detail_fr": "Assassinat",
+              "detail_zh": "奇袭",
               "group_fr": "Voleur",
+              "group_zh": "潜行者",
               "icon": "images/armes/inv_knife_1h_artifactgarona_d_01.jpg"
             },
             {
@@ -4430,7 +4588,9 @@
               "status": "untested",
               "name_fr": "Les lames d’effroi",
               "detail_fr": "Hors-la-loi",
+              "detail_zh": "狂徒",
               "group_fr": "Voleur",
+              "group_zh": "潜行者",
               "icon": "images/armes/inv_sword_1h_artifactskywall_d_01.jpg"
             },
             {
@@ -4440,16 +4600,20 @@
               "status": "untested",
               "name_fr": "Les crocs du Dévoreur",
               "detail_fr": "Finesse",
+              "detail_zh": "敏锐",
               "group_fr": "Voleur",
+              "group_zh": "潜行者",
               "icon": "images/armes/inv_knife_1h_artifactfangs_d_01.jpg"
             },
             {
               "name": "Light's Wrath",
               "group": "Priest",
               "detail": "Discipline",
+              "detail_zh": "戒律",
               "status": "untested",
               "name_fr": "Courroux-de-Lumière",
               "group_fr": "Prêtre",
+              "group_zh": "牧师",
               "icon": "images/armes/inv_staff_2h_artifacttome_d_01.jpg"
             },
             {
@@ -4459,7 +4623,9 @@
               "status": "untested",
               "name_fr": "T’uure, guide des naaru",
               "detail_fr": "Sacré",
+              "detail_zh": "神圣",
               "group_fr": "Prêtre",
+              "group_zh": "牧师",
               "icon": "images/armes/inv_mace_1h_artifactheartofkure_d_01.jpg"
             },
             {
@@ -4469,7 +4635,9 @@
               "status": "untested",
               "name_fr": "Xal’atath, lame de l’Empire noir",
               "detail_fr": "Ombre",
+              "detail_zh": "暗影",
               "group_fr": "Prêtre",
+              "group_zh": "牧师",
               "icon": "images/armes/inv_knife_1h_artifactcthun_d_01.jpg"
             },
             {
@@ -4479,7 +4647,9 @@
               "status": "untested",
               "name_fr": "Le Poing de Ra Den",
               "detail_fr": "Élémentaire",
+              "detail_zh": "元素",
               "group_fr": "Chaman",
+              "group_zh": "萨满祭司",
               "icon": "images/armes/inv_hand_1h_artifactstormfist_d_01.jpg"
             },
             {
@@ -4488,8 +4658,11 @@
               "detail": "Enhancement",
               "status": "untested",
               "name_fr": "Marteau-du-Destin",
+              "name_zh": "毁灭之锤",
               "detail_fr": "Amélioration",
+              "detail_zh": "增强",
               "group_fr": "Chaman",
+              "group_zh": "萨满祭司",
               "icon": "images/armes/inv_mace_1h_doomhammer.jpg"
             },
             {
@@ -4499,42 +4672,52 @@
               "status": "untested",
               "name_fr": "Sharas’dal, sceptre des marées",
               "detail_fr": "Restauration",
+              "detail_zh": "恢复",
               "group_fr": "Chaman",
+              "group_zh": "萨满祭司",
               "icon": "images/armes/inv_mace_1h_artifactazshara_d_01.jpg"
             },
             {
               "name": "Aluneth",
               "group": "Mage",
+              "group_zh": "法师",
               "detail": "Arcane",
               "status": "untested",
               "detail_fr": "Arcanes",
+              "detail_zh": "奥术",
               "icon": "images/armes/inv_staff_2h_artifactaegwynsstaff_d_01.jpg"
             },
             {
               "name": "Felo'melorn",
               "group": "Mage",
+              "group_zh": "法师",
               "detail": "Fire",
               "status": "untested",
               "name_fr": "Felo’melorn",
               "detail_fr": "Feu",
+              "detail_zh": "火焰",
               "icon": "images/armes/inv_sword_1h_artifactfelomelorn_d_01.jpg"
             },
             {
               "name": "Ebonchill",
               "group": "Mage",
+              "group_zh": "法师",
               "detail": "Frost",
               "status": "untested",
               "name_fr": "Frissébène",
               "detail_fr": "Givre",
+              "detail_zh": "冰霜",
               "icon": "images/armes/inv_staff_2h_artifactantonidas_d_01.jpg"
             },
             {
               "name": "Ulthalesh, the Deadwind Harvester",
               "group": "Warlock",
               "detail": "Affliction",
+              "detail_zh": "痛苦",
               "status": "untested",
               "name_fr": "Ulthalesh, la faux de Deuillevent",
               "group_fr": "Démoniste",
+              "group_zh": "术士",
               "icon": "images/armes/inv_staff_2h_artifactdeadwind_d_01.jpg"
             },
             {
@@ -4544,16 +4727,21 @@
               "status": "untested",
               "name_fr": "Le crâne du Man’ari",
               "detail_fr": "Démonologie",
+              "detail_zh": "恶魔学识",
               "group_fr": "Démoniste",
+              "group_zh": "术士",
               "icon": "images/armes/inv_offhand_1h_artifactskulloferedar_d_01.jpg"
             },
             {
               "name": "Scepter of Sargeras",
               "group": "Warlock",
               "detail": "Destruction",
+              "detail_zh": "毁灭",
               "status": "untested",
               "name_fr": "Sceptre de Sargeras",
+              "name_zh": "萨格拉斯权杖",
               "group_fr": "Démoniste",
+              "group_zh": "术士",
               "icon": "images/armes/inv_staff_2h_artifactsargeras_d_01.jpg"
             },
             {
@@ -4563,7 +4751,9 @@
               "status": "untested",
               "name_fr": "Fu Zan, compagnon de l’explorateur",
               "detail_fr": "Maître brasseur",
+              "detail_zh": "酒仙",
               "group_fr": "Moine",
+              "group_zh": "武僧",
               "icon": "images/armes/inv_staff_2h_artifactmonkeyking_d_01.jpg"
             },
             {
@@ -4573,7 +4763,9 @@
               "status": "untested",
               "name_fr": "Sheilun, bâton des brumes",
               "detail_fr": "Tisse-brume",
+              "detail_zh": "织雾",
               "group_fr": "Moine",
+              "group_zh": "武僧",
               "icon": "images/armes/inv_staff_2h_artifactshaohao_d_01.jpg"
             },
             {
@@ -4583,7 +4775,9 @@
               "status": "untested",
               "name_fr": "Poings des cieux",
               "detail_fr": "Marche-vent",
+              "detail_zh": "踏风",
               "group_fr": "Moine",
+              "group_zh": "武僧",
               "icon": "images/armes/inv_hand_1h_artifactskywall_d_01.jpg"
             },
             {
@@ -4593,9 +4787,12 @@
               "status": "progress",
               "name_fr": "La faux d’Élune",
               "detail_fr": "Équilibre",
+              "detail_zh": "平衡",
               "group_fr": "Druide",
+              "group_zh": "德鲁伊",
               "note": "Introduction quests in progress",
               "note_fr": "Quêtes d'introduction en cours",
+              "note_zh": "介绍任务开发中",
               "icon": "images/armes/inv_staff_2h_artifactelune_d_01.jpg"
             },
             {
@@ -4605,7 +4802,9 @@
               "status": "untested",
               "name_fr": "Les crocs d’Ashamane",
               "detail_fr": "Farouche",
+              "detail_zh": "野性",
               "group_fr": "Druide",
+              "group_zh": "德鲁伊",
               "icon": "images/armes/inv_knife_1h_artifactfrostsaber_d_01.jpg"
             },
             {
@@ -4615,7 +4814,9 @@
               "status": "untested",
               "name_fr": "Les griffes d’Ursoc",
               "detail_fr": "Gardien",
+              "detail_zh": "守护",
               "group_fr": "Druide",
+              "group_zh": "德鲁伊",
               "icon": "images/armes/inv_hand_1h_artifactursoc_d_01.jpg"
             },
             {
@@ -4625,7 +4826,9 @@
               "status": "untested",
               "name_fr": "G’Hanir, l’Arbre-Mère",
               "detail_fr": "Restauration",
+              "detail_zh": "恢复",
               "group_fr": "Druide",
+              "group_zh": "德鲁伊",
               "icon": "images/armes/inv_staff_2h_artifactnordrassil_d_01.jpg"
             },
             {
@@ -4635,7 +4838,9 @@
               "status": "untested",
               "name_fr": "Gueule-du-Damné",
               "detail_fr": "Sang",
+              "detail_zh": "鲜血",
               "group_fr": "Chevalier de la mort",
+              "group_zh": "死亡骑士",
               "icon": "images/armes/inv_axe_2h_artifactmaw_d_01.jpg"
             },
             {
@@ -4645,7 +4850,9 @@
               "status": "untested",
               "name_fr": "Lames du prince déchu",
               "detail_fr": "Givre",
+              "detail_zh": "冰霜",
               "group_fr": "Chevalier de la mort",
+              "group_zh": "死亡骑士",
               "icon": "images/armes/inv_sword_1h_artifactruneblade_d_01.jpg"
             },
             {
@@ -4654,7 +4861,9 @@
               "detail": "Unholy",
               "status": "untested",
               "detail_fr": "Impie",
+              "detail_zh": "邪恶",
               "group_fr": "Chevalier de la mort",
+              "group_zh": "死亡骑士",
               "icon": "images/armes/inv_sword_2h_artifactsoulrend_d_01.jpg"
             },
             {
@@ -4664,35 +4873,44 @@
               "status": "working",
               "name_fr": "Les lames jumelles du Trompeur",
               "detail_fr": "Dévastation",
+              "detail_zh": "浩劫",
               "group_fr": "Chasseur de démons",
+              "group_zh": "恶魔猎手",
               "icon": "images/armes/inv_glaive_1h_artifactazgalor_d_01.jpg"
             },
             {
               "name": "Aldrachi Warblades",
               "group": "Demon Hunter",
               "detail": "Vengeance",
+              "detail_zh": "复仇",
               "status": "untested",
               "name_fr": "Les lames de guerre des Aldrachi",
+              "name_zh": "奥达奇战刃",
               "group_fr": "Chasseur de démons",
+              "group_zh": "恶魔猎手",
               "icon": "images/armes/inv_glaive_1h_artifactaldrochi_d_01.jpg"
             }
           ],
-          "title_fr": "Quêtes d'arme prodigieuse"
+          "title_fr": "Quêtes d'arme prodigieuse",
+          "title_zh": "神器武器任务"
         },
         {
           "title": "Class mounts",
           "title_fr": "Montures de classe",
+          "title_zh": "职业坐骑",
           "items": [
             {
               "name": "Warrior",
               "status": "untested",
               "name_fr": "Guerrier",
+              "name_zh": "战士",
               "detail": "Battlelord's Bloodthirsty War Wyrm",
               "detail_fr": "Wyrm sanguinaire de seigneur de bataille",
               "icon": "images/classes/classicon_warrior.jpg"
             },
             {
               "name": "Paladin",
+              "name_zh": "圣骑士",
               "status": "untested",
               "detail": "Highlord's Golden Charger",
               "detail_fr": "Destrier doré de généralissime",
@@ -4702,6 +4920,7 @@
               "name": "Hunter",
               "status": "untested",
               "name_fr": "Chasseur",
+              "name_zh": "猎人",
               "detail": "Huntmaster's Loyal Wolfhawk",
               "detail_fr": "Loup-faucon loyal de maître chasseur",
               "icon": "images/classes/classicon_hunter.jpg"
@@ -4710,6 +4929,7 @@
               "name": "Rogue",
               "status": "untested",
               "name_fr": "Voleur",
+              "name_zh": "潜行者",
               "detail": "Shadowblade's Murderous Omen",
               "detail_fr": "Présage meurtrier de lame-de-l'ombre",
               "icon": "images/classes/classicon_rogue.jpg"
@@ -4718,6 +4938,7 @@
               "name": "Priest",
               "status": "untested",
               "name_fr": "Prêtre",
+              "name_zh": "牧师",
               "detail": "High Priest's Lightsworn Seeker",
               "detail_fr": "Veilleur ligelumière de grand prêtre",
               "icon": "images/classes/classicon_priest.jpg"
@@ -4726,12 +4947,14 @@
               "name": "Shaman",
               "status": "untested",
               "name_fr": "Chaman",
+              "name_zh": "萨满祭司",
               "detail": "Farseer's Raging Tempest",
               "detail_fr": "Tempête déchaînée de long-voyant",
               "icon": "images/classes/classicon_shaman.jpg"
             },
             {
               "name": "Mage",
+              "name_zh": "法师",
               "status": "untested",
               "detail": "Archmage's Prismatic Disc",
               "detail_fr": "Disque prismatique d'archimage",
@@ -4741,6 +4964,7 @@
               "name": "Warlock",
               "status": "untested",
               "name_fr": "Démoniste",
+              "name_zh": "术士",
               "detail": "Netherlord's Chaotic Wrathsteed",
               "detail_fr": "Destrier du courroux chaotique de seigneur du Néant",
               "icon": "images/classes/classicon_warlock.jpg"
@@ -4749,6 +4973,7 @@
               "name": "Monk",
               "status": "untested",
               "name_fr": "Moine",
+              "name_zh": "武僧",
               "detail": "Ban-Lu, Grandmaster's Companion",
               "detail_fr": "Ban Lu, compagnon de grand maître",
               "icon": "images/classes/classicon_monk.jpg"
@@ -4757,6 +4982,7 @@
               "name": "Druid",
               "status": "untested",
               "name_fr": "Druide",
+              "name_zh": "德鲁伊",
               "detail": "Archdruid's Lunarwing Form",
               "detail_fr": "Forme de sélénaile d'archidruide",
               "icon": "images/classes/classicon_druid.jpg"
@@ -4765,6 +4991,7 @@
               "name": "Death Knight",
               "status": "untested",
               "name_fr": "Chevalier de la mort",
+              "name_zh": "死亡骑士",
               "detail": "Deathlord's Vilebrood Vanquisher",
               "detail_fr": "Vainqueur couvepeste de seigneur de la mort",
               "icon": "images/classes/classicon_deathknight.jpg"
@@ -4773,6 +5000,7 @@
               "name": "Demon Hunter",
               "status": "untested",
               "name_fr": "Chasseur de démons",
+              "name_zh": "恶魔猎手",
               "detail": "Slayer's Felbroken Shrieker",
               "detail_fr": "Hurleur gangrebrisé de vengeur",
               "icon": "images/classes/classicon_demonhunter.jpg"
@@ -4781,38 +5009,45 @@
         }
       ],
       "title_fr": "Domaines de classe",
+      "title_zh": "职业大厅与战役",
       "icon": "images/armes/inv_sword_2h_artifactashbringer_d_01.jpg",
       "era": "legion"
     },
     {
       "title": "Argus",
       "title_fr": "Argus",
+      "title_zh": "阿古斯",
       "icon": "https://wow.zamimg.com/images/wow/icons/large/achievement_explore_argus.jpg",
       "groups": [
         {
           "title": "Zones",
           "title_fr": "Zones",
+          "title_zh": "区域",
           "items": [
             {
               "name": "Krokuun",
               "status": "broken",
-              "name_fr": "Krokuun"
+              "name_fr": "Krokuun",
+              "name_zh": "克罗库恩"
             },
             {
               "name": "Mac'Aree",
               "status": "broken",
-              "name_fr": "Mac’Aree"
+              "name_fr": "Mac’Aree",
+              "name_zh": "玛凯雷"
             },
             {
               "name": "Antoran Wastes",
               "status": "broken",
-              "name_fr": "Étendues Antoréennes"
+              "name_fr": "Étendues Antoréennes",
+              "name_zh": "安托兰废土"
             }
           ]
         },
         {
           "title": "Systems",
           "title_fr": "Systèmes",
+          "title_zh": "系统",
           "items": [
             {
               "name": "The Vindicaar",
@@ -4822,12 +5057,14 @@
             {
               "name": "Lightforged Warframe",
               "status": "broken",
-              "name_fr": "Armure de guerre sancteforgée"
+              "name_fr": "Armure de guerre sancteforgée",
+              "name_zh": "光铸战甲"
             },
             {
               "name": "Netherlight Crucible (relics)",
               "status": "broken",
-              "name_fr": "Creuset de Lumière-du-Néant (reliques)"
+              "name_fr": "Creuset de Lumière-du-Néant (reliques)",
+              "name_zh": "虚空之光熔炉（圣物）"
             }
           ]
         }
@@ -4844,82 +5081,96 @@
               "name": "Assault on Violet Hold",
               "status": "partial",
               "name_fr": "L’assaut sur le fort Pourpre",
+              "name_zh": "突袭紫罗兰监狱",
               "image": "images/instances/assault-on-violet-hold.jpg"
             },
             {
               "name": "Black Rook Hold",
               "status": "untested",
               "name_fr": "Bastion du Freux",
+              "name_zh": "黑鸦堡垒",
               "image": "images/instances/black-rook-hold.jpg"
             },
             {
               "name": "Court of Stars",
               "status": "untested",
               "name_fr": "Cour des Étoiles",
+              "name_zh": "群星庭院",
               "image": "images/instances/court-of-stars.jpg"
             },
             {
               "name": "Darkheart Thicket",
               "status": "working",
               "name_fr": "Fourré Sombrecœur",
+              "name_zh": "黑心林地",
               "image": "images/instances/darkheart-thicket.jpg"
             },
             {
               "name": "Eye of Azshara",
               "status": "working",
               "name_fr": "L’Œil d’Azshara",
+              "name_zh": "艾萨拉之眼",
               "image": "images/instances/eye-of-azshara.jpg"
             },
             {
               "name": "Halls of Valor",
               "status": "untested",
               "name_fr": "Salles des Valeureux",
+              "name_zh": "英灵殿",
               "image": "images/instances/halls-of-valor.jpg"
             },
             {
               "name": "Maw of Souls",
               "status": "untested",
               "name_fr": "Gueule des âmes",
+              "name_zh": "噬魂之喉",
               "image": "images/instances/maw-of-souls.jpg"
             },
             {
               "name": "Neltharion's Lair",
               "status": "untested",
               "name_fr": "Repaire de Neltharion",
+              "name_zh": "奈萨里奥的巢穴",
               "image": "images/instances/neltharions-lair.jpg"
             },
             {
               "name": "The Arcway",
               "status": "untested",
               "name_fr": "L’Arcavia",
+              "name_zh": "魔法回廊",
               "image": "images/instances/the-arcway.jpg"
             },
             {
               "name": "Vault of the Wardens",
               "status": "untested",
               "name_fr": "Caveau des Gardiennes",
+              "name_zh": "守望者地窟",
               "image": "images/instances/vault-of-the-wardens.jpg"
             },
             {
               "name": "Return to Karazhan",
               "status": "untested",
               "name_fr": "Retour à Karazhan",
+              "name_zh": "重返卡拉赞",
               "image": "images/instances/karazhan.jpg"
             },
             {
               "name": "Cathedral of Eternal Night",
               "status": "untested",
               "name_fr": "Cathédrale de la Nuit éternelle",
+              "name_zh": "永夜大教堂",
               "image": "images/instances/cathedral-of-eternal-night.jpg"
             },
             {
               "name": "Seat of the Triumvirate",
               "status": "untested",
               "name_fr": "Siège du triumvirat",
+              "name_zh": "执政团之座",
               "image": "images/instances/seat-of-triumvirate.jpg"
             }
           ],
-          "title_fr": "Donjons"
+          "title_fr": "Donjons",
+          "title_zh": "地下城"
         },
         {
           "title": "Raids",
@@ -4928,37 +5179,44 @@
               "name": "The Emerald Nightmare",
               "status": "untested",
               "name_fr": "Le Cauchemar d’émeraude",
+              "name_zh": "翡翠梦魇",
               "image": "images/instances/the-emerald-nightmare.jpg"
             },
             {
               "name": "Trial of Valor",
               "status": "untested",
               "name_fr": "Le Jugement des Valeureux",
+              "name_zh": "勇气试炼",
               "image": "images/instances/trial-of-valor.jpg"
             },
             {
               "name": "The Nighthold",
               "status": "untested",
               "name_fr": "Palais Sacrenuit",
+              "name_zh": "暗夜要塞",
               "image": "images/instances/the-nighthold.jpg"
             },
             {
               "name": "Tomb of Sargeras",
               "status": "untested",
               "name_fr": "Tombe de Sargeras",
+              "name_zh": "萨格拉斯之墓",
               "image": "images/instances/tomb-of-sargeras.jpg"
             },
             {
               "name": "Antorus, the Burning Throne",
               "status": "untested",
               "name_fr": "Antorus, le Trône ardent",
+              "name_zh": "安托鲁斯，燃烧王座",
               "image": "images/instances/antorus-the-burning-throne.jpg"
             }
           ],
-          "title_fr": "Raids"
+          "title_fr": "Raids",
+          "title_zh": "团队副本"
         }
       ],
       "title_fr": "Donjons et raids",
+      "title_zh": "地下城与团队副本",
       "layout": "hero",
       "icon": "https://wow.zamimg.com/images/wow/icons/large/achievement_dungeon_blackrookhold.jpg",
       "era": "legion"
@@ -4972,18 +5230,21 @@
             {
               "name": "Calamir",
               "detail": "Azsuna",
+              "detail_zh": "阿苏纳",
               "status": "partial",
               "icon": "images/boss/calamir.png"
             },
             {
               "name": "Levantus",
               "detail": "Azsuna",
+              "detail_zh": "阿苏纳",
               "status": "partial",
               "icon": "images/boss/levantus.png"
             },
             {
               "name": "Withered J'im",
               "detail": "Azsuna",
+              "detail_zh": "阿苏纳",
               "status": "partial",
               "name_fr": "J’im le Flétri",
               "icon": "images/boss/withered-jim.png"
@@ -4991,12 +5252,14 @@
             {
               "name": "Ana-Mouz",
               "detail": "Suramar",
+              "detail_zh": "苏拉玛",
               "status": "partial",
               "icon": "images/boss/ana-mouz.png"
             },
             {
               "name": "Na'zak the Fiend",
               "detail": "Suramar",
+              "detail_zh": "苏拉玛",
               "status": "partial",
               "name_fr": "Na’zak le démon",
               "icon": "images/boss/nazak-the-fiend.png"
@@ -5007,6 +5270,7 @@
               "status": "partial",
               "name_fr": "Balmorgue",
               "detail_fr": "Val’sharah",
+              "detail_zh": "瓦尔莎拉",
               "icon": "images/boss/humongris.png"
             },
             {
@@ -5015,6 +5279,7 @@
               "status": "working",
               "name_fr": "Shar’thos",
               "detail_fr": "Val’sharah",
+              "detail_zh": "瓦尔莎拉",
               "icon": "images/boss/sharthos.png"
             },
             {
@@ -5023,6 +5288,7 @@
               "status": "partial",
               "name_fr": "Drugon le Givre-Sang",
               "detail_fr": "Haut-Roc",
+              "detail_zh": "至高岭",
               "icon": "images/boss/drugon-the-frostblood.png"
             },
             {
@@ -5031,6 +5297,7 @@
               "status": "partial",
               "name_fr": "Débris",
               "detail_fr": "Haut-Roc",
+              "detail_zh": "至高岭",
               "icon": "images/boss/flotsam.png"
             },
             {
@@ -5038,6 +5305,7 @@
               "detail": "Stormheim",
               "status": "partial",
               "detail_fr": "Tornheim",
+              "detail_zh": "风暴峡湾",
               "icon": "images/boss/nithogg.png"
             },
             {
@@ -5046,6 +5314,7 @@
               "status": "partial",
               "name_fr": "Les faucheurs d’âmes",
               "detail_fr": "Tornheim",
+              "detail_zh": "风暴峡湾",
               "icon": "images/boss/the-soultakers.png"
             },
             {
@@ -5053,6 +5322,7 @@
               "detail": "Broken Shore",
               "status": "untested",
               "detail_fr": "Rivage Brisé",
+              "detail_zh": "破碎海滩",
               "icon": "images/boss/felreaver.png"
             },
             {
@@ -5060,6 +5330,7 @@
               "detail": "Broken Shore",
               "status": "untested",
               "detail_fr": "Rivage Brisé",
+              "detail_zh": "破碎海滩",
               "icon": "images/boss/brutallus.png"
             },
             {
@@ -5067,6 +5338,7 @@
               "detail": "Broken Shore",
               "status": "untested",
               "detail_fr": "Rivage Brisé",
+              "detail_zh": "破碎海滩",
               "icon": "images/boss/malificus.png"
             },
             {
@@ -5074,11 +5346,13 @@
               "detail": "Broken Shore",
               "status": "untested",
               "detail_fr": "Rivage Brisé",
+              "detail_zh": "破碎海滩",
               "icon": "images/boss/sivash.png"
             },
             {
               "name": "Inquisitor Meto",
               "detail": "Argus",
+              "detail_zh": "阿古斯",
               "status": "untested",
               "name_fr": "Inquisiteur Méto",
               "icon": "images/boss/inquisitormeto.png"
@@ -5086,6 +5360,7 @@
             {
               "name": "Matron Folnuna",
               "detail": "Argus",
+              "detail_zh": "阿古斯",
               "status": "untested",
               "name_fr": "Matrone Folnuna",
               "icon": "images/boss/matronfolnuna.png"
@@ -5093,6 +5368,7 @@
             {
               "name": "Mistress Alluradel",
               "detail": "Argus",
+              "detail_zh": "阿古斯",
               "status": "untested",
               "name_fr": "Maîtresse Alluradel",
               "icon": "images/boss/mistressalluradel.png"
@@ -5100,12 +5376,14 @@
             {
               "name": "Occularus",
               "detail": "Argus",
+              "detail_zh": "阿古斯",
               "status": "untested",
               "icon": "images/boss/occularus.png"
             },
             {
               "name": "Pit Lord Vilemus",
               "detail": "Argus",
+              "detail_zh": "阿古斯",
               "status": "untested",
               "name_fr": "Seigneur des abîmes Vilemus",
               "icon": "images/boss/pitlordvilemus.png"
@@ -5113,6 +5391,7 @@
             {
               "name": "Sotanathor",
               "detail": "Argus",
+              "detail_zh": "阿古斯",
               "status": "untested",
               "icon": "images/boss/sotanathor.png"
             }
@@ -5120,6 +5399,7 @@
         }
       ],
       "title_fr": "Boss hors instance",
+      "title_zh": "世界首领",
       "icon": "images/boss/levantus.png",
       "era": "legion"
     },
@@ -5133,36 +5413,44 @@
               "name": "Demon Invasions – Azeroth (pre-patch event)",
               "status": "progress",
               "name_fr": "Invasions démoniaques – Azeroth (événement d'avant-extension)",
+              "name_zh": "恶魔入侵 – 艾泽拉斯（资料片前夕事件）",
               "image": "images/events/demon-invasions.jpg",
               "icon": "images/events/icones/invasion.png",
               "desc": "Demon invasions strike the old continents of Azeroth before the Broken Isles open.",
-              "desc_fr": "Invasions démoniaques sur les anciens continents d'Azeroth, avant l'ouverture des îles Brisées."
+              "desc_fr": "Invasions démoniaques sur les anciens continents d'Azeroth, avant l'ouverture des îles Brisées.",
+              "desc_zh": "在破碎群岛开放之前，恶魔入侵艾泽拉斯的旧大陆。"
             },
             {
               "name": "Legion Assaults – Broken Isles",
               "status": "progress",
               "name_fr": "Assauts de la Légion – îles Brisées",
+              "name_zh": "军团突袭 – 破碎群岛",
               "image": "images/events/legion-assaults.jpg",
               "icon": "images/events/icones/assaut.png",
               "desc": "The Legion invades Azsuna, Val'sharah, Highmountain and Stormheim in turn: world quests, a scenario and a final commander to bring down.",
-              "desc_fr": "La Légion envahit tour à tour Azsuna, Val'sharah, Haut-Roc et Tornheim : expéditions, scénario et commandant final à abattre."
+              "desc_fr": "La Légion envahit tour à tour Azsuna, Val'sharah, Haut-Roc et Tornheim : expéditions, scénario et commandant final à abattre.",
+              "desc_zh": "军团依次入侵阿苏纳、瓦尔莎拉、至高岭和风暴峡湾：包含世界任务、一个场景战役，以及需要击败的最终指挥官。"
             },
             {
               "name": "Sentinax – Broken Shore",
               "status": "partial",
               "name_fr": "Sentinax – rivage Brisé",
+              "name_zh": "Sentinax – 破碎海滩",
               "image": "images/events/sentinax.jpg",
               "icon": "images/events/icones/sentinax.png",
               "desc": "Beacons on the Broken Shore open portals beneath the Sentinax and can summon Apocron, Brutallus, Malificus or Si'vash.",
-              "desc_fr": "Système de balises sur le rivage Brisé ouvrant des portails sous le Sentinax, pouvant faire apparaître Apocron, Brutallus, Malificus ou Si'vash."
+              "desc_fr": "Système de balises sur le rivage Brisé ouvrant des portails sous le Sentinax, pouvant faire apparaître Apocron, Brutallus, Malificus ou Si'vash.",
+              "desc_zh": "破碎海滩上的信标会在 Sentinax 下方开启传送门，并可能召唤 Apocron、Brutallus、Malificus 或 Si'vash。"
             },
             {
               "name": "Legionfall – Broken Shore",
               "status": "broken",
               "name_fr": "Déclin de la Légion – rivage Brisé",
+              "name_zh": "军团陨落 – 破碎海滩",
               "image": "images/events/legionfall.jpg",
               "desc": "Players pool their resources on the Broken Shore to raise the Mage Tower, the Command Center and the Nether Disruptor, each opening its own rewards.",
               "desc_fr": "Les joueurs mettent leurs ressources en commun sur le rivage Brisé pour bâtir la tour des mages, la base stratégique et le disrupteur de Néant, chacun ouvrant ses propres récompenses.",
+              "desc_zh": "玩家在破碎海滩上共同投入资源，建造法师塔、指挥中心和虚空干扰器，每座建筑都会解锁各自的奖励。",
               "icon": "images/events/icones/legionfall.png"
             },
             {
@@ -5170,16 +5458,20 @@
               "status": "untested",
               "note": "Base code in place, untested",
               "name_fr": "Sites d’invasion – Argus",
+              "name_zh": "入侵点 – 阿古斯",
               "note_fr": "Code de base en place, non testé",
+              "note_zh": "基础代码已就绪，尚未测试",
               "image": "images/events/invasion-points.jpg",
               "icon": "images/events/icones/argus.png",
               "desc": "Minor invasion points on Argus, rotating between Krokuun, Mac'Aree and the Antoran Wastes.",
-              "desc_fr": "Sites d’invasion mineurs sur Argus, en rotation entre Krokuun, Mac’Aree et les étendues Antoréennes."
+              "desc_fr": "Sites d’invasion mineurs sur Argus, en rotation entre Krokuun, Mac’Aree et les étendues Antoréennes.",
+              "desc_zh": "阿古斯上的次要入侵点，在克罗库恩、玛凯雷和安托兰废土之间轮换。"
             }
           ]
         }
       ],
       "title_fr": "Événements de Legion",
+      "title_zh": "军团再临事件",
       "layout": "feature",
       "icon": "images/sections/spell_fire_felflamestrike.jpg",
       "era": "legion"
@@ -5187,6 +5479,7 @@
     {
       "title": "Legendary items",
       "title_fr": "Objets légendaires",
+      "title_zh": "传奇物品",
       "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_firelandsraid_03a.jpg",
       "groups": [
         {
@@ -5198,6 +5491,7 @@
               "name_fr": "Vision d’Aman’Thul",
               "group": "All classes",
               "group_fr": "Toutes les classes",
+              "group_zh": "所有职业",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_antorus_turquoise.jpg",
               "wowhead": "item=154172"
             },
@@ -5207,6 +5501,7 @@
               "name_fr": "Haine renouvelée d'Archimonde",
               "group": "All classes",
               "group_fr": "Toutes les classes",
+              "group_zh": "所有职业",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/spell_nature_elementalshields.jpg",
               "wowhead": "item=144249"
             },
@@ -5216,6 +5511,7 @@
               "name_fr": "Insigne de la grande armée",
               "group": "All classes",
               "group_fr": "Toutes les classes",
+              "group_zh": "所有职业",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_60.jpg",
               "wowhead": "item=152626"
             },
@@ -5225,6 +5521,7 @@
               "name_fr": "Souhait ardent de Kil'jaeden",
               "group": "All classes",
               "group_fr": "Toutes les classes",
+              "group_zh": "所有职业",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/sha_spell_fire_bluepyroblast_nightmare.jpg",
               "wowhead": "item=144259"
             },
@@ -5234,6 +5531,7 @@
               "name_fr": "Prydaz, chef-d'œuvre de Xavaric",
               "group": "All classes",
               "group_fr": "Toutes les classes",
+              "group_zh": "所有职业",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_necklace15.jpg",
               "wowhead": "item=132444"
             },
@@ -5243,6 +5541,7 @@
               "name_fr": "Secret de Sephuz",
               "group": "All classes",
               "group_fr": "Toutes les classes",
+              "group_zh": "所有职业",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_149.jpg",
               "wowhead": "item=132452"
             },
@@ -5252,6 +5551,7 @@
               "name_fr": "Vision future de Velen",
               "group": "All classes",
               "group_fr": "Toutes les classes",
+              "group_zh": "所有职业",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/spell_holy_healingfocus.jpg",
               "wowhead": "item=144258"
             },
@@ -5261,9 +5561,11 @@
               "name_fr": "Foulée d'Aggramar",
               "group": "All classes",
               "group_fr": "Toutes les classes",
+              "group_zh": "所有职业",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boots_plate_raidpaladin_i_01.jpg",
               "detail": "Plate",
               "detail_fr": "Plaques",
+              "detail_zh": "板甲",
               "wowhead": "item=132443"
             },
             {
@@ -5272,9 +5574,11 @@
               "name_fr": "Celumbra, la dichotomie nocturne",
               "group": "All classes",
               "group_fr": "Toutes les classes",
+              "group_zh": "所有职业",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shoulder_cloth_raidwarlock_l_01.jpg",
               "detail": "Cloth",
               "detail_fr": "Tissu",
+              "detail_zh": "布甲",
               "wowhead": "item=146666"
             },
             {
@@ -5283,9 +5587,11 @@
               "name_fr": "Cinidaria, le symbiote",
               "group": "All classes",
               "group_fr": "Toutes les classes",
+              "group_zh": "所有职业",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_leather_raiddruid_m_01belt.jpg",
               "detail": "Leather",
               "detail_fr": "Cuir",
+              "detail_zh": "皮甲",
               "wowhead": "item=133976"
             },
             {
@@ -5294,9 +5600,11 @@
               "name_fr": "Prescience de Norgannon",
               "group": "All classes",
               "group_fr": "Toutes les classes",
+              "group_zh": "所有职业",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boots_fabric_01.jpg",
               "detail": "Cloth",
               "detail_fr": "Tissu",
+              "detail_zh": "布甲",
               "wowhead": "item=132455"
             },
             {
@@ -5305,9 +5613,11 @@
               "name_fr": "Courage perpétuel de Rethu",
               "group": "All classes",
               "group_fr": "Toutes les classes",
+              "group_zh": "所有职业",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_plate_draenorcrafted_d_01buckle.jpg",
               "detail": "Plate",
               "detail_fr": "Plaques",
+              "detail_zh": "板甲",
               "wowhead": "item=146667"
             },
             {
@@ -5316,9 +5626,11 @@
               "name_fr": "Racines de Shaladrassil",
               "group": "All classes",
               "group_fr": "Toutes les classes",
+              "group_zh": "所有职业",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pants_mail_17.jpg",
               "detail": "Mail",
               "detail_fr": "Mailles",
+              "detail_zh": "锁甲",
               "wowhead": "item=132466"
             },
             {
@@ -5327,9 +5639,11 @@
               "name_fr": "Refuge éternel de la sentinelle",
               "group": "All classes",
               "group_fr": "Toutes les classes",
+              "group_zh": "所有职业",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_leather_raiddemonhuntermythic_q_02boots.jpg",
               "detail": "Leather",
               "detail_fr": "Cuir",
+              "detail_zh": "皮甲",
               "wowhead": "item=146669"
             },
             {
@@ -5338,9 +5652,11 @@
               "name_fr": "Perchoir de vigilance",
               "group": "All classes",
               "group_fr": "Toutes les classes",
+              "group_zh": "所有职业",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_glove_mail_vrykuldragonrider_b_01.jpg",
               "detail": "Mail",
               "detail_fr": "Mailles",
+              "detail_zh": "锁甲",
               "wowhead": "item=146668"
             },
             {
@@ -5349,6 +5665,7 @@
               "name_fr": "Miroir de sang d'Ararat",
               "group": "Warrior",
               "group_fr": "Guerrier",
+              "group_zh": "战士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pants_plate_15.jpg",
               "wowhead": "item=151822",
               "specs": [
@@ -5361,6 +5678,7 @@
               "name_fr": "Main lourde d'Archavon",
               "group": "Warrior",
               "group_fr": "Guerrier",
+              "group_zh": "战士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_gloves_plate_raidwarrior_m_01.jpg",
               "wowhead": "item=137060",
               "specs": [
@@ -5373,6 +5691,7 @@
               "name_fr": "Cœur de pierre d'Ayala",
               "group": "Warrior",
               "group_fr": "Guerrier",
+              "group_zh": "战士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_ring_firelands_1.jpg",
               "wowhead": "item=137052",
               "specs": [
@@ -5386,6 +5705,7 @@
               "name_fr": "Destrier de Ceann-Ar",
               "group": "Warrior",
               "group_fr": "Guerrier",
+              "group_zh": "战士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helmet_03.jpg",
               "wowhead": "item=137088",
               "specs": [
@@ -5398,6 +5718,7 @@
               "name_fr": "Conducteur de destinée",
               "group": "Warrior",
               "group_fr": "Guerrier",
+              "group_zh": "战士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_chest_plate07.jpg",
               "wowhead": "item=137018",
               "specs": [
@@ -5410,6 +5731,7 @@
               "name_fr": "Gantelets de Kakushan en écailles de tempête",
               "group": "Warrior",
               "group_fr": "Guerrier",
+              "group_zh": "战士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_gauntlets_05.jpg",
               "wowhead": "item=137108",
               "specs": [
@@ -5422,6 +5744,7 @@
               "name_fr": "Kazzalax, fureur de Fujieda",
               "group": "Warrior",
               "group_fr": "Guerrier",
+              "group_zh": "战士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_cape_pandaria_c_04.jpg",
               "wowhead": "item=137053",
               "specs": [
@@ -5434,6 +5757,7 @@
               "name_fr": "Menottes de carnage de Mannoroth",
               "group": "Warrior",
               "group_fr": "Guerrier",
+              "group_zh": "战士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_plate_raiddeathknight_j_01.jpg",
               "wowhead": "item=137107"
             },
@@ -5443,6 +5767,7 @@
               "name_fr": "Vertèbres de Naj'entus",
               "group": "Warrior",
               "group_fr": "Guerrier",
+              "group_zh": "战士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_plate_legionquest100_b_01.jpg",
               "wowhead": "item=137087",
               "specs": [
@@ -5456,6 +5781,7 @@
               "name_fr": "Ame du seigneur de bataille",
               "group": "Warrior",
               "group_fr": "Guerrier",
+              "group_zh": "战士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_ring_4.jpg",
               "wowhead": "item=151650"
             },
@@ -5465,6 +5791,7 @@
               "name_fr": "Coffre de guerre du champion infrangible",
               "group": "Warrior",
               "group_fr": "Guerrier",
+              "group_zh": "战士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_treasurechest03b.jpg",
               "wowhead": "item=147305"
             },
@@ -5474,6 +5801,7 @@
               "name_fr": "L'oeil du grand ouragan",
               "group": "Warrior",
               "group_fr": "Guerrier",
+              "group_zh": "战士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_plate_raiddeathknight_o_01helm.jpg",
               "wowhead": "item=151823",
               "specs": [
@@ -5486,6 +5814,7 @@
               "name_fr": "Chute des murs",
               "group": "Warrior",
               "group_fr": "Guerrier",
+              "group_zh": "战士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_142.jpg",
               "wowhead": "item=137054",
               "specs": [
@@ -5498,6 +5827,7 @@
               "name_fr": "Vigueur du dieu du tonnerre",
               "group": "Warrior",
               "group_fr": "Guerrier",
+              "group_zh": "战士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_plate_raiddeathknight_j_01.jpg",
               "wowhead": "item=137089",
               "specs": [
@@ -5510,6 +5840,7 @@
               "name_fr": "Stratagème intemporel",
               "group": "Warrior",
               "group_fr": "Guerrier",
+              "group_zh": "战士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shoulder_plate_dungeonplate_c_06.jpg",
               "wowhead": "item=143728"
             },
@@ -5519,6 +5850,7 @@
               "name_fr": "Berserkers valarjar",
               "group": "Warrior",
               "group_fr": "Guerrier",
+              "group_zh": "战士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pants_plate_raiddeathknight_i_01.jpg",
               "wowhead": "item=151824",
               "specs": [
@@ -5531,6 +5863,7 @@
               "name_fr": "Pesanteur terrestre",
               "group": "Warrior",
               "group_fr": "Guerrier",
+              "group_zh": "战士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pants_plate_25.jpg",
               "wowhead": "item=137077",
               "specs": [
@@ -5543,6 +5876,7 @@
               "name_fr": "Aegisjalmur, garde-bras de déférence",
               "group": "Paladin",
               "group_fr": "Paladin",
+              "group_zh": "圣骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_plate_raidpaladin_m_01.jpg",
               "wowhead": "item=140846",
               "specs": [
@@ -5555,6 +5889,7 @@
               "name_fr": "Des cendres à la poussière",
               "group": "Paladin",
               "group_fr": "Paladin",
+              "group_zh": "圣骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_plate_firelands_d_01.jpg",
               "wowhead": "item=144358",
               "specs": [
@@ -5567,6 +5902,7 @@
               "name_fr": "Cuirasse de la Val'kyr dorée",
               "group": "Paladin",
               "group_fr": "Paladin",
+              "group_zh": "圣骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_chest_plate05.jpg",
               "wowhead": "item=137017",
               "specs": [
@@ -5579,6 +5915,7 @@
               "name_fr": "Chaîne de Thrayn",
               "group": "Paladin",
               "group_fr": "Paladin",
+              "group_zh": "圣骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_20.jpg",
               "wowhead": "item=137086"
             },
@@ -5588,6 +5925,7 @@
               "name_fr": "Immortalité de Heathcliff",
               "group": "Paladin",
               "group_fr": "Paladin",
+              "group_zh": "圣骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_72.jpg",
               "wowhead": "item=137047",
               "specs": [
@@ -5600,6 +5938,7 @@
               "name_fr": "Ilterendi, joyau de la couronne de Lune-d'Argent",
               "group": "Paladin",
               "group_fr": "Paladin",
+              "group_zh": "圣骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_firelandsraid_03a.jpg",
               "wowhead": "item=137046",
               "specs": [
@@ -5612,6 +5951,7 @@
               "name_fr": "Regard de la justice",
               "group": "Paladin",
               "group_fr": "Paladin",
+              "group_zh": "圣骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helmet_134.jpg",
               "wowhead": "item=137065",
               "specs": [
@@ -5624,6 +5964,7 @@
               "name_fr": "Fureur déchaînée de Liadrin",
               "group": "Paladin",
               "group_fr": "Paladin",
+              "group_zh": "圣骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_61.jpg",
               "wowhead": "item=137048",
               "specs": [
@@ -5636,6 +5977,7 @@
               "name_fr": "Reliquaire cerclé de lumière",
               "group": "Paladin",
               "group_fr": "Paladin",
+              "group_zh": "圣骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_offhand_outlandraid_03orange.jpg",
               "wowhead": "item=147300"
             },
@@ -5645,6 +5987,7 @@
               "name_fr": "Dernier souffle de Maraad",
               "group": "Paladin",
               "group_fr": "Paladin",
+              "group_zh": "圣骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_chest_cloth_41.jpg",
               "wowhead": "item=144273",
               "specs": [
@@ -5657,6 +6000,7 @@
               "name_fr": "Spallières en pierre d'obsidienne",
               "group": "Paladin",
               "group_fr": "Paladin",
+              "group_zh": "圣骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shoulder_plate_pvppaladin_o_01.jpg",
               "wowhead": "item=137076",
               "specs": [
@@ -5669,6 +6013,7 @@
               "name_fr": "Piliers de lumière intérieure",
               "group": "Paladin",
               "group_fr": "Paladin",
+              "group_zh": "圣骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shoulder_126.jpg",
               "wowhead": "item=151812",
               "specs": [
@@ -5681,6 +6026,7 @@
               "name_fr": "Résolution de Saruan",
               "group": "Paladin",
               "group_fr": "Paladin",
+              "group_zh": "圣骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_plate_draenorcrafted_d_01helm.jpg",
               "wowhead": "item=144275",
               "specs": [
@@ -5693,6 +6039,7 @@
               "name_fr": "Expurgation de l'inquisiteur écarlate",
               "group": "Paladin",
               "group_fr": "Paladin",
+              "group_zh": "圣骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_chest_plate_raidpaladin_j_01.jpg",
               "wowhead": "item=151813",
               "specs": [
@@ -5705,6 +6052,7 @@
               "name_fr": "Ame du généralissime",
               "group": "Paladin",
               "group_fr": "Paladin",
+              "group_zh": "圣骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_68.jpg",
               "wowhead": "item=151644"
             },
@@ -5714,6 +6062,7 @@
               "name_fr": "La tour à ciel ouvert",
               "group": "Paladin",
               "group_fr": "Paladin",
+              "group_zh": "圣骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helm_plate_raidpaladin_n_01.jpg",
               "wowhead": "item=151782",
               "specs": [
@@ -5726,6 +6075,7 @@
               "name_fr": "Tyelca, stature de Ferren Marcus",
               "group": "Paladin",
               "group_fr": "Paladin",
+              "group_zh": "圣骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pants_plate_raidwarrior_n_01.jpg",
               "wowhead": "item=137070",
               "specs": [
@@ -5738,6 +6088,7 @@
               "name_fr": "Main de foi de Tyr",
               "group": "Paladin",
               "group_fr": "Paladin",
+              "group_zh": "圣骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_gauntlets_28.jpg",
               "wowhead": "item=137059",
               "specs": [
@@ -5750,6 +6101,7 @@
               "name_fr": "Garde d'Uther",
               "group": "Paladin",
               "group_fr": "Paladin",
+              "group_zh": "圣骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_17.jpg",
               "wowhead": "item=137105",
               "specs": [
@@ -5763,6 +6115,7 @@
               "name_fr": "Murmure des nathrezims",
               "group": "Paladin",
               "group_fr": "Paladin",
+              "group_zh": "圣骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_cape_pandaria_d_04.jpg",
               "wowhead": "item=137020",
               "specs": [
@@ -5775,6 +6128,7 @@
               "name_fr": "Tablier d'os du Boucher",
               "group": "Hunter",
               "group_fr": "Chasseur",
+              "group_zh": "猎人",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_chest_chain_07.jpg",
               "wowhead": "item=144361",
               "specs": [
@@ -5787,6 +6141,7 @@
               "name_fr": "Appel de la Nature",
               "group": "Hunter",
               "group_fr": "Chasseur",
+              "group_zh": "猎人",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_28b.jpg",
               "wowhead": "item=137101",
               "specs": [
@@ -5800,6 +6155,7 @@
               "name_fr": "Célérité des Coursevent",
               "group": "Hunter",
               "group_fr": "Chasseur",
+              "group_zh": "猎人",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_cape_430dungeon_c_04.jpg",
               "wowhead": "item=151803",
               "specs": [
@@ -5812,6 +6168,7 @@
               "name_fr": "Carquois de forestier des bois profonds",
               "group": "Hunter",
               "group_fr": "Chasseur",
+              "group_zh": "猎人",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_quiver_04.jpg",
               "wowhead": "item=147297"
             },
@@ -5821,6 +6178,7 @@
               "name_fr": "Piège-doigt de Frizzo",
               "group": "Hunter",
               "group_fr": "Chasseur",
+              "group_zh": "猎人",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_archaeology_ogres_sorcerer_king_toe_ring.jpg",
               "wowhead": "item=137043",
               "specs": [
@@ -5833,6 +6191,7 @@
               "name_fr": "Saumehel, corde du maraudeur des brumes",
               "group": "Hunter",
               "group_fr": "Chasseur",
+              "group_zh": "猎人",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_18.jpg",
               "wowhead": "item=137082",
               "specs": [
@@ -5845,6 +6204,7 @@
               "name_fr": "Stabilisateur gyroscopique Mod.II",
               "group": "Hunter",
               "group_fr": "Chasseur",
+              "group_zh": "猎人",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_glove_mail_raidshamanmythic_o_01.jpg",
               "wowhead": "item=144303",
               "specs": [
@@ -5857,6 +6217,7 @@
               "name_fr": "Lanceur d'amorce explosive magnétisée",
               "group": "Hunter",
               "group_fr": "Chasseur",
+              "group_zh": "猎人",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_mail_raidhunter_j_01.jpg",
               "wowhead": "item=141353",
               "specs": [
@@ -5869,6 +6230,7 @@
               "name_fr": "Bottines de trappeur de Nesingwary",
               "group": "Hunter",
               "group_fr": "Chasseur",
+              "group_zh": "猎人",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boots_chain_12.jpg",
               "wowhead": "item=137034",
               "specs": [
@@ -5881,6 +6243,7 @@
               "name_fr": "Fourche-langue",
               "group": "Hunter",
               "group_fr": "Chasseur",
+              "group_zh": "猎人",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_chest_mail_dungeonmail_c_03.jpg",
               "wowhead": "item=151805",
               "specs": [
@@ -5893,6 +6256,7 @@
               "name_fr": "Qa'pla, ordre de combat en érédun",
               "group": "Hunter",
               "group_fr": "Chasseur",
+              "group_zh": "猎人",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boot_mail_raidhunter_n_01.jpg",
               "wowhead": "item=137227",
               "specs": [
@@ -5905,6 +6269,7 @@
               "name_fr": "Rugissement des sept lions",
               "group": "Hunter",
               "group_fr": "Chasseur",
+              "group_zh": "猎人",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_48c.jpg",
               "wowhead": "item=137080",
               "specs": [
@@ -5917,6 +6282,7 @@
               "name_fr": "Ame du maître chasseur",
               "group": "Hunter",
               "group_fr": "Chasseur",
+              "group_zh": "猎人",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_70_quest_ring8a.jpg",
               "wowhead": "item=151641"
             },
@@ -5926,6 +6292,7 @@
               "name_fr": "Griffe du prédateur dominant",
               "group": "Hunter",
               "group_fr": "Chasseur",
+              "group_zh": "猎人",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_100.jpg",
               "wowhead": "item=137382",
               "specs": [
@@ -5938,6 +6305,7 @@
               "name_fr": "Mantelet de domptage",
               "group": "Hunter",
               "group_fr": "Chasseur",
+              "group_zh": "猎人",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shoulder_mail_raidshaman_m_01.jpg",
               "wowhead": "item=144326",
               "specs": [
@@ -5950,6 +6318,7 @@
               "name_fr": "Masque vaudou du chasseur des ombres",
               "group": "Hunter",
               "group_fr": "Chasseur",
+              "group_zh": "猎人",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helmet_116.jpg",
               "wowhead": "item=137064"
             },
@@ -5959,6 +6328,7 @@
               "name_fr": "Raquettes d'Ullr en plumes",
               "group": "Hunter",
               "group_fr": "Chasseur",
+              "group_zh": "猎人",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boots_mail_08.jpg",
               "wowhead": "item=137033",
               "specs": [
@@ -5971,6 +6341,7 @@
               "name_fr": "Cape du prédateur invisible",
               "group": "Hunter",
               "group_fr": "Chasseur",
+              "group_zh": "猎人",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_cape_05.jpg",
               "wowhead": "item=151807",
               "specs": [
@@ -5983,6 +6354,7 @@
               "name_fr": "Ceinture de guerre de l'armée des Sentinelles",
               "group": "Hunter",
               "group_fr": "Chasseur",
+              "group_zh": "猎人",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_60.jpg",
               "wowhead": "item=137081",
               "specs": [
@@ -5995,6 +6367,7 @@
               "name_fr": "Faim de Zevrim",
               "group": "Hunter",
               "group_fr": "Chasseur",
+              "group_zh": "猎人",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_36.jpg",
               "wowhead": "item=137055",
               "specs": [
@@ -6007,6 +6380,7 @@
               "name_fr": "Déni des demi-géants",
               "group": "Rogue",
               "group_fr": "Voleur",
+              "group_zh": "潜行者",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_leather_panda_b_02_crimson.jpg",
               "wowhead": "item=137100",
               "specs": [
@@ -6019,6 +6393,7 @@
               "name_fr": "Souliers de Marchesoir",
               "group": "Rogue",
               "group_fr": "Voleur",
+              "group_zh": "潜行者",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boots_leather_8.jpg",
               "wowhead": "item=137030",
               "specs": [
@@ -6031,6 +6406,7 @@
               "name_fr": "Protège-poignets détrempés de Vertepeau",
               "group": "Rogue",
               "group_fr": "Voleur",
+              "group_zh": "潜行者",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_leather_raidrogue_k_01.jpg",
               "wowhead": "item=137099",
               "specs": [
@@ -6043,6 +6419,7 @@
               "name_fr": "Passe-partout creux",
               "group": "Rogue",
               "group_fr": "Voleur",
+              "group_zh": "潜行者",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_key_13.jpg",
               "wowhead": "item=147302"
             },
@@ -6052,6 +6429,7 @@
               "name_fr": "Insigne de Ravenholdt",
               "group": "Rogue",
               "group_fr": "Voleur",
+              "group_zh": "潜行者",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_epicring_a2.jpg",
               "wowhead": "item=137049"
             },
@@ -6061,6 +6439,7 @@
               "name_fr": "Mantelet du maître assassin",
               "group": "Rogue",
               "group_fr": "Voleur",
+              "group_zh": "潜行者",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shoulder_leather_raidrogue_k_01.jpg",
               "wowhead": "item=144236"
             },
@@ -6070,6 +6449,7 @@
               "name_fr": "Marche du satyre de l'ombre",
               "group": "Rogue",
               "group_fr": "Voleur",
+              "group_zh": "潜行者",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boots_leather01.jpg",
               "wowhead": "item=137032",
               "specs": [
@@ -6082,6 +6462,7 @@
               "name_fr": "Symétrie shivarra",
               "group": "Rogue",
               "group_fr": "Voleur",
+              "group_zh": "潜行者",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_gauntlets_83.jpg",
               "wowhead": "item=141321",
               "specs": [
@@ -6094,6 +6475,7 @@
               "name_fr": "Ame de la lame-de-l'ombre",
               "group": "Rogue",
               "group_fr": "Voleur",
+              "group_zh": "潜行者",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_56.jpg",
               "wowhead": "item=150936"
             },
@@ -6103,6 +6485,7 @@
               "name_fr": "La malédiction des sans-repos",
               "group": "Rogue",
               "group_fr": "Voleur",
+              "group_zh": "潜行者",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_cape_21.jpg",
               "wowhead": "item=151817",
               "specs": [
@@ -6115,6 +6498,7 @@
               "name_fr": "Duperie du seigneur de l'effroi",
               "group": "Rogue",
               "group_fr": "Voleur",
+              "group_zh": "潜行者",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_cape_pandaria_d_03.jpg",
               "wowhead": "item=137021",
               "specs": [
@@ -6128,6 +6512,7 @@
               "name_fr": "La couronne vacante",
               "group": "Rogue",
               "group_fr": "Voleur",
+              "group_zh": "潜行者",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_crown_02.jpg",
               "wowhead": "item=151815",
               "specs": [
@@ -6140,6 +6525,7 @@
               "name_fr": "Le premier des morts",
               "group": "Rogue",
               "group_fr": "Voleur",
+              "group_zh": "潜行者",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_gauntlets_65.jpg",
               "wowhead": "item=151818",
               "specs": [
@@ -6152,6 +6538,7 @@
               "name_fr": "Bottines malicieuses de Thraxi",
               "group": "Rogue",
               "group_fr": "Voleur",
+              "group_zh": "潜行者",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boots_cloth_05.jpg",
               "wowhead": "item=137031",
               "specs": [
@@ -6164,6 +6551,7 @@
               "name_fr": "Volonté de Valeera",
               "group": "Rogue",
               "group_fr": "Voleur",
+              "group_zh": "潜行者",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pants_06.jpg",
               "wowhead": "item=137069"
             },
@@ -6173,6 +6561,7 @@
               "name_fr": "Entraves d'exercice de la famille Zoldyck",
               "group": "Rogue",
               "group_fr": "Voleur",
+              "group_zh": "潜行者",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_leather_legionquest100_b_01.jpg",
               "wowhead": "item=137098",
               "specs": [
@@ -6185,6 +6574,7 @@
               "name_fr": "Al'maiesh, corde de l'espoir",
               "group": "Priest",
               "group_fr": "Prêtre",
+              "group_zh": "牧师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_10.jpg",
               "wowhead": "item=132445",
               "specs": [
@@ -6197,6 +6587,7 @@
               "name_fr": "Menottes calcinées d'Anund",
               "group": "Priest",
               "group_fr": "Prêtre",
+              "group_zh": "牧师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_47.jpg",
               "wowhead": "item=132409",
               "specs": [
@@ -6209,6 +6600,7 @@
               "name_fr": "Coffre des croyances jumelles",
               "group": "Priest",
               "group_fr": "Prêtre",
+              "group_zh": "牧师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/spell_holy_greaterblessingofsalvation.jpg",
               "wowhead": "item=147301"
             },
@@ -6218,6 +6610,7 @@
               "name_fr": "Corde de Maiev, prêtresse de la Lune",
               "group": "Priest",
               "group_fr": "Prêtre",
+              "group_zh": "牧师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_03.jpg",
               "wowhead": "item=133800",
               "specs": [
@@ -6230,6 +6623,7 @@
               "name_fr": "Pantalon transcendant d'An'juna",
               "group": "Priest",
               "group_fr": "Prêtre",
+              "group_zh": "牧师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pant_cloth_pvppriest_f_01.jpg",
               "wowhead": "item=132447",
               "specs": [
@@ -6242,6 +6636,7 @@
               "name_fr": "Estel, inspiration de Dejahna",
               "group": "Priest",
               "group_fr": "Prêtre",
+              "group_zh": "牧师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_chest_cloth_43.jpg",
               "wowhead": "item=132861",
               "specs": [
@@ -6254,6 +6649,7 @@
               "name_fr": "Coeur du Vide",
               "group": "Priest",
               "group_fr": "Prêtre",
+              "group_zh": "牧师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_cloth_raidpriest_m_01robe.jpg",
               "wowhead": "item=151814",
               "specs": [
@@ -6266,6 +6662,7 @@
               "name_fr": "Souffle intérieur",
               "group": "Priest",
               "group_fr": "Prêtre",
+              "group_zh": "牧师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shoulder_robe_raidpriest_k_01.jpg",
               "wowhead": "item=151786",
               "specs": [
@@ -6278,6 +6675,7 @@
               "name_fr": "Kam Xi'raff",
               "group": "Priest",
               "group_fr": "Prêtre",
+              "group_zh": "牧师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helmet_robe_raidpriest_j_01.jpg",
               "wowhead": "item=144244",
               "specs": [
@@ -6290,6 +6688,7 @@
               "name_fr": "Démence de Mangaza",
               "group": "Priest",
               "group_fr": "Prêtre",
+              "group_zh": "牧师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_01.jpg",
               "wowhead": "item=132864",
               "specs": [
@@ -6302,6 +6701,7 @@
               "name_fr": "Séduction de mère Shahraz",
               "group": "Priest",
               "group_fr": "Prêtre",
+              "group_zh": "牧师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shoulder_cloth_raidmage_o_01.jpg",
               "wowhead": "item=132437",
               "specs": [
@@ -6314,6 +6714,7 @@
               "name_fr": "Volonté inébranlable de Muze",
               "group": "Priest",
               "group_fr": "Prêtre",
+              "group_zh": "牧师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_09.jpg",
               "wowhead": "item=132450",
               "specs": [
@@ -6326,6 +6727,7 @@
               "name_fr": "N'ero, bague des promesses",
               "group": "Priest",
               "group_fr": "Prêtre",
+              "group_zh": "牧师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_54.jpg",
               "wowhead": "item=137276",
               "specs": [
@@ -6338,6 +6740,7 @@
               "name_fr": "Etreinte de Phyrix",
               "group": "Priest",
               "group_fr": "Prêtre",
+              "group_zh": "牧师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_94.jpg",
               "wowhead": "item=132449",
               "specs": [
@@ -6350,6 +6753,7 @@
               "name_fr": "Dessein secret de Rammal",
               "group": "Priest",
               "group_fr": "Prêtre",
+              "group_zh": "牧师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_cloth_draenorcrafted_d_01gloves_horde.jpg",
               "wowhead": "item=144247",
               "specs": [
@@ -6362,6 +6766,7 @@
               "name_fr": "Skjoldr, sanctuaire d'Ivagont",
               "group": "Priest",
               "group_fr": "Prêtre",
+              "group_zh": "牧师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_13.jpg",
               "wowhead": "item=132436",
               "specs": [
@@ -6374,6 +6779,7 @@
               "name_fr": "Ame du grand prêtre",
               "group": "Priest",
               "group_fr": "Prêtre",
+              "group_zh": "牧师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_67.jpg",
               "wowhead": "item=151646"
             },
@@ -6383,6 +6789,7 @@
               "name_fr": "La dame d’albâtre",
               "group": "Priest",
               "group_fr": "Prêtre",
+              "group_zh": "牧师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helmet_136.jpg",
               "wowhead": "item=151787",
               "specs": [
@@ -6395,6 +6802,7 @@
               "name_fr": "Touché douloureux des jumelles",
               "group": "Priest",
               "group_fr": "Prêtre",
+              "group_zh": "牧师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_ringwod_d4_2.jpg",
               "wowhead": "item=133973",
               "specs": [
@@ -6407,6 +6815,7 @@
               "name_fr": "X'anshi, voile de l'archevêque Benedictus",
               "group": "Priest",
               "group_fr": "Prêtre",
+              "group_zh": "牧师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_cape_20.jpg",
               "wowhead": "item=137109",
               "specs": [
@@ -6419,6 +6828,7 @@
               "name_fr": "Poigne de Xalan le Redouté",
               "group": "Priest",
               "group_fr": "Prêtre",
+              "group_zh": "牧师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_gauntlets_robe_pvppriest_c_02.jpg",
               "wowhead": "item=132461",
               "specs": [
@@ -6431,6 +6841,7 @@
               "name_fr": "Exterminatus de Zek",
               "group": "Priest",
               "group_fr": "Prêtre",
+              "group_zh": "牧师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_cape_pandariapvp_d_01.jpg",
               "wowhead": "item=144438",
               "specs": [
@@ -6443,6 +6854,7 @@
               "name_fr": "Zenk'aram, couronne d'Iridi",
               "group": "Priest",
               "group_fr": "Prêtre",
+              "group_zh": "牧师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helm_robe_raidwarlock_j_01.jpg",
               "wowhead": "item=133971",
               "specs": [
@@ -6455,6 +6867,7 @@
               "name_fr": "Drapés d'Achérus",
               "group": "Death Knight",
               "group_fr": "Chevalier de la mort",
+              "group_zh": "死亡骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_cape_pandaria_d_01.jpg",
               "wowhead": "item=132376"
             },
@@ -6464,6 +6877,7 @@
               "name_fr": "Coffre des damnés en os",
               "group": "Death Knight",
               "group_fr": "Chevalier de la mort",
+              "group_zh": "死亡骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_offhand_naxxramas_04.jpg",
               "wowhead": "item=147294"
             },
@@ -6473,6 +6887,7 @@
               "name_fr": "Cœur froid",
               "group": "Death Knight",
               "group_fr": "Chevalier de la mort",
+              "group_zh": "死亡骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_chest_plate_raiddeathknight_p_01.jpg",
               "wowhead": "item=151796",
               "specs": [
@@ -6486,6 +6901,7 @@
               "name_fr": "Cœur congelé de la concubine",
               "group": "Death Knight",
               "group_fr": "Chevalier de la mort",
+              "group_zh": "死亡骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pants_plate_10.jpg",
               "wowhead": "item=144293",
               "specs": [
@@ -6498,6 +6914,7 @@
               "name_fr": "Marche de la mort",
               "group": "Death Knight",
               "group_fr": "Chevalier de la mort",
+              "group_zh": "死亡骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helm_plate_pvpdeathknight_c_01.jpg",
               "wowhead": "item=144280",
               "specs": [
@@ -6510,6 +6927,7 @@
               "name_fr": "Draugr, ceinturon du roi éternel",
               "group": "Death Knight",
               "group_fr": "Chevalier de la mort",
+              "group_zh": "死亡骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_plate_raiddeathknight_k_01.jpg",
               "wowhead": "item=132441",
               "specs": [
@@ -6522,6 +6940,7 @@
               "name_fr": "Volonté nouvelle de Koltira",
               "group": "Death Knight",
               "group_fr": "Chevalier de la mort",
+              "group_zh": "死亡骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_14.jpg",
               "wowhead": "item=132366",
               "specs": [
@@ -6534,6 +6953,7 @@
               "name_fr": "Lamentation de Lana'thel",
               "group": "Death Knight",
               "group_fr": "Chevalier de la mort",
+              "group_zh": "死亡骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_118.jpg",
               "wowhead": "item=133974",
               "specs": [
@@ -6546,6 +6966,7 @@
               "name_fr": "Persévérance du martyr d'ébène",
               "group": "Death Knight",
               "group_fr": "Chevalier de la mort",
+              "group_zh": "死亡骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helm_plate_raiddeathknight_k_01.jpg",
               "wowhead": "item=132459",
               "specs": [
@@ -6558,6 +6979,7 @@
               "name_fr": "Cuissards en os de Cliquettripes",
               "group": "Death Knight",
               "group_fr": "Chevalier de la mort",
+              "group_zh": "死亡骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pants_plate_raidwarrior_i_01.jpg",
               "wowhead": "item=132453",
               "specs": [
@@ -6570,6 +6992,7 @@
               "name_fr": "Sceau de nécrofantaisie",
               "group": "Death Knight",
               "group_fr": "Chevalier de la mort",
+              "group_zh": "死亡骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_86.jpg",
               "wowhead": "item=137223",
               "specs": [
@@ -6582,6 +7005,7 @@
               "name_fr": "Service de Fielsang",
               "group": "Death Knight",
               "group_fr": "Chevalier de la mort",
+              "group_zh": "死亡骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_plate_deathknight_m_01.jpg",
               "wowhead": "item=132367",
               "specs": [
@@ -6594,6 +7018,7 @@
               "name_fr": "Entraves de Bryndaor",
               "group": "Death Knight",
               "group_fr": "Chevalier de la mort",
+              "group_zh": "死亡骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_07.jpg",
               "wowhead": "item=132365",
               "specs": [
@@ -6606,6 +7031,7 @@
               "name_fr": "Hémostase de Florecrâne",
               "group": "Death Knight",
               "group_fr": "Chevalier de la mort",
+              "group_zh": "死亡骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shoulder_plate_raiddeathknight_l_01.jpg",
               "wowhead": "item=144281",
               "specs": [
@@ -6618,6 +7044,7 @@
               "name_fr": "Ame du seigneur de la mort",
               "group": "Death Knight",
               "group_fr": "Chevalier de la mort",
+              "group_zh": "死亡骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_70_pvp_ring2b.jpg",
               "wowhead": "item=151640"
             },
@@ -6627,6 +7054,7 @@
               "name_fr": "Corruption de l’écorcheur d’âmes",
               "group": "Death Knight",
               "group_fr": "Chevalier de la mort",
+              "group_zh": "死亡骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_plate_raidwarrior_o_01chest.jpg",
               "wowhead": "item=151795",
               "specs": [
@@ -6639,6 +7067,7 @@
               "name_fr": "Protège-épaules de Tak'theritrix",
               "group": "Death Knight",
               "group_fr": "Chevalier de la mort",
+              "group_zh": "死亡骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shoulder_plate_deathknight_m_01.jpg",
               "wowhead": "item=137075",
               "specs": [
@@ -6651,6 +7080,7 @@
               "name_fr": "Quatrième leçon de l'instructeur",
               "group": "Death Knight",
               "group_fr": "Chevalier de la mort",
+              "group_zh": "死亡骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_26b.jpg",
               "wowhead": "item=132448",
               "specs": [
@@ -6663,6 +7093,7 @@
               "name_fr": "Manchettes aveuglantes de Toravon",
               "group": "Death Knight",
               "group_fr": "Chevalier de la mort",
+              "group_zh": "死亡骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_plate_raidpaladin_l_01.jpg",
               "wowhead": "item=132458",
               "specs": [
@@ -6675,6 +7106,7 @@
               "name_fr": "Uvanimor le Disgracieux",
               "group": "Death Knight",
               "group_fr": "Chevalier de la mort",
+              "group_zh": "死亡骑士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_121.jpg",
               "wowhead": "item=137037",
               "specs": [
@@ -6687,6 +7119,7 @@
               "name_fr": "Justice absolue d'Akainu",
               "group": "Shaman",
               "group_fr": "Chaman",
+              "group_zh": "萨满祭司",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_mail_pvphunter_c_02.jpg",
               "wowhead": "item=137084",
               "specs": [
@@ -6699,6 +7132,7 @@
               "name_fr": "Acrimonie d'Al'Akir",
               "group": "Shaman",
               "group_fr": "Chaman",
+              "group_zh": "萨满祭司",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_07.jpg",
               "wowhead": "item=137102",
               "specs": [
@@ -6711,6 +7145,7 @@
               "name_fr": "Echos de la Grande Fracture",
               "group": "Shaman",
               "group_fr": "Chaman",
+              "group_zh": "萨满祭司",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shoulder_23.jpg",
               "wowhead": "item=137074",
               "specs": [
@@ -6723,6 +7158,7 @@
               "name_fr": "Rééquilibreurs élémentaires",
               "group": "Shaman",
               "group_fr": "Chaman",
+              "group_zh": "萨满祭司",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boots_mail_raidshaman_j_01.jpg",
               "wowhead": "item=137036",
               "specs": [
@@ -6735,6 +7171,7 @@
               "name_fr": "Noyau chargé d'Emalon",
               "group": "Shaman",
               "group_fr": "Chaman",
+              "group_zh": "萨满祭司",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_chest_mail_raidshaman_l_01.jpg",
               "wowhead": "item=137616",
               "specs": [
@@ -6747,6 +7184,7 @@
               "name_fr": "Oeil du Néant distordu",
               "group": "Shaman",
               "group_fr": "Chaman",
+              "group_zh": "萨满祭司",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_ahnqiraj_02.jpg",
               "wowhead": "item=137050",
               "specs": [
@@ -6760,6 +7198,7 @@
               "name_fr": "Feu dans les profondeurs",
               "group": "Shaman",
               "group_fr": "Chaman",
+              "group_zh": "萨满祭司",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_chest_mail_raidshaman_m_01.jpg",
               "wowhead": "item=151785",
               "specs": [
@@ -6772,6 +7211,7 @@
               "name_fr": "Focalisateur de Jonat l'Ancien",
               "group": "Shaman",
               "group_fr": "Chaman",
+              "group_zh": "萨满祭司",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_96.jpg",
               "wowhead": "item=137051",
               "specs": [
@@ -6784,6 +7224,7 @@
               "name_fr": "Poing de pierre fermé de l'élémentaire gigantesque",
               "group": "Shaman",
               "group_fr": "Chaman",
+              "group_zh": "萨满祭司",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_stone_14.jpg",
               "wowhead": "item=147303"
             },
@@ -6793,6 +7234,7 @@
               "name_fr": "Mue de Nazjatar intacte",
               "group": "Shaman",
               "group_fr": "Chaman",
+              "group_zh": "萨满祭司",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_24.jpg",
               "wowhead": "item=137085",
               "specs": [
@@ -6805,6 +7247,7 @@
               "name_fr": "Rédemption de Nobundo",
               "group": "Shaman",
               "group_fr": "Chaman",
+              "group_zh": "萨满祭司",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_02.jpg",
               "wowhead": "item=137104",
               "specs": [
@@ -6817,6 +7260,7 @@
               "name_fr": "Mande-flots de prétorien",
               "group": "Shaman",
               "group_fr": "Chaman",
+              "group_zh": "萨满祭司",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_gauntlets_26.jpg",
               "wowhead": "item=137058",
               "specs": [
@@ -6829,6 +7273,7 @@
               "name_fr": "Ceinturon en proto-écaille en parfait état",
               "group": "Shaman",
               "group_fr": "Chaman",
+              "group_zh": "萨满祭司",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_mail_panda_b_01white.jpg",
               "wowhead": "item=137083",
               "specs": [
@@ -6841,6 +7286,7 @@
               "name_fr": "Coeur fumant",
               "group": "Shaman",
               "group_fr": "Chaman",
+              "group_zh": "萨满祭司",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_gauntlets_25.jpg",
               "wowhead": "item=151819",
               "specs": [
@@ -6854,6 +7300,7 @@
               "name_fr": "Ame du long-voyant",
               "group": "Shaman",
               "group_fr": "Chaman",
+              "group_zh": "萨满祭司",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_70_quest_ring2b.jpg",
               "wowhead": "item=151647"
             },
@@ -6863,6 +7310,7 @@
               "name_fr": "Voyage spirituel",
               "group": "Shaman",
               "group_fr": "Chaman",
+              "group_zh": "萨满祭司",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boot_mail_raidhunter_m_01.jpg",
               "wowhead": "item=138117",
               "specs": [
@@ -6875,6 +7323,7 @@
               "name_fr": "Orage tempétueux",
               "group": "Shaman",
               "group_fr": "Chaman",
+              "group_zh": "萨满祭司",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_mail_raidshaman_i_01.jpg",
               "wowhead": "item=137103",
               "specs": [
@@ -6887,6 +7336,7 @@
               "name_fr": "Pacte de sang du Trompeur",
               "group": "Shaman",
               "group_fr": "Chaman",
+              "group_zh": "萨满祭司",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boots_chain_07.jpg",
               "wowhead": "item=137035",
               "specs": [
@@ -6899,6 +7349,7 @@
               "name_fr": "Vague souvenir",
               "group": "Shaman",
               "group_fr": "Chaman",
+              "group_zh": "萨满祭司",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helm_mail_korkronshaman_d_01.jpg",
               "wowhead": "item=143732"
             },
@@ -6908,6 +7359,7 @@
               "name_fr": "Dernier acte de Belo'vir",
               "group": "Mage",
               "group_fr": "Mage",
+              "group_zh": "法师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_chest_cloth_80.jpg",
               "wowhead": "item=133977"
             },
@@ -6917,6 +7369,7 @@
               "name_fr": "Noyau infernal contenu",
               "group": "Mage",
               "group_fr": "Mage",
+              "group_zh": "法师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shoulder_cloth_raidwarlock_q_01.jpg",
               "wowhead": "item=151809",
               "specs": [
@@ -6929,6 +7382,7 @@
               "name_fr": "Corde d'infinité",
               "group": "Mage",
               "group_fr": "Mage",
+              "group_zh": "法师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_31.jpg",
               "wowhead": "item=132442",
               "specs": [
@@ -6941,6 +7395,7 @@
               "name_fr": "Diadème de feu draconique de Darckli",
               "group": "Mage",
               "group_fr": "Mage",
+              "group_zh": "法师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/spell_fire_fire.jpg",
               "wowhead": "item=132863",
               "specs": [
@@ -6953,6 +7408,7 @@
               "name_fr": "Spirale gravitationnelle",
               "group": "Mage",
               "group_fr": "Mage",
+              "group_zh": "法师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helmet_14.jpg",
               "wowhead": "item=144274",
               "specs": [
@@ -6965,6 +7421,7 @@
               "name_fr": "Ere glaciaire",
               "group": "Mage",
               "group_fr": "Mage",
+              "group_zh": "法师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shoulder_110.jpg",
               "wowhead": "item=144260",
               "specs": [
@@ -6977,6 +7434,7 @@
               "name_fr": "Toucher brûlant de Koralon",
               "group": "Mage",
               "group_fr": "Mage",
+              "group_zh": "法师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_cloth_raidmage_m_01.jpg",
               "wowhead": "item=132454",
               "specs": [
@@ -6989,6 +7447,7 @@
               "name_fr": "Emprise de dame Vashj",
               "group": "Mage",
               "group_fr": "Mage",
+              "group_zh": "法师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_gauntlets_52.jpg",
               "wowhead": "item=132411",
               "specs": [
@@ -7001,6 +7460,7 @@
               "name_fr": "Brassards bannis de Magtheridon",
               "group": "Mage",
               "group_fr": "Mage",
+              "group_zh": "法师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_07.jpg",
               "wowhead": "item=138140",
               "specs": [
@@ -7013,6 +7473,7 @@
               "name_fr": "Mantelet de fondateur du Kirin Tor",
               "group": "Mage",
               "group_fr": "Mage",
+              "group_zh": "法师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shoulder_94.jpg",
               "wowhead": "item=151808",
               "specs": [
@@ -7025,6 +7486,7 @@
               "name_fr": "Banderoles du roi-soleil",
               "group": "Mage",
               "group_fr": "Mage",
+              "group_zh": "法师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_robe_raidwarlock_j_01.jpg",
               "wowhead": "item=132406",
               "specs": [
@@ -7037,6 +7499,7 @@
               "name_fr": "Kilt mystique du maître des runes",
               "group": "Mage",
               "group_fr": "Mage",
+              "group_zh": "法师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_kilt_cloth_02.jpg",
               "wowhead": "item=132451",
               "specs": [
@@ -7049,6 +7512,7 @@
               "name_fr": "Brûle-pourpoings",
               "group": "Mage",
               "group_fr": "Mage",
+              "group_zh": "法师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_glove_cloth_raidpriest_p_01.jpg",
               "wowhead": "item=144355",
               "specs": [
@@ -7061,6 +7525,7 @@
               "name_fr": "Couvre-bras d'assaut de Rhonin",
               "group": "Mage",
               "group_fr": "Mage",
+              "group_zh": "法师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_35.jpg",
               "wowhead": "item=132413",
               "specs": [
@@ -7073,6 +7538,7 @@
               "name_fr": "Fragment de l'Exodar",
               "group": "Mage",
               "group_fr": "Mage",
+              "group_zh": "法师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_6_2raid_ring_2a.jpg",
               "wowhead": "item=132410"
             },
@@ -7082,6 +7548,7 @@
               "name_fr": "Fragments brisés de Sindragosa",
               "group": "Mage",
               "group_fr": "Mage",
+              "group_zh": "法师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helmet_133.jpg",
               "wowhead": "item=151810",
               "specs": [
@@ -7094,6 +7561,7 @@
               "name_fr": "Ame de l'archimage",
               "group": "Mage",
               "group_fr": "Mage",
+              "group_zh": "法师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_70_raid_ring2d.jpg",
               "wowhead": "item=151642"
             },
@@ -7103,6 +7571,7 @@
               "name_fr": "Poche anti-sort sans fond",
               "group": "Mage",
               "group_fr": "Mage",
+              "group_zh": "法师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_bag_felclothbag.jpg",
               "wowhead": "item=147298"
             },
@@ -7112,6 +7581,7 @@
               "name_fr": "Périple des Zann'esu",
               "group": "Mage",
               "group_fr": "Mage",
+              "group_zh": "法师",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_robe_pvpmage_d_01.jpg",
               "wowhead": "item=133970",
               "specs": [
@@ -7124,6 +7594,7 @@
               "name_fr": "Pyrogénie d'Alythess",
               "group": "Warlock",
               "group_fr": "Démoniste",
+              "group_zh": "术士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_65.jpg",
               "wowhead": "item=132460",
               "specs": [
@@ -7136,6 +7607,7 @@
               "name_fr": "Réceptacle des âmes",
               "group": "Warlock",
               "group_fr": "Démoniste",
+              "group_zh": "术士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_cloth_raidwarlock_n_01.jpg",
               "wowhead": "item=132456",
               "specs": [
@@ -7148,6 +7620,7 @@
               "name_fr": "Chaperon de dédain éternel",
               "group": "Warlock",
               "group_fr": "Démoniste",
+              "group_zh": "术士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helmet_152.jpg",
               "wowhead": "item=132394",
               "specs": [
@@ -7160,6 +7633,7 @@
               "name_fr": "Malédiction ultime de Kazzak",
               "group": "Warlock",
               "group_fr": "Démoniste",
+              "group_zh": "术士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_cloth_raidwarlock_i_01.jpg",
               "wowhead": "item=132374",
               "specs": [
@@ -7172,6 +7646,7 @@
               "name_fr": "Leçons sur l'espace-temps",
               "group": "Warlock",
               "group_fr": "Démoniste",
+              "group_zh": "术士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shoulder_robe_pvpwarlock_d_01.jpg",
               "wowhead": "item=144369",
               "specs": [
@@ -7184,6 +7659,7 @@
               "name_fr": "Entraves de magifrappe",
               "group": "Warlock",
               "group_fr": "Démoniste",
+              "group_zh": "术士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_07.jpg",
               "wowhead": "item=132407",
               "specs": [
@@ -7196,6 +7672,7 @@
               "name_fr": "Odr, châle des Ymirjars",
               "group": "Warlock",
               "group_fr": "Démoniste",
+              "group_zh": "术士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_cape_draenordungeon_c_04leather_base.jpg",
               "wowhead": "item=132375",
               "specs": [
@@ -7208,6 +7685,7 @@
               "name_fr": "Piliers de la Porte des ténèbres",
               "group": "Warlock",
               "group_fr": "Démoniste",
+              "group_zh": "术士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pants_robe_raidmage_i_01.jpg",
               "wowhead": "item=132357"
             },
@@ -7217,6 +7695,7 @@
               "name_fr": "Clé de poche d'un monde abandonné",
               "group": "Warlock",
               "group_fr": "Démoniste",
+              "group_zh": "术士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_orb_04.jpg",
               "wowhead": "item=147304"
             },
@@ -7226,6 +7705,7 @@
               "name_fr": "Corde de puissance de Lethtendris",
               "group": "Warlock",
               "group_fr": "Démoniste",
+              "group_zh": "术士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_04.jpg",
               "wowhead": "item=132457",
               "specs": [
@@ -7238,6 +7718,7 @@
               "name_fr": "Moisson du faucheur",
               "group": "Warlock",
               "group_fr": "Démoniste",
+              "group_zh": "术士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_cape_18.jpg",
               "wowhead": "item=144364",
               "specs": [
@@ -7250,6 +7731,7 @@
               "name_fr": "Rituel récurrent",
               "group": "Warlock",
               "group_fr": "Démoniste",
+              "group_zh": "术士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shoulder_cloth_raidwarlock_l_01.jpg",
               "wowhead": "item=132393",
               "specs": [
@@ -7262,6 +7744,7 @@
               "name_fr": "Frappe noire de Sacrocingle",
               "group": "Warlock",
               "group_fr": "Démoniste",
+              "group_zh": "术士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_66.jpg",
               "wowhead": "item=132378",
               "specs": [
@@ -7274,6 +7757,7 @@
               "name_fr": "Aigreur sin'dorei",
               "group": "Warlock",
               "group_fr": "Démoniste",
+              "group_zh": "术士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_44.jpg",
               "wowhead": "item=132379",
               "specs": [
@@ -7286,6 +7770,7 @@
               "name_fr": "Ame du seigneur du Néant",
               "group": "Warlock",
               "group_fr": "Démoniste",
+              "group_zh": "术士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_70_quest_ring7c.jpg",
               "wowhead": "item=151649"
             },
@@ -7295,6 +7780,7 @@
               "name_fr": "Entraves sans-sommeil de Streten",
               "group": "Warlock",
               "group_fr": "Démoniste",
+              "group_zh": "术士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_cloth_raidwarlock_p_01.jpg",
               "wowhead": "item=132381",
               "specs": [
@@ -7307,6 +7793,7 @@
               "name_fr": "Le maître moissonneur",
               "group": "Warlock",
               "group_fr": "Démoniste",
+              "group_zh": "术士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_chest_cloth_74.jpg",
               "wowhead": "item=151821"
             },
@@ -7316,6 +7803,7 @@
               "name_fr": "Loyauté de l'Éveilleur",
               "group": "Warlock",
               "group_fr": "Démoniste",
+              "group_zh": "术士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helm_cloth_raidwarlock_p_01.jpg",
               "wowhead": "item=144385",
               "specs": [
@@ -7328,6 +7816,7 @@
               "name_fr": "Sceau d'invocation supérieure de Wilfred",
               "group": "Warlock",
               "group_fr": "Démoniste",
+              "group_zh": "术士",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_78.jpg",
               "wowhead": "item=132369",
               "specs": [
@@ -7340,6 +7829,7 @@
               "name_fr": "Bandelettes martelées",
               "group": "Monk",
               "group_fr": "Moine",
+              "group_zh": "武僧",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_leather_raiddruid_p_01.jpg",
               "wowhead": "item=144277",
               "specs": [
@@ -7352,6 +7842,7 @@
               "name_fr": "Cenedril, réflecteur de haine",
               "group": "Monk",
               "group_fr": "Moine",
+              "group_zh": "武僧",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_cape_pandaria_b_02.jpg",
               "wowhead": "item=137019",
               "specs": [
@@ -7364,6 +7855,7 @@
               "name_fr": "Porte vers Nulle part",
               "group": "Monk",
               "group_fr": "Moine",
+              "group_zh": "武僧",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_cape_cataclysm_healer_b_01.jpg",
               "wowhead": "item=151784",
               "specs": [
@@ -7376,6 +7868,7 @@
               "name_fr": "Manchon de corne à boire",
               "group": "Monk",
               "group_fr": "Moine",
+              "group_zh": "武僧",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_08.jpg",
               "wowhead": "item=137097",
               "specs": [
@@ -7388,6 +7881,7 @@
               "name_fr": "Ei'thas, glisseurs lunaires d'Eramas",
               "group": "Monk",
               "group_fr": "Moine",
+              "group_zh": "武僧",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boots_leather_panda_b_01dark.jpg",
               "wowhead": "item=137028",
               "specs": [
@@ -7400,6 +7894,7 @@
               "name_fr": "Oeil de Collidus le Guetteur-Dimensionnel",
               "group": "Monk",
               "group_fr": "Moine",
+              "group_zh": "武僧",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_45.jpg",
               "wowhead": "item=137045",
               "specs": [
@@ -7412,6 +7907,7 @@
               "name_fr": "Brodequins de pierre de feu",
               "group": "Monk",
               "group_fr": "Moine",
+              "group_zh": "武僧",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boot_leather_raidmonk_m_01.jpg",
               "wowhead": "item=137027",
               "specs": [
@@ -7424,6 +7920,7 @@
               "name_fr": "Observation fondamentale",
               "group": "Monk",
               "group_fr": "Moine",
+              "group_zh": "武僧",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helm_leather_challengemonk_d_01.jpg",
               "wowhead": "item=137063",
               "specs": [
@@ -7436,6 +7933,7 @@
               "name_fr": "Echarpe apaisante de Gai Plin",
               "group": "Monk",
               "group_fr": "Moine",
+              "group_zh": "武僧",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_15.jpg",
               "wowhead": "item=137079",
               "specs": [
@@ -7448,6 +7946,7 @@
               "name_fr": "Boîte à secrets en jade sculpté à la main",
               "group": "Monk",
               "group_fr": "Moine",
+              "group_zh": "武僧",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/tradeskill_inscription_jadeserpent.jpg",
               "wowhead": "item=147299"
             },
@@ -7457,6 +7956,7 @@
               "name_fr": "Toucher interdit du maître caché",
               "group": "Monk",
               "group_fr": "Moine",
+              "group_zh": "武僧",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_gauntlet_leather_raidrogue_j_01.jpg",
               "wowhead": "item=137057",
               "specs": [
@@ -7469,6 +7969,7 @@
               "name_fr": "Joyau de l'abbaye perdue",
               "group": "Monk",
               "group_fr": "Moine",
+              "group_zh": "武僧",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_138.jpg",
               "wowhead": "item=137044",
               "specs": [
@@ -7481,6 +7982,7 @@
               "name_fr": "Eclipse de Katsuo",
               "group": "Monk",
               "group_fr": "Moine",
+              "group_zh": "武僧",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boots_05.jpg",
               "wowhead": "item=137029",
               "specs": [
@@ -7493,6 +7995,7 @@
               "name_fr": "Jambières de la Flamme noire",
               "group": "Monk",
               "group_fr": "Moine",
+              "group_zh": "武僧",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pants_leather_27.jpg",
               "wowhead": "item=137068",
               "specs": [
@@ -7505,6 +8008,7 @@
               "name_fr": "La Marche de la Légion",
               "group": "Monk",
               "group_fr": "Moine",
+              "group_zh": "武僧",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_ringwod_d4_3.jpg",
               "wowhead": "item=137220",
               "specs": [
@@ -7517,6 +8021,7 @@
               "name_fr": "Baudrier hivernal d'Ovyd",
               "group": "Monk",
               "group_fr": "Moine",
+              "group_zh": "武僧",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_leather_raidrogue_l_01.jpg",
               "wowhead": "item=138879",
               "specs": [
@@ -7529,6 +8034,7 @@
               "name_fr": "Prime de pétrichor",
               "group": "Monk",
               "group_fr": "Moine",
+              "group_zh": "武僧",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_41.jpg",
               "wowhead": "item=137096",
               "specs": [
@@ -7541,6 +8047,7 @@
               "name_fr": "Tunique perdue de Sal'salabim",
               "group": "Monk",
               "group_fr": "Moine",
+              "group_zh": "武僧",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_chest_leather_pvpmonk_o_01.jpg",
               "wowhead": "item=137016",
               "specs": [
@@ -7553,6 +8060,7 @@
               "name_fr": "Refuge de Rin",
               "group": "Monk",
               "group_fr": "Moine",
+              "group_zh": "武僧",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_leather_pvpdruid_o_01robe.jpg",
               "wowhead": "item=144340",
               "specs": [
@@ -7565,6 +8073,7 @@
               "name_fr": "Ame du grand maître",
               "group": "Monk",
               "group_fr": "Moine",
+              "group_zh": "武僧",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_119.jpg",
               "wowhead": "item=151643"
             },
@@ -7574,6 +8083,7 @@
               "name_fr": "Dernier souffle de Brune d'Orage",
               "group": "Monk",
               "group_fr": "Moine",
+              "group_zh": "武僧",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shoulder_leather_pvpmonk_g_01.jpg",
               "wowhead": "item=151788",
               "specs": [
@@ -7586,6 +8096,7 @@
               "name_fr": "Condensateur de l'empereur",
               "group": "Monk",
               "group_fr": "Moine",
+              "group_zh": "武僧",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_chest_leather_raidrogue_l_01.jpg",
               "wowhead": "item=144239",
               "specs": [
@@ -7598,6 +8109,7 @@
               "name_fr": "Le vent souffle",
               "group": "Monk",
               "group_fr": "Moine",
+              "group_zh": "武僧",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helmet_leather_raidmonk_l_01.jpg",
               "wowhead": "item=151811",
               "specs": [
@@ -7610,6 +8122,7 @@
               "name_fr": "Spallières de l'unisson",
               "group": "Monk",
               "group_fr": "Moine",
+              "group_zh": "武僧",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shoulder_leather_legionquest100_b_01.jpg",
               "wowhead": "item=137073",
               "specs": [
@@ -7622,6 +8135,7 @@
               "name_fr": "Coups de fouet d'Ailuro",
               "group": "Druid",
               "group_fr": "Druide",
+              "group_zh": "德鲁伊",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boots_leather_8.jpg",
               "wowhead": "item=137024",
               "specs": [
@@ -7634,6 +8148,7 @@
               "name_fr": "Sagesse d'Aman'Thul",
               "group": "Druid",
               "group_fr": "Druide",
+              "group_zh": "德鲁伊",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shoulder_leather_raidmonk_n_01.jpg",
               "wowhead": "item=137072",
               "specs": [
@@ -7646,6 +8161,7 @@
               "name_fr": "Coiffure de béhémoth",
               "group": "Druid",
               "group_fr": "Druide",
+              "group_zh": "德鲁伊",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helmet_leather_draenorhonors2_c_01.jpg",
               "wowhead": "item=151801",
               "specs": [
@@ -7658,6 +8174,7 @@
               "name_fr": "Chant du caméléon",
               "group": "Druid",
               "group_fr": "Druide",
+              "group_zh": "德鲁伊",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helmet_153.jpg",
               "wowhead": "item=151783",
               "specs": [
@@ -7670,6 +8187,7 @@
               "name_fr": "Chevalière chatoyante",
               "group": "Druid",
               "group_fr": "Druide",
+              "group_zh": "德鲁伊",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_ring_firelands_2.jpg",
               "wowhead": "item=137040",
               "specs": [
@@ -7682,6 +8200,7 @@
               "name_fr": "Double détermination",
               "group": "Druid",
               "group_fr": "Druide",
+              "group_zh": "德鲁伊",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_6_2raid_ring_4b.jpg",
               "wowhead": "item=137041",
               "specs": [
@@ -7694,6 +8213,7 @@
               "name_fr": "Edraith, liens d'Aglaya",
               "group": "Druid",
               "group_fr": "Druide",
+              "group_zh": "德鲁伊",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_leather_legionendgame_c_01.jpg",
               "wowhead": "item=137095",
               "specs": [
@@ -7706,6 +8226,7 @@
               "name_fr": "Ekospectre, créateur de mondes",
               "group": "Druid",
               "group_fr": "Druide",
+              "group_zh": "德鲁伊",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_chest_plate_raiddeathknightmythic_p_01.jpg",
               "wowhead": "item=137015"
             },
@@ -7715,6 +8236,7 @@
               "name_fr": "Ecrin éternel d'Elize",
               "group": "Druid",
               "group_fr": "Druide",
+              "group_zh": "德鲁伊",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pants_leather_panda_b_02.jpg",
               "wowhead": "item=137067",
               "specs": [
@@ -7727,6 +8249,7 @@
               "name_fr": "Essence d'infusion",
               "group": "Druid",
               "group_fr": "Druide",
+              "group_zh": "德鲁伊",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boot_leather_raiddruid_p_01.jpg",
               "wowhead": "item=137026",
               "specs": [
@@ -7739,6 +8262,7 @@
               "name_fr": "Estropieuses flamboyantes",
               "group": "Druid",
               "group_fr": "Druide",
+              "group_zh": "德鲁伊",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pants_leather_03.jpg",
               "wowhead": "item=144354",
               "specs": [
@@ -7751,6 +8275,7 @@
               "name_fr": "Fureur de la nature",
               "group": "Druid",
               "group_fr": "Druide",
+              "group_zh": "德鲁伊",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_cape_draenorquest90_b_03_mail.jpg",
               "wowhead": "item=151802",
               "specs": [
@@ -7763,6 +8288,7 @@
               "name_fr": "Gangressence impeccable",
               "group": "Druid",
               "group_fr": "Druide",
+              "group_zh": "德鲁伊",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_ring_mop13.jpg",
               "wowhead": "item=137039",
               "specs": [
@@ -7775,6 +8301,7 @@
               "name_fr": "La Dame et l'Enfant",
               "group": "Druid",
               "group_fr": "Druide",
+              "group_zh": "德鲁伊",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shoulder_leather_draenorcrafted_d_01_alliance.jpg",
               "wowhead": "item=144295",
               "specs": [
@@ -7787,6 +8314,7 @@
               "name_fr": "Cache cerclée de racines vivantes",
               "group": "Druid",
               "group_fr": "Druide",
+              "group_zh": "德鲁伊",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/spell_nature_stranglevines.jpg",
               "wowhead": "item=147296"
             },
@@ -7796,6 +8324,7 @@
               "name_fr": "Bandelettes de loofa",
               "group": "Druid",
               "group_fr": "Druide",
+              "group_zh": "德鲁伊",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_leather_raiddruid_p_01.jpg",
               "wowhead": "item=137056",
               "specs": [
@@ -7809,6 +8338,7 @@
               "name_fr": "Calembour spirituel de Chênecœur",
               "group": "Druid",
               "group_fr": "Druide",
+              "group_zh": "德鲁伊",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helm_leather_raiddruid_m_01.jpg",
               "wowhead": "item=144432",
               "specs": [
@@ -7821,6 +8351,7 @@
               "name_fr": "Intuition d'Oneth",
               "group": "Druid",
               "group_fr": "Druide",
+              "group_zh": "德鲁伊",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_40.jpg",
               "wowhead": "item=137092",
               "specs": [
@@ -7833,6 +8364,7 @@
               "name_fr": "Promesse d'Elune, déesse de la lune",
               "group": "Druid",
               "group_fr": "Druide",
+              "group_zh": "德鲁伊",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boots_leather_raiddruid_j_01.jpg",
               "wowhead": "item=137023",
               "specs": [
@@ -7845,6 +8377,7 @@
               "name_fr": "Clair de lune radieux",
               "group": "Druid",
               "group_fr": "Druide",
+              "group_zh": "德鲁伊",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_cape_felfire_raid_d_01.jpg",
               "wowhead": "item=151800",
               "specs": [
@@ -7857,6 +8390,7 @@
               "name_fr": "Prise de Cielsec",
               "group": "Druid",
               "group_fr": "Druide",
+              "group_zh": "德鲁伊",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boots_cloth_07.jpg",
               "wowhead": "item=137025",
               "specs": [
@@ -7869,6 +8403,7 @@
               "name_fr": "Ame de l'archidruide",
               "group": "Druid",
               "group_fr": "Druide",
+              "group_zh": "德鲁伊",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_70_raid_ring6a.jpg",
               "wowhead": "item=151636"
             },
@@ -7878,6 +8413,7 @@
               "name_fr": "Larme pétrifiée d'Elune",
               "group": "Druid",
               "group_fr": "Druide",
+              "group_zh": "德鲁伊",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_pearlring2.jpg",
               "wowhead": "item=137042",
               "specs": [
@@ -7890,6 +8426,7 @@
               "name_fr": "Conseil du titan noir",
               "group": "Druid",
               "group_fr": "Druide",
+              "group_zh": "德鲁伊",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_belt_leather_raidrogue_l_01.jpg",
               "wowhead": "item=137078",
               "specs": [
@@ -7902,6 +8439,7 @@
               "name_fr": "Le Capturêve d'émeraude",
               "group": "Druid",
               "group_fr": "Druide",
+              "group_zh": "德鲁伊",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helmet_81.jpg",
               "wowhead": "item=137062",
               "specs": [
@@ -7914,6 +8452,7 @@
               "name_fr": "Etreinte du Modeleur",
               "group": "Druid",
               "group_fr": "Druide",
+              "group_zh": "德鲁伊",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_gauntlets_20.jpg",
               "wowhead": "item=137094",
               "specs": [
@@ -7926,6 +8465,7 @@
               "name_fr": "Caresse de X'oni",
               "group": "Druid",
               "group_fr": "Druide",
+              "group_zh": "德鲁伊",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_glove_leather_raidrogue_m_01.jpg",
               "wowhead": "item=144242",
               "specs": [
@@ -7938,6 +8478,7 @@
               "name_fr": "Achor, la faim éternelle",
               "group": "Demon Hunter",
               "group_fr": "Chasseur de démons",
+              "group_zh": "恶魔猎手",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_chest_leather_05.jpg",
               "wowhead": "item=137014",
               "specs": [
@@ -7950,6 +8491,7 @@
               "name_fr": "Colère des demi-géants",
               "group": "Demon Hunter",
               "group_fr": "Chasseur de démons",
+              "group_zh": "恶魔猎手",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_60pvp_ring1a.jpg",
               "wowhead": "item=137038",
               "specs": [
@@ -7962,6 +8504,7 @@
               "name_fr": "Théorie du chaos",
               "group": "Demon Hunter",
               "group_fr": "Chasseur de démons",
+              "group_zh": "恶魔猎手",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_cape_draenorraid_d_01plate_dk.jpg",
               "wowhead": "item=151798",
               "specs": [
@@ -7974,6 +8517,7 @@
               "name_fr": "Cape de gangreflammes",
               "group": "Demon Hunter",
               "group_fr": "Chasseur de démons",
+              "group_zh": "恶魔猎手",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_cape_15.jpg",
               "wowhead": "item=137066",
               "specs": [
@@ -7986,6 +8530,7 @@
               "name_fr": "Folie des grandeurs",
               "group": "Demon Hunter",
               "group_fr": "Chasseur de démons",
+              "group_zh": "恶魔猎手",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shoulder_51.jpg",
               "wowhead": "item=144279",
               "specs": [
@@ -7998,6 +8543,7 @@
               "name_fr": "Sacoche scellée par l'âme du tueur de démons",
               "group": "Demon Hunter",
               "group_fr": "Chasseur de démons",
+              "group_zh": "恶魔猎手",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_bag_soulbag.jpg",
               "wowhead": "item=147295"
             },
@@ -8007,6 +8553,7 @@
               "name_fr": "Fragment de la prison du Traître",
               "group": "Demon Hunter",
               "group_fr": "Chasseur de démons",
+              "group_zh": "恶魔猎手",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_134.jpg",
               "wowhead": "item=138854",
               "specs": [
@@ -8019,6 +8566,7 @@
               "name_fr": "Kirel Narak",
               "group": "Demon Hunter",
               "group_fr": "Chasseur de démons",
+              "group_zh": "恶魔猎手",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boots_leather_dungeonleather_c_06.jpg",
               "wowhead": "item=138949",
               "specs": [
@@ -8031,6 +8579,7 @@
               "name_fr": "Sacrifice de Loramus Thalipedes",
               "group": "Demon Hunter",
               "group_fr": "Chasseur de démons",
+              "group_zh": "恶魔猎手",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_boot_leather_raiddruid_k_01.jpg",
               "wowhead": "item=137022",
               "specs": [
@@ -8043,6 +8592,7 @@
               "name_fr": "Stabilisateurs bioniques mo'arg",
               "group": "Demon Hunter",
               "group_fr": "Chasseur de démons",
+              "group_zh": "恶魔猎手",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_leather_raidrogue_n_01.jpg",
               "wowhead": "item=137090",
               "specs": [
@@ -8055,6 +8605,7 @@
               "name_fr": "Etreinte de l'oubli",
               "group": "Demon Hunter",
               "group_fr": "Chasseur de démons",
+              "group_zh": "恶魔猎手",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_leather_raiddruid_m_01pant.jpg",
               "wowhead": "item=151799",
               "specs": [
@@ -8067,6 +8618,7 @@
               "name_fr": "Regard acéré de Raddon",
               "group": "Demon Hunter",
               "group_fr": "Chasseur de démons",
+              "group_zh": "恶魔猎手",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_bandana_03.jpg",
               "wowhead": "item=137061",
               "specs": [
@@ -8079,6 +8631,7 @@
               "name_fr": "Espauliers de maître des runes",
               "group": "Demon Hunter",
               "group_fr": "Chasseur de démons",
+              "group_zh": "恶魔猎手",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shoulder_105.jpg",
               "wowhead": "item=137071",
               "specs": [
@@ -8091,6 +8644,7 @@
               "name_fr": "Ame du tueur",
               "group": "Demon Hunter",
               "group_fr": "Chasseur de démons",
+              "group_zh": "恶魔猎手",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_70_dungeon_ring6a.jpg",
               "wowhead": "item=151639"
             },
@@ -8100,6 +8654,7 @@
               "name_fr": "Esprit de la flamme noire",
               "group": "Demon Hunter",
               "group_fr": "Chasseur de démons",
+              "group_zh": "恶魔猎手",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_glove_leather_legionendgame_c_01.jpg",
               "wowhead": "item=144292",
               "specs": [
@@ -8112,6 +8667,7 @@
               "name_fr": "Protège-bras égarés du Souilleur",
               "group": "Demon Hunter",
               "group_fr": "Chasseur de démons",
+              "group_zh": "恶魔猎手",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_bracer_leather_legionquest100_b_01.jpg",
               "wowhead": "item=137091",
               "specs": [
@@ -8129,6 +8685,7 @@
     {
       "title": "Draenor",
       "title_fr": "Draenor",
+      "title_zh": "德拉诺",
       "icon": "https://wow.zamimg.com/images/wow/icons/large/achievement_zone_draenor_01.jpg",
       "groups": [
         {
@@ -8138,12 +8695,14 @@
               "name": "Dark Portal introduction (Tanaan Jungle)",
               "status": "progress",
               "name_fr": "Introduction de la Porte des Ténèbres (jungle de Tanaan)",
+              "name_zh": "黑暗之门介绍（塔纳安丛林）",
               "icon": "images/systemes/achievement_zone_tanaanjungle.jpg"
             },
             {
               "name": "Garrison introduction quests",
               "status": "working",
               "name_fr": "Quêtes d'introduction du fief",
+              "name_zh": "要塞介绍任务",
               "icon": "images/fief/achievement_garrison_tier01_alliance.jpg",
               "parts": [
                 {
@@ -8160,12 +8719,14 @@
               "name": "Warlords of Draenor zones",
               "status": "partial",
               "name_fr": "Zones de Warlords of Draenor",
+              "name_zh": "德拉诺之王区域",
               "icon": "images/systemes/achievement_zone_draenor_01.jpg"
             },
             {
               "name": "Ashran",
               "status": "working",
               "name_fr": "Ashran",
+              "name_zh": "阿什兰",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/achievement_zone_ashran.jpg"
             }
           ]
@@ -8177,59 +8738,69 @@
     {
       "title": "Dungeons and raids",
       "title_fr": "Donjons et raids",
+      "title_zh": "地下城与团队副本",
       "layout": "hero",
       "icon": "https://wow.zamimg.com/images/wow/icons/large/achievement_dungeon_arakkoaspires.jpg",
       "groups": [
         {
           "title": "Dungeons",
           "title_fr": "Donjons",
+          "title_zh": "地下城",
           "items": [
             {
               "name": "Bloodmaul Slag Mines",
               "status": "untested",
               "name_fr": "Mine de la Masse-Sanglante",
+              "name_zh": "血槌炉渣矿井",
               "image": "images/draenor/bloodmaul.jpg"
             },
             {
               "name": "Iron Docks",
               "status": "broken",
               "name_fr": "Quais de Fer",
+              "name_zh": "钢铁码头",
               "image": "images/draenor/iron_docks.jpg"
             },
             {
               "name": "Auchindoun",
               "status": "partial",
               "name_fr": "Auchindoun",
+              "name_zh": "奥金顿",
               "image": "images/draenor/auchindoun.jpg"
             },
             {
               "name": "Skyreach",
               "status": "partial",
               "name_fr": "Orée-du-Ciel",
+              "name_zh": "通天峰",
               "image": "images/draenor/skyreach.jpg"
             },
             {
               "name": "Grimrail Depot",
               "status": "broken",
               "name_fr": "Dépôt de Tristerail",
+              "name_zh": "恐轨车站",
               "image": "images/draenor/grimrail_depot.jpg"
             },
             {
               "name": "Shadowmoon Burial Grounds",
               "status": "untested",
               "name_fr": "Terres sacrées d'Ombrelune",
+              "name_zh": "影月墓地",
               "image": "images/draenor/shadowmoon.jpg"
             },
             {
               "name": "The Everbloom",
               "status": "untested",
               "name_fr": "La Flore éternelle",
+              "name_zh": "永茂林地",
               "image": "images/draenor/everbloom.jpg"
             },
             {
               "name": "Upper Blackrock Spire",
               "status": "untested",
               "name_fr": "Sommet du pic Rochenoire",
+              "name_zh": "黑石塔上层",
               "image": "images/draenor/upper_blackrock_spire.jpg"
             }
           ]
@@ -8237,23 +8808,27 @@
         {
           "title": "Raids",
           "title_fr": "Raids",
+          "title_zh": "团队副本",
           "items": [
             {
               "name": "Highmaul",
               "status": "untested",
               "name_fr": "Cognefort",
+              "name_zh": "悬槌堡",
               "image": "images/draenor/highmaul.jpg"
             },
             {
               "name": "Blackrock Foundry",
               "status": "untested",
               "name_fr": "Fonderie des Rochenoires",
+              "name_zh": "黑石铸造厂",
               "image": "images/draenor/blackrock_foundry.jpg"
             },
             {
               "name": "Hellfire Citadel",
               "status": "untested",
               "name_fr": "Citadelle des Flammes infernales",
+              "name_zh": "地狱火堡垒",
               "image": "images/draenor/hellfire_citadel.jpg"
             }
           ]
@@ -8265,6 +8840,7 @@
     {
       "title": "Scenarios",
       "title_fr": "Scénarios",
+      "title_zh": "场景战役",
       "icon": "https://wow.zamimg.com/images/wow/icons/large/achievement_zone_talador.jpg",
       "groups": [
         {
@@ -8278,7 +8854,8 @@
             {
               "name": "Defense of Karabor",
               "status": "partial",
-              "name_fr": "La défense de Karabor"
+              "name_fr": "La défense de Karabor",
+              "name_zh": "卡拉波保卫战"
             },
             {
               "name": "Battle of Thunder Pass",
@@ -8309,6 +8886,7 @@
     {
       "title": "World bosses",
       "title_fr": "Boss mondiaux",
+      "title_zh": "世界首领",
       "icon": "images/boss/rukhmar.png",
       "groups": [
         {
@@ -8318,6 +8896,7 @@
               "name": "Rukhmar",
               "status": "untested",
               "name_fr": "Rukhmar",
+              "name_zh": "鲁克玛",
               "icon": "images/boss/rukhmar.png"
             },
             {
@@ -8347,27 +8926,32 @@
     {
       "title": "Garrison",
       "title_fr": "Fief",
+      "title_zh": "要塞",
       "icon": "images/fief/achievement_garrison_tier03_alliance.jpg",
       "groups": [
         {
           "title": "Garrison",
           "title_fr": "Fief",
+          "title_zh": "要塞",
           "items": [
             {
               "name": "Garrison (overall)",
               "status": "progress",
               "name_fr": "Fief (ensemble)",
+              "name_zh": "要塞（总体）",
               "icon": "images/fief/achievement_garrison_tier03_alliance.jpg"
             },
             {
               "name": "Garrison invasions",
               "name_fr": "Invasions du fief",
+              "name_zh": "要塞入侵",
               "status": "partial",
               "icon": "images/fief/achievement_garrison_invasion.jpg"
             },
             {
               "name": "Apexis assaults",
               "name_fr": "Assauts Apexis",
+              "name_zh": "埃匹希斯突袭",
               "status": "partial",
               "icon": "images/fief/inv_apexis_draenor.jpg"
             }
@@ -8376,85 +8960,106 @@
         {
           "title": "Small buildings",
           "title_fr": "Petits bâtiments",
+          "title_zh": "小型建筑",
           "items": [
             {
               "name": "Alchemy Lab",
               "name_fr": "Laboratoire d’alchimie",
+              "name_zh": "炼金实验室",
               "status": "untested",
               "detail": "Levels 1 to 3",
               "detail_fr": "Niveaux 1 à 3",
+              "detail_zh": "1 至 3 级",
               "icon": "images/fief/trade_alchemy.jpg"
             },
             {
               "name": "Enchanter's Study",
               "name_fr": "Cabinet d’enchanteur",
+              "name_zh": "附魔师书房",
               "status": "untested",
               "detail": "Levels 1 to 3",
               "detail_fr": "Niveaux 1 à 3",
+              "detail_zh": "1 至 3 级",
               "icon": "images/fief/trade_engraving.jpg"
             },
             {
               "name": "Engineering Works",
               "name_fr": "Pôle d’ingénierie",
+              "name_zh": "工程厂",
               "status": "untested",
               "detail": "Levels 1 to 3",
               "detail_fr": "Niveaux 1 à 3",
+              "detail_zh": "1 至 3 级",
               "icon": "images/fief/trade_engineering.jpg"
             },
             {
               "name": "Scribe's Quarters",
               "name_fr": "Étude de scribe",
+              "name_zh": "铭文师居所",
               "status": "untested",
               "detail": "Levels 1 to 3",
               "detail_fr": "Niveaux 1 à 3",
+              "detail_zh": "1 至 3 级",
               "icon": "images/fief/inv_inscription_tradeskill01.jpg"
             },
             {
               "name": "Gem Boutique",
               "name_fr": "Boutique de gemmes",
+              "name_zh": "珠宝店",
               "status": "untested",
               "detail": "Levels 1 to 3",
               "detail_fr": "Niveaux 1 à 3",
+              "detail_zh": "1 至 3 级",
               "icon": "images/fief/inv_misc_gem_01.jpg"
             },
             {
               "name": "The Tannery",
               "name_fr": "Tannerie",
+              "name_zh": "制革厂",
               "status": "untested",
               "detail": "Levels 1 to 3",
               "detail_fr": "Niveaux 1 à 3",
+              "detail_zh": "1 至 3 级",
               "icon": "images/fief/inv_misc_armorkit_17.jpg"
             },
             {
               "name": "Tailoring Emporium",
               "name_fr": "Atelier de couture",
+              "name_zh": "裁缝店",
               "status": "untested",
               "detail": "Levels 1 to 3",
               "detail_fr": "Niveaux 1 à 3",
+              "detail_zh": "1 至 3 级",
               "icon": "images/fief/trade_tailoring.jpg"
             },
             {
               "name": "The Forge",
               "name_fr": "Forge",
+              "name_zh": "锻造厂",
               "status": "untested",
               "detail": "Levels 1 to 3",
               "detail_fr": "Niveaux 1 à 3",
+              "detail_zh": "1 至 3 级",
               "icon": "images/fief/trade_blacksmithing.jpg"
             },
             {
               "name": "Salvage Yard",
               "name_fr": "Centre de tri",
+              "name_zh": "废料场",
               "status": "untested",
               "detail": "Levels 1 to 3",
               "detail_fr": "Niveaux 1 à 3",
+              "detail_zh": "1 至 3 级",
               "icon": "images/fief/garrison_building_salvageyard.jpg"
             },
             {
               "name": "Storehouse",
               "name_fr": "Entrepôt",
+              "name_zh": "仓库",
               "status": "untested",
               "detail": "Levels 1 to 3",
               "detail_fr": "Niveaux 1 à 3",
+              "detail_zh": "1 至 3 级",
               "icon": "images/fief/garrison_building_storehouse.jpg"
             }
           ]
@@ -8462,45 +9067,56 @@
         {
           "title": "Medium buildings",
           "title_fr": "Bâtiments moyens",
+          "title_zh": "中型建筑",
           "items": [
             {
               "name": "Barn",
               "name_fr": "Grange",
+              "name_zh": "谷仓",
               "status": "untested",
               "detail": "Levels 1 to 3",
               "detail_fr": "Niveaux 1 à 3",
+              "detail_zh": "1 至 3 级",
               "icon": "images/fief/garrison_building_barn.jpg"
             },
             {
               "name": "Gladiator's Sanctum",
               "name_fr": "Sanctum du Gladiateur",
+              "name_zh": "角斗士圣殿",
               "status": "untested",
               "detail": "Levels 1 to 3",
               "detail_fr": "Niveaux 1 à 3",
+              "detail_zh": "1 至 3 级",
               "icon": "images/fief/garrison_building_sparringarena.jpg"
             },
             {
               "name": "Lumber Mill",
               "name_fr": "Scierie",
+              "name_zh": "伐木场",
               "status": "untested",
               "detail": "Levels 1 to 3",
               "detail_fr": "Niveaux 1 à 3",
+              "detail_zh": "1 至 3 级",
               "icon": "images/fief/garrison_building_lumbermill.jpg"
             },
             {
               "name": "Trading Post",
               "name_fr": "Comptoir",
+              "name_zh": "贸易站",
               "status": "untested",
               "detail": "Levels 1 to 3",
               "detail_fr": "Niveaux 1 à 3",
+              "detail_zh": "1 至 3 级",
               "icon": "images/fief/garrison_building_tradingpost.jpg"
             },
             {
               "name": "Lunarfall Inn / Frostwall Tavern",
               "name_fr": "Auberge de Chutelune / Taverne de Mur-de-Givre",
+              "name_zh": "月落旅店 / 霜墙酒馆",
               "status": "untested",
               "detail": "Levels 1 to 3",
               "detail_fr": "Niveaux 1 à 3",
+              "detail_zh": "1 至 3 级",
               "icon": "images/fief/inv_misc_rune_01.jpg"
             }
           ]
@@ -8508,45 +9124,56 @@
         {
           "title": "Large buildings",
           "title_fr": "Grands bâtiments",
+          "title_zh": "大型建筑",
           "items": [
             {
               "name": "Barracks",
               "name_fr": "Caserne",
+              "name_zh": "兵营",
               "status": "untested",
               "detail": "Levels 1 to 3",
               "detail_fr": "Niveaux 1 à 3",
+              "detail_zh": "1 至 3 级",
               "icon": "images/fief/garrison_building_barracks.jpg"
             },
             {
               "name": "Dwarven Bunker / War Mill",
               "name_fr": "Fortin nain / Usine de guerre",
+              "name_zh": "矮人地堡 / 战争磨坊",
               "status": "untested",
               "detail": "Levels 1 to 3",
               "detail_fr": "Niveaux 1 à 3",
+              "detail_zh": "1 至 3 级",
               "icon": "images/fief/garrison_building_armory.jpg"
             },
             {
               "name": "Gnomish Gearworks / Goblin Workshop",
               "name_fr": "Atelier gnome / Atelier gobelin",
+              "name_zh": "侏儒齿轮厂 / 地精作坊",
               "status": "untested",
               "detail": "Levels 1 to 3",
               "detail_fr": "Niveaux 1 à 3",
+              "detail_zh": "1 至 3 级",
               "icon": "images/fief/garrison_building_workshop.jpg"
             },
             {
               "name": "Mage Tower / Spirit Lodge",
               "name_fr": "Tour des mages / Autel des esprits",
+              "name_zh": "法师塔 / 灵魂小屋",
               "status": "untested",
               "detail": "Levels 1 to 3",
               "detail_fr": "Niveaux 1 à 3",
+              "detail_zh": "1 至 3 级",
               "icon": "images/fief/garrison_building_magetower.jpg"
             },
             {
               "name": "Stables",
               "name_fr": "Écuries",
+              "name_zh": "兽栏",
               "status": "untested",
               "detail": "Levels 1 to 3",
               "detail_fr": "Niveaux 1 à 3",
+              "detail_zh": "1 至 3 级",
               "icon": "images/fief/garrison_building_stables.jpg"
             }
           ]
@@ -8554,53 +9181,66 @@
         {
           "title": "Special buildings",
           "title_fr": "Bâtiments spéciaux",
+          "title_zh": "特殊建筑",
           "items": [
             {
               "name": "Town hall (garrison level)",
               "name_fr": "Hôtel de ville (niveau du fief)",
+              "name_zh": "市政厅（要塞等级）",
               "status": "untested",
               "detail": "Levels 1 to 3",
               "detail_fr": "Niveaux 1 à 3",
+              "detail_zh": "1 至 3 级",
               "icon": "images/fief/achievement_garrison_tier01_alliance.jpg"
             },
             {
               "name": "Herb Garden",
               "name_fr": "Jardin de simples",
+              "name_zh": "草药园",
               "status": "untested",
               "detail": "Levels 1 to 3",
               "detail_fr": "Niveaux 1 à 3",
+              "detail_zh": "1 至 3 级",
               "icon": "images/fief/inv_misc_herb_sansamroot.jpg"
             },
             {
               "name": "Lunarfall Excavation / Frostwall Mines",
               "name_fr": "Excavation de Chutelune / Mine de Mur-de-Givre",
+              "name_zh": "月落挖掘场 / 霜墙矿井",
               "status": "untested",
               "detail": "Levels 1 to 3",
               "detail_fr": "Niveaux 1 à 3",
+              "detail_zh": "1 至 3 级",
               "icon": "images/fief/trade_mining.jpg"
             },
             {
               "name": "Fishing Shack",
               "name_fr": "Cabane de pêche",
+              "name_zh": "渔人小屋",
               "status": "untested",
               "detail": "Levels 1 to 3",
               "detail_fr": "Niveaux 1 à 3",
+              "detail_zh": "1 至 3 级",
               "icon": "images/fief/trade_fishing.jpg"
             },
             {
               "name": "Menagerie",
               "name_fr": "Ménagerie",
+              "name_zh": "动物园",
               "status": "untested",
               "detail": "Levels 1 to 3",
               "detail_fr": "Niveaux 1 à 3",
+              "detail_zh": "1 至 3 级",
               "icon": "images/fief/garrison_building_menagerie.jpg"
             },
             {
               "name": "Lunarfall Shipyard / Frostwall Shipyard",
               "name_fr": "Chantier naval de Chutelune / Chantier naval de Mur-de-Givre",
+              "name_zh": "月落船坞 / 霜墙船坞",
               "status": "untested",
               "detail": "Levels 1 to 3",
               "detail_fr": "Niveaux 1 à 3",
+              "detail_zh": "1 至 3 级",
               "icon": "images/fief/inv_garrison_cargoship.jpg"
             }
           ]
@@ -8614,17 +9254,20 @@
     {
       "id": "general",
       "title": "General",
-      "title_fr": "Général"
+      "title_fr": "Général",
+      "title_zh": "综合"
     },
     {
       "id": "legion",
       "title": "Legion",
-      "title_fr": "Legion"
+      "title_fr": "Legion",
+      "title_zh": "军团再临"
     },
     {
       "id": "draenor",
       "title": "Warlords of Draenor",
-      "title_fr": "Warlords of Draenor"
+      "title_fr": "Warlords of Draenor",
+      "title_zh": "德拉诺之王"
     }
   ]
 }

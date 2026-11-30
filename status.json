@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-30",
   "sections": [
     {
       "title": "Systems",
@@ -106,7 +106,7 @@
             },
             {
               "name": "PvP seasons",
-              "status": "progress",
+              "status": "working",
               "name_fr": "Saisons JcJ",
               "name_zh": "PvP 赛季",
               "icon": "images/systemes/achievement_featsofstrength_gladiator_10.jpg"

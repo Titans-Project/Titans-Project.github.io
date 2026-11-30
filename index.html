@@ -71,8 +71,13 @@ button { font: inherit; color: inherit; }
 .hero-links a:hover { border-color: #b9ee74; background: rgba(185,238,116,.1); }
 .hero-links .muted { color: #93a08a; font-size: 13px; }
 .lang { display: inline-flex; border: 1px solid rgba(185,238,116,.3); border-radius: 999px; padding: 3px; background: rgba(0,0,0,.3); }
-.lang button { border: 0; background: none; padding: 4px 12px; border-radius: 999px; cursor: pointer; font-size: 13px; font-weight: 600; color: #b5c2a7; }
-.lang button[aria-pressed="true"] { background: #8fd13f; color: #10160a; }
+.lang button { border: 0; background: none; padding: 5px 10px; border-radius: 999px; cursor: pointer; display: inline-flex; align-items: center; opacity: .6; }
+.lang button:hover { opacity: 1; }
+.lang .flag { display: block; border-radius: 2px; box-shadow: 0 0 0 1px rgba(0,0,0,.35); }
+.lang button[aria-pressed="true"] { background: #8fd13f; opacity: 1; }
+/* chinois : les polices du site n'ont pas les caractères chinois, on choisit une police système lisible */
+html[lang="zh-CN"] body, html[lang="zh-CN"] button, html[lang="zh-CN"] input { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif; }
+html[lang="zh-CN"] .gradient-title, html[lang="zh-CN"] h2.era { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif; font-weight: 700; }
 
 /* tabs */
 .tabs { display: flex; gap: 4px; margin-top: 26px; }
@@ -318,7 +323,7 @@ footer { color: var(--muted); font-size: 13px; border-top: 1px solid var(--line)
         </div>
       </div>
       <div class="lang" role="group" aria-label="Language">
-        <button data-lang="fr">FR</button><button data-lang="en">EN</button>
+        <button data-lang="fr" title="Français" aria-label="Français"><svg class="flag" viewBox="0 0 30 20" width="24" height="16" aria-hidden="true" focusable="false"><rect width="10" height="20" fill="#0055A4"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#EF4135"/></svg></button><button data-lang="en" title="English" aria-label="English"><svg class="flag" viewBox="0 0 30 20" width="24" height="16" aria-hidden="true" focusable="false"><rect width="30" height="20" fill="#012169"/><path d="M0,0L30,20M30,0L0,20" stroke="#fff" stroke-width="3.6"/><path d="M0,0L30,20M30,0L0,20" stroke="#C8102E" stroke-width="1.4"/><path d="M15,0V20M0,10H30" stroke="#fff" stroke-width="6.4"/><path d="M15,0V20M0,10H30" stroke="#C8102E" stroke-width="3.6"/></svg></button><button data-lang="zh" title="中文" aria-label="中文"><svg class="flag" viewBox="0 0 30 20" width="24" height="16" aria-hidden="true" focusable="false"><rect width="30" height="20" fill="#DE2910"/><polygon points="5.00,2.00 5.67,4.07 7.85,4.07 6.09,5.35 6.76,7.43 5.00,6.15 3.24,7.43 3.91,5.35 2.15,4.07 4.33,4.07" fill="#FFDE00"/><polygon points="9.14,2.51 9.62,1.97 9.25,1.34 9.91,1.63 10.39,1.08 10.33,1.80 11.00,2.09 10.29,2.25 10.22,2.97 9.85,2.35" fill="#FFDE00"/><polygon points="11.01,4.14 11.66,3.82 11.56,3.10 12.07,3.62 12.72,3.30 12.38,3.95 12.88,4.47 12.17,4.34 11.83,4.99 11.73,4.27" fill="#FFDE00"/><polygon points="11.04,6.73 11.76,6.70 11.96,6.00 12.21,6.68 12.94,6.66 12.37,7.10 12.62,7.79 12.01,7.38 11.44,7.83 11.64,7.13" fill="#FFDE00"/><polygon points="9.22,8.38 9.90,8.63 10.35,8.06 10.32,8.79 11.00,9.05 10.30,9.24 10.26,9.96 9.87,9.36 9.16,9.55 9.62,8.98" fill="#FFDE00"/></svg></button>
       </div>
     </div>
     <nav class="tabs" role="tablist">
@@ -336,13 +341,13 @@ footer { color: var(--muted); font-size: 13px; border-top: 1px solid var(--line)
 <script>
 const ORDER = ['working', 'partial', 'progress', 'broken', 'untested'];
 const SPECS = {
-  62: ['Arcane', 'Arcanes'], 63: ['Fire', 'Feu'], 64: ['Frost', 'Givre'], 65: ['Holy', 'Sacré'], 66: ['Protection', 'Protection'], 70: ['Retribution', 'Vindicte'],
-  71: ['Arms', 'Armes'], 72: ['Fury', 'Fureur'], 73: ['Protection', 'Protection'], 102: ['Balance', 'Équilibre'], 103: ['Feral', 'Farouche'], 104: ['Guardian', 'Gardien'],
-  105: ['Restoration', 'Restauration'], 250: ['Blood', 'Sang'], 251: ['Frost', 'Givre'], 252: ['Unholy', 'Impie'], 253: ['Beast Mastery', 'Maîtrise des bêtes'],
-  254: ['Marksmanship', 'Précision'], 255: ['Survival', 'Survie'], 256: ['Discipline', 'Discipline'], 257: ['Holy', 'Sacré'], 258: ['Shadow', 'Ombre'],
-  259: ['Assassination', 'Assassinat'], 260: ['Outlaw', 'Hors-la-loi'], 261: ['Subtlety', 'Finesse'], 262: ['Elemental', 'Élémentaire'], 263: ['Enhancement', 'Amélioration'],
-  264: ['Restoration', 'Restauration'], 265: ['Affliction', 'Affliction'], 266: ['Demonology', 'Démonologie'], 267: ['Destruction', 'Destruction'],
-  268: ['Brewmaster', 'Maître brasseur'], 269: ['Windwalker', 'Marche-vent'], 270: ['Mistweaver', 'Tisse-brume'], 577: ['Havoc', 'Dévastation'], 581: ['Vengeance', 'Vengeance'],
+  62: ['Arcane', 'Arcanes', '奥术'], 63: ['Fire', 'Feu', '火焰'], 64: ['Frost', 'Givre', '冰霜'], 65: ['Holy', 'Sacré', '神圣'], 66: ['Protection', 'Protection', '防护'], 70: ['Retribution', 'Vindicte', '惩戒'],
+  71: ['Arms', 'Armes', '武器'], 72: ['Fury', 'Fureur', '狂怒'], 73: ['Protection', 'Protection', '防护'], 102: ['Balance', 'Équilibre', '平衡'], 103: ['Feral', 'Farouche', '野性'], 104: ['Guardian', 'Gardien', '守护'],
+  105: ['Restoration', 'Restauration', '恢复'], 250: ['Blood', 'Sang', '鲜血'], 251: ['Frost', 'Givre', '冰霜'], 252: ['Unholy', 'Impie', '邪恶'], 253: ['Beast Mastery', 'Maîtrise des bêtes', '野兽控制'],
+  254: ['Marksmanship', 'Précision', '射击'], 255: ['Survival', 'Survie', '生存'], 256: ['Discipline', 'Discipline', '戒律'], 257: ['Holy', 'Sacré', '神圣'], 258: ['Shadow', 'Ombre', '暗影'],
+  259: ['Assassination', 'Assassinat', '奇袭'], 260: ['Outlaw', 'Hors-la-loi', '狂徒'], 261: ['Subtlety', 'Finesse', '敏锐'], 262: ['Elemental', 'Élémentaire', '元素'], 263: ['Enhancement', 'Amélioration', '增强'],
+  264: ['Restoration', 'Restauration', '恢复'], 265: ['Affliction', 'Affliction', '痛苦'], 266: ['Demonology', 'Démonologie', '恶魔学识'], 267: ['Destruction', 'Destruction', '毁灭'],
+  268: ['Brewmaster', 'Maître brasseur', '酒仙'], 269: ['Windwalker', 'Marche-vent', '踏风'], 270: ['Mistweaver', 'Tisse-brume', '织雾'], 577: ['Havoc', 'Dévastation', '浩劫'], 581: ['Vengeance', 'Vengeance', '复仇'],
 };
 const CLASSES = {
   'Warrior': ['warrior', '#C69B6D'], 'Paladin': ['paladin', '#F48CBA'], 'Hunter': ['hunter', '#AAD372'], 'Rogue': ['rogue', '#FFF468'],
@@ -373,13 +378,25 @@ const T = {
     fixes: n => n > 1 ? 'correctifs' : 'correctif', changes: n => n > 1 ? 'changements' : 'changement', crashes: n => n > 1 ? 'plantages corrigés' : 'plantage corrigé', leaks: n => n > 1 ? 'fuites mémoire corrigées' : 'fuite mémoire corrigée', loading: 'Chargement des notes de version…', noreleases: 'Les notes de version n’ont pas pu être chargées.', indev: 'En cours', devbadge: 'Déjà poussés', devupdated: d => 'Mise à jour le ' + d, devnote: 'Les correctifs poussés depuis la dernière version : ils sont déjà dans le dépôt, et la liste s’allonge au fil des corrections jusqu’à ce que la prochaine version les regroupe.',
     footer: '<b>Fonctionnel</b> ne veut pas dire sans bug : de petits défauts peuvent rester. Quand quelque chose ne se comporte pas comme sur les serveurs officiels, <a href="https://github.com/Titans-Project/LegionCore-Reforged/issues/new?template=bug_report.md">ouvrez un ticket</a>. Infobulles des objets, quêtes et créatures par <a href="https://www.wowhead.com/fr">Wowhead</a>.',
     title: 'Suivi du développement de Reforged', locale: 'fr-FR'
+  },
+  zh: {
+    tagline: '经过精心打磨的《魔兽世界：军团再临》7.3.5 服务器模拟器。关注哪些功能可用、哪些正在开发，以及每一次更新。',
+    repo: '代码仓库', bug: '报告问题', updated: d => '进度更新于 ' + d,
+    tracker: '开发进度', updates: '更新',
+    working: '正常运行', partial: '部分可用', progress: '开发中', broken: '无法使用', untested: '未测试',
+    search: '搜索副本、职业、节日……',
+    back: '← 所有分类', results: n => n + ' 条结果', none: '没有匹配的结果。', page: '页', allspecs: '所有专精',
+    versions: '版本', latest: '最新更新', pre: '预发布版', ongh: '在 GitHub 上查看', released: d => '发布于 ' + d,
+    fixes: n => '项修复', changes: n => '项更改', crashes: n => '个崩溃已修复', leaks: n => '处内存泄漏已修复', loading: '正在加载更新说明……', noreleases: '无法加载更新说明。', indev: '开发中', devbadge: '已推送', devupdated: d => '更新于 ' + d, devnote: '自上一个版本以来已推送的修复：它们已经在代码仓库中，随着新的修复陆续加入，列表会不断增长，直到下一个版本将它们汇总。',
+    footer: '<b>正常运行</b>并不代表没有错误：可能仍有细小的问题。如果某些行为与正式服不一致，请<a href="https://github.com/Titans-Project/LegionCore-Reforged/issues/new?template=bug_report.md">提交 issue</a>。物品、任务和生物的提示信息由 <a href="https://www.wowhead.com/cn">Wowhead</a> 提供。',
+    title: 'Reforged 开发进度', locale: 'zh-CN'
   }
 };
 const store = {
   get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
   set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
 };
-let lang = new URLSearchParams(location.search).get('lang') || store.get('lang') || ((navigator.language || 'en').toLowerCase().startsWith('fr') ? 'fr' : 'en');
+let lang = new URLSearchParams(location.search).get('lang') || store.get('lang') || ((l => l.startsWith('fr') ? 'fr' : l.startsWith('zh') ? 'zh' : 'en')((navigator.language || 'en').toLowerCase()));
 if (!T[lang]) lang = 'en';
 let data, releases, upcoming = null, releasesFailed = false, query = '';
 const active = new Set();
@@ -387,7 +404,9 @@ const rendered = new Map();
 
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-const tr = (o, k) => (lang === 'fr' && o[k + '_fr']) || o[k];
+const tr = (o, k) => (lang !== 'en' && o[k + '_' + lang]) || o[k];  // champ _fr ou _zh s'il existe, sinon l'anglais
+const WH = { en: 'https://www.wowhead.com/', fr: 'https://www.wowhead.com/fr/', zh: 'https://www.wowhead.com/cn/' };
+const HTML_LANG = { en: 'en', fr: 'fr', zh: 'zh-CN' };
 const t = k => T[lang][k];
 // an entry split in parts (Alliance and Horde) counts one point per part
 const points = list => list.flatMap(it => it.parts ? it.parts.map(p => ({ ...it, status: p.status })) : [it]);
@@ -412,8 +431,8 @@ function route() {
 function matches(it, s, g) {
   if (active.size && !(it.parts ? it.parts.some(p => active.has(p.status)) : active.has(it.status))) return false;
   if (!query) return true;
-  const hay = ['name', 'detail', 'group', 'note'].flatMap(k => [it[k], it[k + '_fr']])
-    .concat([s.title, s.title_fr, g.title, g.title_fr]).filter(Boolean).join(' ').toLowerCase();
+  const hay = ['name', 'detail', 'group', 'note'].flatMap(k => [it[k], it[k + '_fr'], it[k + '_zh']])
+    .concat([s.title, s.title_fr, s.title_zh, g.title, g.title_fr, g.title_zh]).filter(Boolean).join(' ').toLowerCase();
   return query.split(/\s+/).every(w => hay.includes(w));
 }
 
@@ -423,7 +442,7 @@ function overview() {
 }
 
 // an entry with a Wowhead page (toys, legendary items) links to it; Wowhead's script adds the tooltip
-const whName = it => it.wowhead ? `<a class="whl" href="${lang === 'fr' ? 'https://www.wowhead.com/fr/' : 'https://www.wowhead.com/'}${esc(it.wowhead)}" target="_blank" rel="noopener" data-wh-icon-added="true">${esc(tr(it, 'name'))}</a>` : esc(tr(it, 'name'));
+const whName = it => it.wowhead ? `<a class="whl" href="${WH[lang]}${esc(it.wowhead)}" target="_blank" rel="noopener" data-wh-icon-added="true">${esc(tr(it, 'name'))}</a>` : esc(tr(it, 'name'));
 
 function tile(it, s, showWhere) {
   const st = it.status;
@@ -461,7 +480,7 @@ function classCards(g, s) {
       const bySpec = new Map();
       for (const it of list) { const k = (it.specs || []).join(','); if (!bySpec.has(k)) bySpec.set(k, []); bySpec.get(k).push(it); }
       const keys = [...bySpec.keys()].sort((a, b) => (a === '' ? -1 : b === '' ? 1 : (b.split(',').length - a.split(',').length) || (+a.split(',')[0] - +b.split(',')[0])));
-      rows = keys.map(k => `<div class="spechead">${k === '' ? t('allspecs') : k.split(',').map(id => SPECS[id][lang === 'fr' ? 1 : 0]).join(lang === 'fr' ? ' et ' : ' and ')}</div>` + bySpec.get(k).map(row).join('')).join('');
+      rows = keys.map(k => `<div class="spechead">${k === '' ? t('allspecs') : k.split(',').map(id => SPECS[id][{ en: 0, fr: 1, zh: 2 }[lang]]).join({ en: ' and ', fr: ' et ', zh: '和' }[lang])}</div>` + bySpec.get(k).map(row).join('')).join('');
     }
     return `<div class="class${!cls || s.wide ? ' wide' : ''}"${cls ? ` style="--cc:${cls[1]}"` : ''}><h4>${head}</h4><div class="specs">` + rows + `</div></div>`;
   }).join('') + `</div>`;
@@ -577,7 +596,7 @@ function renderMarkdown(r) {
   let html = marked.parse(md, { gfm: true });
   if (window.DOMPurify) html = DOMPurify.sanitize(html);
   // a line struck through as reverted tells why on hover, in the page language
-  html = html.replace(/<del([^>]*class="reverted"[^>]*)>/g, (m, attrs) => { const v = (attrs.match(new RegExp('data-' + lang + '="([^"]*)"')) || [])[1] || ''; return `<del class="reverted" title="${v}">`; });
+  html = html.replace(/<del([^>]*class="reverted"[^>]*)>/g, (m, attrs) => { const v = (attrs.match(new RegExp('data-' + lang + '="([^"]*)"')) || attrs.match(/data-en="([^"]*)"/) || [])[1] || ''; return `<del class="reverted" title="${v}">`; });
   const box = document.createElement('div');
   box.innerHTML = html;
   box.querySelectorAll('blockquote').forEach(q => { if (q.querySelector('.ctitle')) q.classList.add('callout'); });
@@ -617,7 +636,7 @@ function linkWowhead(box, links) {
   const map = new Map(links);
   const escRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   const re = new RegExp('(?<![\\w\'’])(' + links.map(l => escRe(l[0])).join('|') + ')(?![\\w’])', 'g');
-  const base = lang === 'fr' ? 'https://www.wowhead.com/fr/' : 'https://www.wowhead.com/';
+  const base = WH[lang];
   const walker = document.createTreeWalker(box, NodeFilter.SHOW_TEXT, {
     acceptNode: n => n.parentElement.closest('a, code, .scope, .tag, h2, th, td') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
   });
@@ -668,7 +687,7 @@ function updates(tag) {
 
 /* ---------- render ---------- */
 function render() {
-  document.documentElement.lang = lang;
+  document.documentElement.lang = HTML_LANG[lang];
   document.title = t('title');
   document.getElementById('tagline').textContent = t('tagline');
   document.getElementById('l-repo').textContent = t('repo');

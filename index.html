@@ -409,7 +409,8 @@ const WH = { en: 'https://www.wowhead.com/', fr: 'https://www.wowhead.com/fr/', 
 const HTML_LANG = { en: 'en', fr: 'fr', zh: 'zh-CN' };
 const t = k => T[lang][k];
 // an entry split in parts (Alliance and Horde) counts one point per part
-const points = list => list.flatMap(it => it.parts ? it.parts.map(p => ({ ...it, status: p.status })) : [it]);
+// an entry with a weight counts that many points (starting zones: one per class)
+const points = list => list.flatMap(it => it.parts ? it.parts.map(p => ({ ...it, status: p.status })) : it.weight ? Array.from({ length: it.weight }, () => it) : [it]);
 const items = s => points(s.groups.flatMap(g => g.items));
 const all = () => data.sections.flatMap(items);
 // two categories may share a title (Legion and Draenor dungeons): the id tells them apart

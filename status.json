@@ -165,9 +165,9 @@
           ]
         },
         {
-          "title": "Class and race introductions",
-          "title_fr": "Introductions des classes et des races",
-          "title_zh": "职业与种族介绍",
+          "title": "Class introductions",
+          "title_fr": "Introductions des classes",
+          "title_zh": "职业介绍",
           "items": [
             {
               "name": "Monk introduction",
@@ -189,7 +189,14 @@
               "name_fr": "Introduction du chasseur de démons",
               "name_zh": "恶魔猎手职业介绍",
               "icon": "images/classes/classicon_demonhunter.jpg"
-            },
+            }
+          ]
+        },
+        {
+          "title": "Race introductions",
+          "title_fr": "Introductions des races",
+          "title_zh": "种族介绍",
+          "items": [
             {
               "name": "Goblin introduction",
               "status": "untested",
@@ -205,21 +212,11 @@
               "icon": "https://wow.zamimg.com/images/wow/icons/large/achievement_worganhead.jpg"
             }
           ]
-        }
-      ],
-      "title_fr": "Montée en niveau",
-      "title_zh": "升级",
-      "icon": "images/systemes/achievement_level_110.jpg",
-      "era": "general"
-    },
-    {
-      "title": "Allied races",
-      "title_fr": "Races alliées",
-      "title_zh": "同盟种族",
-      "icon": "images/races/lightforged.png",
-      "groups": [
+        },
         {
-          "title": null,
+          "title": "Allied races",
+          "title_fr": "Races alliées",
+          "title_zh": "同盟种族",
           "items": [
             {
               "name": "Void Elf",
@@ -252,6 +249,9 @@
           ]
         }
       ],
+      "title_fr": "Montée en niveau",
+      "title_zh": "升级",
+      "icon": "images/systemes/achievement_level_110.jpg",
       "era": "general"
     },
     {

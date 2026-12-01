@@ -648,35 +648,35 @@
           "items": [
             {
               "name": "\"Blooming Rose\" Contender's Costume",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Costume de belligérant « rose épanouie »",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/ability_fixated_state_red.jpg",
               "wowhead": "item=116856"
             },
             {
               "name": "\"Night Demon\" Contender's Costume",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Costume de belligérant « démon nocturne »",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/ability_fixated_state_blue.jpg",
               "wowhead": "item=116888"
             },
             {
               "name": "\"Purple Phantom\" Contender's Costume",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Costume de belligérant « fantôme violet »",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/ability_fixated_state_purple.jpg",
               "wowhead": "item=116889"
             },
             {
               "name": "\"Santo's Sun\" Contender's Costume",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Costume de belligérant « soleil de Santos »",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/ability_fixated_state_orange.jpg",
               "wowhead": "item=116890"
             },
             {
               "name": "\"Snowy Owl\" Contender's Costume",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Costume de belligérant « chouette blanche »",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/ability_fixated_state_yellow.jpg",
               "wowhead": "item=116891"
@@ -809,7 +809,7 @@
             },
             {
               "name": "Arena Master's War Horn",
-              "status": "untested",
+              "status": "partial",
               "name_fr": "Cor de guerre du maître de l'arène",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_horn_01.jpg",
               "wowhead": "item=108735"
@@ -1222,7 +1222,7 @@
             },
             {
               "name": "Copy of Daglop's Contract",
-              "status": "untested",
+              "status": "partial",
               "name_fr": "Copie du contrat de Daglop",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_note_01.jpg",
               "wowhead": "item=138878"
@@ -1579,21 +1579,21 @@
             },
             {
               "name": "Dragon Body Costume",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Costume de corps de dragon",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_dragoncostume_mid.jpg",
               "wowhead": "item=143828"
             },
             {
               "name": "Dragon Head Costume",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Costume de tête de dragon",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_dragoncostume_front.jpg",
               "wowhead": "item=143827"
             },
             {
               "name": "Dragon Tail Costume",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Costume de queue de dragon",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_dragoncostume_tail.jpg",
               "wowhead": "item=143829"
@@ -1922,7 +1922,7 @@
             },
             {
               "name": "Fruit Basket",
-              "status": "untested",
+              "status": "partial",
               "name_fr": "Corbeille de fruits",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_basket_02.jpg",
               "wowhead": "item=119083"
@@ -2195,14 +2195,14 @@
             },
             {
               "name": "Horse Head Costume",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Costume de tête de cheval",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_horsecostume_front.jpg",
               "wowhead": "item=151271"
             },
             {
               "name": "Horse Tail Costume",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Costume de croupe de cheval",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_horsecostume_back.jpg",
               "wowhead": "item=151270"
@@ -2349,7 +2349,7 @@
             },
             {
               "name": "Karabor Councilor's Attire",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Costume de conseiller de Karabor",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_chest_cloth_draenei_c_01.jpg",
               "wowhead": "item=128462"
@@ -2391,7 +2391,7 @@
             },
             {
               "name": "Kvaldir Raiding Horn",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Cor de raid kvaldir",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_weapon_shortblade_70.jpg",
               "wowhead": "item=129111"
@@ -2678,7 +2678,7 @@
             },
             {
               "name": "Murloc Costume",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Costume de murloc",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_head_murloc_01.jpg",
               "wowhead": "item=33079"
@@ -3448,7 +3448,7 @@
             },
             {
               "name": "Stormforged Vrykul Horn",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Corne vrykule forge-foudre",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_horn_05.jpg",
               "wowhead": "item=140160"
@@ -3896,7 +3896,7 @@
             },
             {
               "name": "Vrykul Drinking Horn",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Corne à boire vrykule",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_archaeology_vrykuldrinkinghorn.jpg",
               "wowhead": "item=69775"

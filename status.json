@@ -165,9 +165,9 @@
           ]
         },
         {
-          "title": "Introductions",
-          "title_fr": "Introductions",
-          "title_zh": "介绍",
+          "title": "Class and race introductions",
+          "title_fr": "Introductions des classes et des races",
+          "title_zh": "职业与种族介绍",
           "items": [
             {
               "name": "Monk introduction",
@@ -189,6 +189,20 @@
               "name_fr": "Introduction du chasseur de démons",
               "name_zh": "恶魔猎手职业介绍",
               "icon": "images/classes/classicon_demonhunter.jpg"
+            },
+            {
+              "name": "Goblin introduction",
+              "status": "untested",
+              "name_fr": "Introduction des gobelins",
+              "name_zh": "地精种族介绍",
+              "icon": "https://wow.zamimg.com/images/wow/icons/large/achievement_goblinhead.jpg"
+            },
+            {
+              "name": "Worgen introduction",
+              "status": "untested",
+              "name_fr": "Introduction des worgens",
+              "name_zh": "狼人种族介绍",
+              "icon": "https://wow.zamimg.com/images/wow/icons/large/achievement_worganhead.jpg"
             }
           ]
         }

@@ -103,10 +103,6 @@
    "spell=201701"
   ],
   [
-   "For the Light!.",
-   "item=20009"
-  ],
-  [
    "Burning Steppes",
    "spell=258508"
   ],
@@ -117,6 +113,10 @@
   [
    "Forge of Aeons",
    "quest=49266"
+  ],
+  [
+   "For the Light!",
+   "quest=50071"
   ],
   [
    "Lillian Singh",

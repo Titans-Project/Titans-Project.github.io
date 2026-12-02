@@ -79,6 +79,26 @@ button { font: inherit; color: inherit; }
 html[lang="zh-CN"] body, html[lang="zh-CN"] button, html[lang="zh-CN"] input { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif; }
 html[lang="zh-CN"] .gradient-title, html[lang="zh-CN"] h2.era { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC", sans-serif; font-weight: 700; }
 
+/* allied races: portrait cards and status table */
+/* the portrait of a card rises about 50px above its frame: when the cards wrap (phone), the rows need that much room between them */
+.races-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 76px 44px; margin: 62px 0 30px; }
+.race { width: 200px; flex: none; text-align: center; }
+.rframe { position: relative; width: 200px; height: 258px; background: #111; border: 1px solid rgba(127,178,232,.45); transition: border-color .3s, box-shadow .3s; }
+.race.horde .rframe { border-color: rgba(232,127,127,.45); }
+.rframe:hover { border-color: var(--accent); box-shadow: 0 0 20px rgba(155,211,79,.3); z-index: 5; }
+.rclip { position: absolute; inset: 0; overflow: hidden; z-index: 1; }
+.rback, .rhover { position: absolute; bottom: 0; left: 50%; width: 123.5%; height: 119.25%; background-size: cover; background-position: center; transform: translate(-50%, 0) scale(1); transition: transform .5s cubic-bezier(.23, 1, .32, 1); }
+.rback { z-index: 1; }
+.rhover { z-index: 2; pointer-events: none; }
+.rframe:hover .rback, .rframe:hover .rhover { transform: translate(-50%, 0) scale(1.08); }
+.rbadge { position: absolute; left: 50%; bottom: -20px; transform: translateX(-50%); width: 44px; height: 44px; border-radius: 50%; box-shadow: 0 2px 8px rgba(0,0,0,.6); z-index: 6; object-fit: contain; }
+.rname { margin-top: 28px; font-size: 16px; font-weight: 700; color: var(--accent-strong); transition: color .3s; }
+.race:hover .rname { color: var(--text); }
+.rlines { list-style: none; margin: 12px 0 0; padding: 0 6px; }
+.rlines li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 7px 4px; font-size: 13.5px; color: var(--muted); border-bottom: 1px solid var(--line); }
+.rlines li:last-child { border-bottom: 0; }
+.rlines .dot { width: 11px; height: 11px; flex: none; }
+
 /* tabs */
 .tabs { display: flex; gap: 4px; margin-top: 26px; }
 .tab { border: 0; background: transparent; color: #b9c4ad; padding: 12px 18px 14px; font-weight: 600; font-size: 15px; cursor: pointer; border-radius: 12px 12px 0 0; display: inline-flex; align-items: center; gap: 8px; }
@@ -365,7 +385,8 @@ const T = {
     versions: 'Versions', latest: 'Latest update', pre: 'Pre-release', ongh: 'View on GitHub', released: d => 'Released ' + d,
     fixes: n => n > 1 ? 'fixes' : 'fix', changes: n => n > 1 ? 'changes' : 'change', crashes: n => n > 1 ? 'crashes fixed' : 'crash fixed', leaks: n => n > 1 ? 'memory leaks fixed' : 'memory leak fixed', loading: 'Loading the release notes…', noreleases: 'The release notes could not be loaded.', indev: 'In progress', devbadge: 'Already pushed', devupdated: d => 'Updated ' + d, devnote: 'The fixes pushed since the last version: they are already in the repository, and the list grows as new ones land until the next version gathers them.',
     footer: '<b>Working</b> does not mean bug-free: small bugs may remain. When something does not behave as it did on retail, please <a href="https://github.com/Titans-Project/LegionCore-Reforged/issues/new?template=bug_report.md">open an issue</a>. Item, quest and creature tooltips by <a href="https://www.wowhead.com">Wowhead</a>.',
-    title: 'Reforged Development Tracker', locale: 'en-GB'
+    title: 'Reforged Development Tracker', locale: 'en-GB',
+    rcruit: 'Recruitment', rarmor: 'Heritage armor', rzone: 'Starting zone'
   },
   fr: {
     tagline: 'Un émulateur de serveur World of Warcraft: Legion 7.3.5, peaufiné. Suivez ce qui fonctionne, ce qui avance et chaque mise à jour.',
@@ -377,7 +398,8 @@ const T = {
     versions: 'Versions', latest: 'Dernière mise à jour', pre: 'Préversion', ongh: 'Voir sur GitHub', released: d => 'Publiée le ' + d,
     fixes: n => n > 1 ? 'correctifs' : 'correctif', changes: n => n > 1 ? 'changements' : 'changement', crashes: n => n > 1 ? 'plantages corrigés' : 'plantage corrigé', leaks: n => n > 1 ? 'fuites mémoire corrigées' : 'fuite mémoire corrigée', loading: 'Chargement des notes de version…', noreleases: 'Les notes de version n’ont pas pu être chargées.', indev: 'En cours', devbadge: 'Déjà poussés', devupdated: d => 'Mise à jour le ' + d, devnote: 'Les correctifs poussés depuis la dernière version : ils sont déjà dans le dépôt, et la liste s’allonge au fil des corrections jusqu’à ce que la prochaine version les regroupe.',
     footer: '<b>Fonctionnel</b> ne veut pas dire sans bug : de petits défauts peuvent rester. Quand quelque chose ne se comporte pas comme sur les serveurs officiels, <a href="https://github.com/Titans-Project/LegionCore-Reforged/issues/new?template=bug_report.md">ouvrez un ticket</a>. Infobulles des objets, quêtes et créatures par <a href="https://www.wowhead.com/fr">Wowhead</a>.',
-    title: 'Suivi du développement de Reforged', locale: 'fr-FR'
+    title: 'Suivi du développement de Reforged', locale: 'fr-FR',
+    rcruit: 'Recrutement', rarmor: 'Armure d’héritage', rzone: 'Zone de départ'
   },
   zh: {
     tagline: '经过精心打磨的《魔兽世界：军团再临》7.3.5 服务器模拟器。关注哪些功能可用、哪些正在开发，以及每一次更新。',
@@ -389,7 +411,8 @@ const T = {
     versions: '版本', latest: '最新更新', pre: '预发布版', ongh: '在 GitHub 上查看', released: d => '发布于 ' + d,
     fixes: n => '项修复', changes: n => '项更改', crashes: n => '个崩溃已修复', leaks: n => '处内存泄漏已修复', loading: '正在加载更新说明……', noreleases: '无法加载更新说明。', indev: '开发中', devbadge: '已推送', devupdated: d => '更新于 ' + d, devnote: '自上一个版本以来已推送的修复：它们已经在代码仓库中，随着新的修复陆续加入，列表会不断增长，直到下一个版本将它们汇总。',
     footer: '<b>正常运行</b>并不代表没有错误：可能仍有细小的问题。如果某些行为与正式服不一致，请<a href="https://github.com/Titans-Project/LegionCore-Reforged/issues/new?template=bug_report.md">提交 issue</a>。物品、任务和生物的提示信息由 <a href="https://www.wowhead.com/cn">Wowhead</a> 提供。',
-    title: 'Reforged 开发进度', locale: 'zh-CN'
+    title: 'Reforged 开发进度', locale: 'zh-CN',
+    rcruit: '招募', rarmor: '传承护甲', rzone: '起始区域'
   }
 };
 const store = {
@@ -538,9 +561,28 @@ function home() {
   }).join('');
 }
 
+// allied races: a row of portrait cards (the hover motion of the Stormheim site), then a table of what works per race
+const RACES = {
+  'Void Elf': ['voidelf', 'alliance'], 'Lightforged Draenei': ['lightforged', 'alliance'],
+  'Highmountain Tauren': ['highmountain', 'horde'], 'Nightborne': ['nightborne', 'horde']
+};
+function racesView(s) {
+  const groups = s.groups.filter(g => RACES[g.title]);
+  const cols = ['rcruit', 'rarmor', 'rzone'];
+  // under each card, one line per thing to check: its name and a dot in the colour of its status
+  const line = (g, i) => { const it = g.items[i]; return it ? `<li title="${esc(tr(it, 'name'))} : ${esc(t(it.status))}"><span>${t(cols[i])}</span><span class="dot" role="img" aria-label="${esc(t(it.status))}" style="background:var(--${it.status})"></span></li>` : ''; };
+  const cards = groups.map(g => {
+    const [slug, fac] = RACES[g.title], name = esc(tr(g, 'title'));
+    return `<div class="race ${fac}"><div class="rframe"><div class="rclip"><div class="rback" style="background-image:url(images/races/cartes/${slug}.webp)" role="img" aria-label="${name}"></div></div>`
+      + `<div class="rhover" style="background-image:url(images/races/cartes/${slug}-hover.webp)"></div><img class="rbadge" src="images/races/${fac}.png" alt=""></div><div class="rname">${name}</div>`
+      + `<ul class="rlines">${cols.map((c, i) => line(g, i)).join('')}</ul></div>`;
+  }).join('');
+  return `<div class="races-row">${cards}</div>`;
+}
+
 function section(s) {
   const list = items(s), c = count(list);
-  const body = s.groups.map(g => groupHtml(g, s)).join('');
+  const body = s.layout === 'races' ? racesView(s) : s.groups.map(g => groupHtml(g, s)).join('');
   const icon = s.icon ? `<img src="${esc(s.icon)}" alt="">` : '';
   return `<div class="view-head"><button class="back" data-cat="">${t('back')}</button>${icon}<h2>${esc(tr(s, 'title'))}</h2>
     </div>${bars(c, 'minibar headbar')}` + (body || `<p class="empty">${t('none')}</p>`);

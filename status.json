@@ -280,6 +280,13 @@
               "name_fr": "Talents JcJ",
               "name_zh": "PvP 天赋",
               "icon": "images/systemes/ability_pvp_gladiatormedallion.jpg"
+            },
+            {
+              "name": "Pets and minions",
+              "status": "working",
+              "name_fr": "Familiers et serviteurs",
+              "name_zh": "宠物与仆从",
+              "icon": "https://wow.zamimg.com/images/wow/icons/large/ability_hunter_beastcall.jpg"
             }
           ]
         }

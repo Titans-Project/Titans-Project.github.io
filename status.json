@@ -725,7 +725,7 @@
             },
             {
               "name": "Alliance Flag of Victory",
-              "status": "untested",
+              "status": "partial",
               "name_fr": "Drapeau de victoire de l'Alliance",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_banner_03.jpg",
               "wowhead": "item=119217"
@@ -942,7 +942,7 @@
             },
             {
               "name": "Blackflame Daggers",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Dagues de la flamme noire",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_knife_1h_grimbatolraid_d_03.jpg",
               "wowhead": "item=104302"
@@ -991,7 +991,7 @@
             },
             {
               "name": "Blingtron's Circuit Design Tutorial",
-              "status": "untested",
+              "status": "partial",
               "name_fr": "Didacticiel du dessin des circuits du Bling-o-tron",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_engineering_blingtronscircuitdesigntutorial.jpg",
               "wowhead": "item=132518"
@@ -1404,7 +1404,7 @@
             },
             {
               "name": "D.I.S.C.O.",
-              "status": "untested",
+              "status": "working",
               "name_fr": "D.I.S.C.O.",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_discoball_01.jpg",
               "wowhead": "item=38301"
@@ -1565,7 +1565,7 @@
             },
             {
               "name": "Don Carlos' Famous Hat",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Célèbre chapeau de don Carlos",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helmet_50.jpg",
               "wowhead": "item=134019"
@@ -2062,7 +2062,7 @@
             },
             {
               "name": "Gravil Goldbraid's Famous Sausage Hat",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Célèbre chapeau à saucisses de Gravil Natte-d'Or",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_holiday_beerfestsausage03.jpg",
               "wowhead": "item=138900"
@@ -2398,7 +2398,7 @@
             },
             {
               "name": "Lao Chin's Last Mug",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Dernière chope de Lao Chin",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_drink_04.jpg",
               "wowhead": "item=88531"
@@ -2559,7 +2559,7 @@
             },
             {
               "name": "Manastorm's Duplicator",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Duplicateur de Tempête-de-Mana",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_cat_trinket05.jpg",
               "wowhead": "item=118938"
@@ -2629,7 +2629,7 @@
             },
             {
               "name": "Moroes' Famous Polish",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Célèbre lustreur de Moroes",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_potion_86.jpg",
               "wowhead": "item=119092"
@@ -3462,7 +3462,7 @@
             },
             {
               "name": "Sturdy Love Fool",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Cœur d'artichaut solide",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/ability_deathknight_heartstopaura.jpg",
               "wowhead": "item=144339"
@@ -3483,7 +3483,7 @@
             },
             {
               "name": "Surviving Kalimdor",
-              "status": "untested",
+              "status": "working",
               "name_fr": "De l'art de la survie en Kalimdor",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_map09.jpg",
               "wowhead": "item=150743"
@@ -3931,7 +3931,7 @@
             },
             {
               "name": "Warlord's Flag of Victory",
-              "status": "untested",
+              "status": "partial",
               "name_fr": "Drapeau de victoire du seigneur de guerre",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_banner_03.jpg",
               "wowhead": "item=119219"

@@ -626,7 +626,7 @@
             },
             {
               "name": "First Aid",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Secourisme",
               "name_zh": "急救",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/spell_holy_sealofsacrifice.jpg"

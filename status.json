@@ -224,6 +224,7 @@
       "title_fr": "Races alliées",
       "title_zh": "同盟种族",
       "icon": "images/races/lightforged.png",
+      "layout": "races",
       "groups": [
         {
           "title": "Void Elf",

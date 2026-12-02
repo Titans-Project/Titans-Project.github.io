@@ -23,12 +23,12 @@
    "npc=70436"
   ],
   [
-   "War Party Hitching Post.",
-   "item=69215"
-  ],
-  [
    "Wisdom of the Four Winds",
    "spell=115913"
+  ],
+  [
+   "War Party Hitching Post",
+   "item=69215"
   ],
   [
    "Flight Master's License",
@@ -47,20 +47,24 @@
    "item=75042"
   ],
   [
-   "The Hero of the Day.",
-   "quest=8799"
-  ],
-  [
-   "Wonderform Operator.",
-   "npc=15732"
-  ],
-  [
    "Maiden of Vigilance",
    "npc=118289"
   ],
   [
+   "The Call for Allies",
+   "quest=49930"
+  ],
+  [
+   "The Hero of the Day",
+   "quest=8799"
+  ],
+  [
    "Metzen the Reindeer",
    "npc=15664"
+  ],
+  [
+   "Wonderform Operator",
+   "npc=15732"
   ],
   [
    "Great-father Winter",
@@ -75,24 +79,24 @@
    "spell=54197"
   ],
   [
-   "Lightforged Beacon",
-   "npc=118832"
+   "A Choice of Allies",
+   "quest=50242"
   ],
   [
-   "Love is in the Air",
-   "spell=27741"
+   "Lightforged Beacon",
+   "npc=118832"
   ],
   [
    "Mechanical Greench",
    "npc=15721"
   ],
   [
-   "Thousand Needles.",
-   "spell=258484"
+   "Tomb of Sargeras",
+   "zone=8524"
   ],
   [
-   "Pilgrim's Bounty",
-   "item=116404"
+   "Thousand Needles",
+   "zone=400"
   ],
   [
    "Archmage Vargoth",
@@ -104,7 +108,7 @@
   ],
   [
    "Burning Steppes",
-   "spell=258508"
+   "zone=46"
   ],
   [
    "To Be Prepared",
@@ -119,12 +123,24 @@
    "quest=50071"
   ],
   [
+   "Deadwind Pass",
+   "zone=41"
+  ],
+  [
+   "Prophet Velen",
+   "npc=17468"
+  ],
+  [
    "Lillian Singh",
    "npc=8118"
   ],
   [
+   "Broken Shore",
+   "zone=7534"
+  ],
+  [
    "Violet Hold",
-   "quest=44259"
+   "zone=7996"
   ],
   [
    "Star Chart",
@@ -139,12 +155,12 @@
    "npc=126426"
   ],
   [
-   "First Aid",
-   "npc=33621"
+   "End Time",
+   "zone=5789"
   ],
   [
-   "Sargeras",
-   "npc=113978"
+   "The Hunt",
+   "quest=41119"
   ],
   [
    "Mankrik",
@@ -159,5 +175,5 @@
    "npc=14822"
   ]
  ],
- "body": "## Game fixes\n\n- **[Fix]** Core/Combat: physical damage against level-scaled creatures, their armor was scaled twice.\n- **[Fix]** Core/Creatures: health bars of level-scaled creatures drop by exactly the damage dealt.\n- **[Fix]** Core/Gossip: directions options show their map marker again.\n- **[Fix]** Core/Gossip: options of 53 scripts shown in the client language instead of English (first part).\n- **[Fix]** Scripts/Gossip: flight masters, Sayge, End Time teleporters and other script options use their official texts and show in the client language.\n- **[Change]** Scripts/Gossip: options of profession specializations and quests removed before 7.3.5 are gone; the Blacktalon Quartermaster is a plain vendor again instead of a custom gold shop.\n- **[Fix]** Core/Spells: spell cooldowns are saved and still running after logging back in (they were lost at every save).\n- **[Fix]** Core/Loot: currencies show in the loot window instead of an empty slot, and are given from containers.\n- **[Fix]** DB/Creatures: hunters can stable their pets at every stable master (option missing at 76 of them).\n- **[Fix]** Core/Server: creating, deleting or logging in a character no longer waits about a second per step after a logout.\n- **[Fix]** Core/Graveyards: a ghost sent out of a dungeon wakes up at its entrance instead of Dalaran, and the spirit healer no longer sends it elsewhere (Azsuna).\n- **[Fix]** DB/Graveyards: old world dungeons, their corridors and starting zones send ghosts to their own graveyard (56 links).\n- **[Fix]** Core/Scenarios: a logout no longer starts a quest scenario over, nor sends the player outside the map when he comes back.\n- **[Fix]** Core/Scenarios: objectives without a point of interest no longer show an arrow pointing outside the map.\n## Legion\n\n- **[Fix]** Scripts/Deadwind Pass: In the Blink of an Eye, the portal to Dalaran over Deadwind Pass lands on the city and holds the player until it shows; its creatures wait for it, defenders and demons fight.\n- **[Fix]** DB/Class Halls: the quartermasters no longer sell the armor set a second time, free and without its unlock conditions; missing unlock conditions added (mage, shaman, demon hunter).\n- **[Fix]** Scripts/Broken Shore: To Be Prepared duel, option translated, duel flag taken down at the end, credit when the pet lands the last blow.\n- **[Fix]** Scripts/Violet Hold: the guards, also at the entrance in Dalaran, leave players' pets alone.\n- **[Fix]** DB/Creatures: Legion dungeon and raid bosses are immune to stuns, fears, roots and other crowd control (112 bosses).\n- **[Fix]** Core/Spells: encounter mechanics meant to stun a boss (Void Tear on Zuraal, Blowback on the Maiden of Vigilance) work on immune bosses.\n- **[Fix]** Scripts/Tomb of Sargeras: graveyards open as the bosses fall, a raid wiped on Goroth no longer comes back past him.\n\n## Allied races\n\n- **[Fix]** Scripts/Allied Races: the Forge of Aeons can be played through (crystal of the Search step, T'paartos's paths and lines, resume after a logout).\n- **[Fix]** Scripts/Allied Races: the Lightforged Beacon of the Vindicaar leads to the Stormwind embassy for For the Light!.\n\n## Holidays and micro-holidays\n\n### Feast of Winter Veil\n\n- **[Fix]** DB/Winter Veil: Legion assault outposts no longer appear during the feast.\n- **[Fix]** DB/Winter Veil: Love is in the Air decorations no longer hang during the feast.\n- **[Fix]** DB/Winter Veil: the Burning Steppes adventure board stays all year.\n- **[Fix]** DB/Winter Veil: 173 stacked decorations and 3 stacked revelers removed.\n- **[Fix]** DB/Winter Veil: snow clouds and townsfolk of the capitals spawned.\n- **[Fix]** DB/Winter Veil: presents under the trees only on Winter Veil morning.\n- **[Fix]** DB/Winter Veil: feast quests offered only during the feast.\n- **[Fix]** DB/Winter Veil: Treats for Greatfather Winter only after meeting him.\n- **[Fix]** DB/Winter Veil: Metzen the Reindeer offered again, which unblocks The Hero of the Day.\n- **[Fix]** DB/Winter Veil: the yearly gifts come back every year.\n- **[Fix]** DB/Winter Veil: dialogue of the Smokywood Pastures vendors, Great-father Winter and the Wonderform Operator.\n- **[Fix]** DB/Winter Veil: Mankrik stays in the Barrens all year.\n- **[Fix]** Scripts/Toys: the Mechanical Greench follows and protects its owner.\n- **[Change]** Hotfixes/Achievements: Don't Play With That In The House no longer names 2017.\n\n### Volunteer Guard Day\n\n- **[Fix]** Scripts/Volunteer Guard Day: the guard disguise follows the player's gender.\n- **[Fix]** DB/Volunteer Guard Day: invaders match the volunteer's level.\n- **[Fix]** Scripts/Volunteer Guard Day: townsfolk flee from the invaders.\n- **[Fix]** Scripts/Volunteer Guard Day: no invaders while the volunteer is dead.\n\n### Thousand Boat Bash\n\n- **[Fix]** Scripts/Thousand Boat Bash: the boat leaves with the festival and outside Thousand Needles.\n\n### Other holidays\n\n- **[Fix]** DB/Holidays: Alliance commoners offer the Hallow's End, Midsummer and Pilgrim's Bounty invitations only during their holiday.\n- **[Fix]** DB/Midsummer: the Desolace Flame Warden only stands by his bonfire during the festival.\n- **[Fix]** DB/Holidays: Lillian Singh sells her fireworks at the Fireworks Spectacular, not at Winter Veil.\n\n## Cities\n\n### Ironforge\n\n- **[Fix]** DB/Ironforge: guards, thief catchers and walking townsfolk follow their rounds.\n- **[Fix]** DB/Ironforge: gryphon riders fly their routes, their wingmen in formation.\n\n### Stormwind\n\n- **[Fix]** DB/Stormwind: guard directions rebuilt from 7.3.5 (missing entries, Monk, map markers, translated).\n- **[Fix]** DB/Stormwind: the City Patrollers give directions like the guards.\n\n## Zones\n\n- **[Fix]** DB/Gilneas: crossing the bridge between the merchant and military districts no longer flashes the screen and freezes the game (default terrain sent in the whole map).\n\n## Toys\n\n- **[Fix]** Core/Toys: a new balloon replaces the one held (Green, Yellow and Flimsy Yellow Balloon).\n- **[Fix]** Core/Toys: the Adopted Puppy Crate lets out its four puppies, which run around.\n- **[Fix]** Scripts/Toys: the Brazier of Dancing Flames keeps dancing.\n- **[Fix]** DB/Toys: the Star Chart floats above its stand.\n- **[Fix]** DB/Toys: Archmage Vargoth can be spoken to.\n- **[Fix]** DB/Toys: French name of the War Party Hitching Post.\n\n## Classes and characters\n\n- **[Fix]** Core/Pets: a pet stuck returning to its owner no longer refuses to attack and turns on the spot.\n- **[Fix]** Core/Pets: pets no longer sway left and right once back at their owner's side.\n\n## Professions\n\n- **[Fix]** Core/Trainers: profession ranks no longer ask for the previous rank; Legion First Aid is learned with First Aid (1) alone.\n\n## Riding\n\n- **[Fix]** Core/Mounts: flying in Eastern Kingdoms, Kalimdor, Deepholm, Northrend and Pandaria needs its license again (Flight Master's License, Cold Weather Flying, Wisdom of the Four Winds).\n- **[Fix]** DB/Trainers: riding trainers sell Cold Weather Flying and Wisdom of the Four Winds again.\n\n## PvP\n\n- **[Fix]** Core/PvP: prestige goes up to rank 25 from patch 7.2 (stuck at 14).\n\n## Data and technical\n\n- **[Change]** Scripts/Commands: `.additem` adds several items at once, from links or from ids joined by commas.\n- **[Fix]** Scripts/Commands: `.additem` no longer stacks item level bonuses.\n- **[Fix]** DB: a fresh install completes the update chain (2026_10_28_01 targeted tables no longer in the base).\n"
+ "body": "## Game fixes\n\n- **[Fix]** Core/Combat: physical damage against level-scaled creatures, their armor was scaled twice.\n- **[Fix]** Core/Creatures: health bars of level-scaled creatures drop by exactly the damage dealt.\n- **[Fix]** Core/Gossip: directions options show their map marker again.\n- **[Fix]** Core/Gossip: options of 53 scripts shown in the client language instead of English (first part).\n- **[Fix]** Scripts/Gossip: flight masters, Sayge, End Time teleporters and other script options use their official texts and show in the client language.\n- **[Change]** Scripts/Gossip: options of profession specializations and quests removed before 7.3.5 are gone; the Blacktalon Quartermaster is a plain vendor again instead of a custom gold shop.\n- **[Fix]** Core/Spells: spell cooldowns are saved and still running after logging back in (they were lost at every save).\n- **[Fix]** Core/Loot: currencies show in the loot window instead of an empty slot, and are given from containers.\n- **[Fix]** DB/Creatures: hunters can stable their pets at every stable master (option missing at 76 of them).\n- **[Fix]** Core/Server: creating, deleting or logging in a character no longer waits about a second per step after a logout.\n- **[Fix]** Core/Graveyards: a ghost sent out of a dungeon wakes up at its entrance instead of Dalaran, and the spirit healer no longer sends it elsewhere (Azsuna).\n- **[Fix]** DB/Graveyards: old world dungeons, their corridors and starting zones send ghosts to their own graveyard (56 links).\n- **[Fix]** Core/Scenarios: a logout no longer starts a quest scenario over, nor sends the player outside the map when he comes back.\n- **[Fix]** Core/Scenarios: objectives without a point of interest no longer show an arrow pointing outside the map.\n## Legion\n\n- **[Fix]** Scripts/Deadwind Pass: In the Blink of an Eye, the portal to Dalaran over Deadwind Pass lands on the city and holds the player until it shows; its creatures wait for it, defenders and demons fight.\n- **[Fix]** DB/Class Halls: the quartermasters no longer sell the armor set a second time, free and without its unlock conditions; missing unlock conditions added (mage, shaman, demon hunter).\n- **[Fix]** Scripts/Broken Shore: To Be Prepared duel, option translated, duel flag taken down at the end, credit when the pet lands the last blow.\n- **[Fix]** Scripts/Violet Hold: the guards, also at the entrance in Dalaran, leave players' pets alone.\n- **[Fix]** DB/Creatures: Legion dungeon and raid bosses are immune to stuns, fears, roots and other crowd control (112 bosses).\n- **[Fix]** Core/Spells: encounter mechanics meant to stun a boss (Void Tear on Zuraal, Blowback on the Maiden of Vigilance) work on immune bosses.\n- **[Fix]** Scripts/Tomb of Sargeras: graveyards open as the bosses fall, a raid wiped on Goroth no longer comes back past him.\n- **[Fix]** Scripts/Violet Hold: in the demon hunter's The Hunt, Taldath fights as a caster, talks from the start of the fight and dies when his health runs out.\n\n## Allied races\n\n- **[Fix]** Scripts/Allied Races: The Call for Allies stays in the quest log until it is handed in at the embassy (it handed itself in as soon as Dalaran offered it).\n- **[Fix]** Scripts/Allied Races: the embassy council starts on arriving at the Stormwind or Orgrimmar embassy (Anduin with Turalyon and Alleria, Sylvanas with the Horde's envoys); Prophet Velen sits at the table.\n- **[Fix]** Scripts/Allied Races: the Stormwind council starts once through the embassy's door, its lines in time with the French voices, the last two translated.\n- **[Fix]** Scripts/Allied Races: the choice of an ally shows every race; one not unlocked yet reads \"Missing requirements\" and lists the achievements still missing, instead of an empty window.\n- **[Fix]** Scripts/Allied Races: the choice buttons send the choice themselves (the confirmation dialog came up empty), and the window is in French.\n- **[Fix]** Scripts/Allied Races: choosing an ally completes A Choice of Allies.\n- **[Change]** DB/Allied Races: The Call for Allies belongs to the patch 7.3 content (sql/optional).\n- **[Fix]** Scripts/Allied Races: the Forge of Aeons can be played through (crystal of the Search step, T'paartos's paths and lines, resume after a logout).\n- **[Fix]** Scripts/Allied Races: the Lightforged Beacon of the Vindicaar leads to the Stormwind embassy for For the Light!.\n\n## Holidays and micro-holidays\n\n### Feast of Winter Veil\n\n- **[Fix]** DB/Winter Veil: Legion assault outposts no longer appear during the feast.\n- **[Fix]** DB/Winter Veil: Love is in the Air decorations no longer hang during the feast.\n- **[Fix]** DB/Winter Veil: the Burning Steppes adventure board stays all year.\n- **[Fix]** DB/Winter Veil: 173 stacked decorations and 3 stacked revelers removed.\n- **[Fix]** DB/Winter Veil: snow clouds and townsfolk of the capitals spawned.\n- **[Fix]** DB/Winter Veil: presents under the trees only on Winter Veil morning.\n- **[Fix]** DB/Winter Veil: feast quests offered only during the feast.\n- **[Fix]** DB/Winter Veil: Treats for Greatfather Winter only after meeting him.\n- **[Fix]** DB/Winter Veil: Metzen the Reindeer offered again, which unblocks The Hero of the Day.\n- **[Fix]** DB/Winter Veil: the yearly gifts come back every year.\n- **[Fix]** DB/Winter Veil: dialogue of the Smokywood Pastures vendors, Great-father Winter and the Wonderform Operator.\n- **[Fix]** DB/Winter Veil: Mankrik stays in the Barrens all year.\n- **[Fix]** Scripts/Toys: the Mechanical Greench follows and protects its owner.\n- **[Change]** Hotfixes/Achievements: Don't Play With That In The House no longer names 2017.\n\n### Volunteer Guard Day\n\n- **[Fix]** Scripts/Volunteer Guard Day: the guard disguise follows the player's gender.\n- **[Fix]** DB/Volunteer Guard Day: invaders match the volunteer's level.\n- **[Fix]** Scripts/Volunteer Guard Day: townsfolk flee from the invaders.\n- **[Fix]** Scripts/Volunteer Guard Day: no invaders while the volunteer is dead.\n\n### Thousand Boat Bash\n\n- **[Fix]** Scripts/Thousand Boat Bash: the boat leaves with the festival and outside Thousand Needles.\n\n### Other holidays\n\n- **[Fix]** DB/Holidays: Alliance commoners offer the Hallow's End, Midsummer and Pilgrim's Bounty invitations only during their holiday.\n- **[Fix]** DB/Midsummer: the Desolace Flame Warden only stands by his bonfire during the festival.\n- **[Fix]** DB/Holidays: Lillian Singh sells her fireworks at the Fireworks Spectacular, not at Winter Veil.\n\n## Cities\n\n### Ironforge\n\n- **[Fix]** DB/Ironforge: guards, thief catchers and walking townsfolk follow their rounds.\n- **[Fix]** DB/Ironforge: gryphon riders fly their routes, their wingmen in formation.\n\n### Stormwind\n\n- **[Fix]** DB/Stormwind: guard directions rebuilt from 7.3.5 (missing entries, Monk, map markers, translated).\n- **[Fix]** DB/Stormwind: the City Patrollers give directions like the guards.\n\n## Zones\n\n- **[Fix]** DB/Gilneas: crossing the bridge between the merchant and military districts no longer flashes the screen and freezes the game (default terrain sent in the whole map).\n\n## Toys\n\n- **[Fix]** Core/Toys: a new balloon replaces the one held (Green, Yellow and Flimsy Yellow Balloon).\n- **[Fix]** Core/Toys: the Adopted Puppy Crate lets out its four puppies, which run around.\n- **[Fix]** Scripts/Toys: the Brazier of Dancing Flames keeps dancing.\n- **[Fix]** DB/Toys: the Star Chart floats above its stand.\n- **[Fix]** DB/Toys: Archmage Vargoth can be spoken to.\n- **[Fix]** DB/Toys: French name of the War Party Hitching Post.\n\n## Classes and characters\n\n- **[Fix]** Core/Pets: a pet stuck returning to its owner no longer refuses to attack and turns on the spot.\n- **[Fix]** Core/Pets: pets no longer sway left and right once back at their owner's side.\n\n## Professions\n\n- **[Fix]** Core/Trainers: profession ranks no longer ask for the previous rank; Legion First Aid is learned with First Aid (1) alone.\n\n## Riding\n\n- **[Fix]** Core/Mounts: flying in Eastern Kingdoms, Kalimdor, Deepholm, Northrend and Pandaria needs its license again (Flight Master's License, Cold Weather Flying, Wisdom of the Four Winds).\n- **[Fix]** DB/Trainers: riding trainers sell Cold Weather Flying and Wisdom of the Four Winds again.\n- **[Fix]** Core/Mounts: a mount's old flying speed aura, kept with the character, no longer lets players fly without a license or without a flying mount.\n\n## PvP\n\n- **[Fix]** Core/PvP: prestige goes up to rank 25 from patch 7.2 (stuck at 14).\n- **[Change]** DB/Calendar: Legion PvP seasons 1 to 7 in the calendar, shipped disabled and without dates (to set for each season).\n\n## Data and technical\n\n- **[Change]** Scripts/Commands: `.additem` adds several items at once, from links or from ids joined by commas.\n- **[Fix]** Scripts/Commands: `.additem` no longer stacks item level bonuses.\n- **[Fix]** Scripts/Commands: `.modify reputation` raises a paragon faction's reputation below exalted too (only the paragon bar moved).\n- **[Fix]** DB: a fresh install completes the update chain (2026_10_28_01 targeted tables no longer in the base).\n"
 }

@@ -227,7 +227,7 @@
             },
             {
               "name": "Lightforged Draenei",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Draeneï sancteforgé",
               "name_zh": "光铸德莱尼",
               "icon": "images/races/lightforged.png"

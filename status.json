@@ -767,7 +767,7 @@
             },
             {
               "name": "Ancient's Bloom",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Fleur d'ancien",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/ability_druid_manatree.jpg",
               "wowhead": "item=113570"
@@ -879,7 +879,7 @@
             },
             {
               "name": "Barnacle-Encrusted Gem",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Gemme incrustée de bigorneaux",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_gem_crystal_02.jpg",
               "wowhead": "item=129165"
@@ -928,7 +928,7 @@
             },
             {
               "name": "Black Ice",
-              "status": "untested",
+              "status": "broken",
               "name_fr": "Glace noire",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_cutgemnormal2.jpg",
               "wowhead": "item=133997"
@@ -1467,7 +1467,7 @@
             },
             {
               "name": "Darkshard Fragment",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Fragment sombréclat",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_datacrystal12.jpg",
               "wowhead": "item=131812"
@@ -1628,7 +1628,7 @@
             },
             {
               "name": "Enchanted Bobber",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Flotteur enchanté",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/achievement_character_nightelf_female.jpg",
               "wowhead": "item=147308"
@@ -1670,7 +1670,7 @@
             },
             {
               "name": "Eternal Kiln",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Four éternel",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_summerfest_firedrink.jpg",
               "wowhead": "item=104309"
@@ -2272,7 +2272,7 @@
             },
             {
               "name": "Iron Boot Flask",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Flacon de botte en fer",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_drink_01.jpg",
               "wowhead": "item=43499"
@@ -2321,7 +2321,7 @@
             },
             {
               "name": "Kaldorei Light Globe",
-              "status": "untested",
+              "status": "partial",
               "name_fr": "Globe lumineux kaldorei",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/ability_malkorok_blightofyshaarj_yellow.jpg",
               "wowhead": "item=141299"
@@ -2699,7 +2699,7 @@
             },
             {
               "name": "Mysterious Flower",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Fleur mystérieuse",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_trailofflowers.jpg",
               "wowhead": "item=110586"
@@ -2811,7 +2811,7 @@
             },
             {
               "name": "Pandaren Brewpack",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Fourre-bière pandaren",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/archaeology_5_0_emptykegofbrewfatherxinwoyin.jpg",
               "wowhead": "item=90427"
@@ -2832,7 +2832,7 @@
             },
             {
               "name": "Panflute of Pandaria",
-              "status": "untested",
+              "status": "partial",
               "name_fr": "Flûte de Pan de Pandarie",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_flute_01.jpg",
               "wowhead": "item=86586"
@@ -3000,7 +3000,7 @@
             },
             {
               "name": "Purple Blossom",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Fleur violette",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_flower_04.jpg",
               "wowhead": "item=142494"
@@ -3203,7 +3203,7 @@
             },
             {
               "name": "Seafarer's Slidewhistle",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Flûte à coulisse de marin",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/archaeology_5_0_spearofxuen.jpg",
               "wowhead": "item=126931"
@@ -3238,7 +3238,7 @@
             },
             {
               "name": "Shado-Pan Geyser Gun",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Fusil à eau pandashan",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_weapon_rifle_33.jpg",
               "wowhead": "item=98132"
@@ -3364,7 +3364,7 @@
             },
             {
               "name": "Spire of Spite",
-              "status": "untested",
+              "status": "partial",
               "name_fr": "Flèche de mépris",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_plate_belt_eredarargus_d_01.jpg",
               "wowhead": "item=153124"

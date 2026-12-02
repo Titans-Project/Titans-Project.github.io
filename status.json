@@ -900,7 +900,7 @@
             },
             {
               "name": "Barrier Generator",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Générateur de barrière",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/spell_fire_twilightfireward.jpg",
               "wowhead": "item=153183"
@@ -921,7 +921,7 @@
             },
             {
               "name": "Big Red Raygun",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Gros pistolet à rayon rouge",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_enggizmos_07.jpg",
               "wowhead": "item=142265"
@@ -1138,14 +1138,14 @@
             },
             {
               "name": "Carved Ogre Idol",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Idole d'ogre sculptée",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_idol_01.jpg",
               "wowhead": "item=49704"
             },
             {
               "name": "Carved Wooden Helm",
-              "status": "untested",
+              "status": "broken",
               "name_fr": "Heaume en bois sculpté",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helm_plate_pvppaladin_c_01.jpg",
               "wowhead": "item=147307"
@@ -2538,7 +2538,7 @@
             },
             {
               "name": "Magical Ogre Idol",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Idole ogre magique",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_idol_01.jpg",
               "wowhead": "item=72159"
@@ -2881,7 +2881,7 @@
             },
             {
               "name": "Personal Hologram",
-              "status": "untested",
+              "status": "broken",
               "name_fr": "Hologramme personnel",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/achievement_faction_celestials.jpg",
               "wowhead": "item=108745"
@@ -3021,7 +3021,7 @@
             },
             {
               "name": "Rainbow Generator",
-              "status": "untested",
+              "status": "partial",
               "name_fr": "Générateur d'arc-en-ciel",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_gem_variety_02.jpg",
               "wowhead": "item=133998"
@@ -3077,7 +3077,7 @@
             },
             {
               "name": "Robo-Gnomebulator",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Gnomebulateur robotisé",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/ability_siege_engineer_magnetic_crush.jpg",
               "wowhead": "item=119215"
@@ -3119,7 +3119,7 @@
             },
             {
               "name": "Ruthers' Harness",
-              "status": "untested",
+              "status": "partial",
               "name_fr": "Harnais de Ruthers",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_chest_leather_04.jpg",
               "wowhead": "item=82467"
@@ -3350,7 +3350,7 @@
             },
             {
               "name": "Soul Inhaler",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Inhalateur d'âme",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/warlock_spelldrain.jpg",
               "wowhead": "item=119163"
@@ -3420,7 +3420,7 @@
             },
             {
               "name": "Steamworks Sausage Grill",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Grille-saucisses à vapeur",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/achievement_cooking_masterofthegrill.jpg",
               "wowhead": "item=116757"
@@ -3798,7 +3798,7 @@
             },
             {
               "name": "Twelve-String Guitar",
-              "status": "untested",
+              "status": "broken",
               "name_fr": "Guitare à douze cordes",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_axe_2h_undeadguitar_c_01.jpg",
               "wowhead": "item=143543"
@@ -4050,21 +4050,21 @@
             },
             {
               "name": "Wormhole Generator: Argus",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Générateur de tunnel spatiotemporel : Argus",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/spell_shadow_demoniccircleteleport.jpg",
               "wowhead": "item=151652"
             },
             {
               "name": "Wormhole Generator: Northrend",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Générateur de tunnel spatiotemporel : Norfendre",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/spell_fire_bluefirenova.jpg",
               "wowhead": "item=48933"
             },
             {
               "name": "Wormhole Generator: Pandaria",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Générateur de tunnel spatiotemporel : Pandarie",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/sha_spell_fire_felfirenova.jpg",
               "wowhead": "item=87215"
@@ -4085,7 +4085,7 @@
             },
             {
               "name": "X-52 Rocket Helmet",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Heaume-fusée de la X-52",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helmet_49.jpg",
               "wowhead": "item=134021"

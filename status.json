@@ -1418,7 +1418,7 @@
             },
             {
               "name": "Dalaran Initiates' Pin",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Epingle des initiés de Dalaran",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_trinket_naxxramas02.jpg",
               "wowhead": "item=137294"
@@ -1600,7 +1600,7 @@
             },
             {
               "name": "Druid and Priest Statue Set",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Ensemble de statuettes de prêtre et de druidesse",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/trade_archaeology_druidprieststatueset.jpg",
               "wowhead": "item=64361"
@@ -1733,7 +1733,7 @@
             },
             {
               "name": "Face of the Forest",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Face de la forêt",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/ability_druid_improvedtreeform.jpg",
               "wowhead": "item=147309"
@@ -1754,7 +1754,7 @@
             },
             {
               "name": "Fake Teeth",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Fausses dents",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_bone_06.jpg",
               "wowhead": "item=142495"
@@ -2482,7 +2482,7 @@
             },
             {
               "name": "Lingering Wyrmtongue Essence",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Essence rémanente de langue-de-wyrm",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/trade_alchemy_dpotion_a24.jpg",
               "wowhead": "item=142452"
@@ -2517,7 +2517,7 @@
             },
             {
               "name": "MOLL-E",
-              "status": "untested",
+              "status": "working",
               "name_fr": "FAC-TEUR",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_molle.jpg",
               "wowhead": "item=40768"
@@ -2671,7 +2671,7 @@
             },
             {
               "name": "Muradin's Favor",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Faveur de Muradin",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/spell_frost_frostward.jpg",
               "wowhead": "item=52201"
@@ -2762,7 +2762,7 @@
             },
             {
               "name": "Odd Polished Stone",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Etrange pierre polie",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_enchantedpearld.jpg",
               "wowhead": "item=104262"
@@ -2825,7 +2825,7 @@
             },
             {
               "name": "Pandaren Scarecrow",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Epouvantail pandaren",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/trade_archaeology_troll_voodoodoll.jpg",
               "wowhead": "item=89869"
@@ -2937,7 +2937,7 @@
             },
             {
               "name": "Pocket Fel Spreader",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Epandeur de corruption de poche",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/ability_bossfellord_felfissure.jpg",
               "wowhead": "item=140363"
@@ -3378,7 +3378,7 @@
             },
             {
               "name": "Spirit of Bashiok",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Esprit de Bashiok",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/ability_druid_forceofnature.jpg",
               "wowhead": "item=118222"
@@ -3392,7 +3392,7 @@
             },
             {
               "name": "Spurious Sarcophagus",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Faux sarcophage",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/trade_archaeology_uldumcanopicjar.jpg",
               "wowhead": "item=72161"

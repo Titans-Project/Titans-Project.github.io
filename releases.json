@@ -14,16 +14,16 @@
     "quest=12698"
    ],
    [
+    "The Goblins Stole Our Bombs!",
+    "quest=45811"
+   ],
+   [
     "Invoke Niuzao, the Black Ox",
     "spell=132578"
    ],
    [
     "Blades of the Fallen Prince",
     "item=128293"
-   ],
-   [
-    "The Goblins Stole Our Bombs",
-    "quest=45811"
    ],
    [
     "Audience with the Warchief",
@@ -78,16 +78,16 @@
     "quest=44663"
    ],
    [
-    "An End To All Things..",
-    "quest=12779"
-   ],
-   [
     "Rolling with my Homies",
     "quest=14071"
    ],
    [
     "Cloak of Blade Turning",
     "item=133459"
+   ],
+   [
+    "Siege of Niuzao Temple",
+    "zone=6214"
    ],
    [
     "Storm, Earth, and Fire",
@@ -131,7 +131,7 @@
    ],
    [
     "Vault of the Wardens",
-    "quest=44261"
+    "zone=7787"
    ],
    [
     "Call of the Illidari",
@@ -144,6 +144,10 @@
    [
     "Grand Theft Palomino",
     "quest=12680"
+   ],
+   [
+    "An End To All Things",
+    "quest=12779"
    ],
    [
     "Salanar the Horseman",
@@ -206,6 +210,10 @@
     "npc=26581"
    ],
    [
+    "Down with Crushcog!",
+    "quest=26364"
+   ],
+   [
     "Muffinus Chromebrew",
     "npc=103614"
    ],
@@ -246,6 +254,10 @@
     "npc=102694"
    ],
    [
+    "Netherlight Temple",
+    "zone=7834"
+   ],
+   [
     "Deadwind Harvester",
     "spell=199440"
    ],
@@ -282,10 +294,6 @@
     "quest=26391"
    ],
    [
-    "Down with Crushcog",
-    "quest=26364"
-   ],
-   [
     "The Sleeping Druid",
     "quest=2541"
    ],
@@ -302,16 +310,8 @@
     "quest=29523"
    ],
    [
-    "Love is in the Air",
-    "spell=27741"
-   ],
-   [
     "Death Metal Knight",
     "npc=122899"
-   ],
-   [
-    "Call of the Scarab",
-    "quest=45787"
    ],
    [
     "Grog, Rum, and Ale",
@@ -320,6 +320,10 @@
    [
     "Volatile Anomalies",
     "spell=157265"
+   ],
+   [
+    "Siege of Orgrimmar",
+    "zone=6738"
    ],
    [
     "Shadow Empowerment",
@@ -398,6 +402,10 @@
     "npc=29307"
    ],
    [
+    "Throne of Thunder",
+    "zone=6622"
+   ],
+   [
     "Animal Instincts",
     "spell=203149"
    ],
@@ -427,7 +435,7 @@
    ],
    [
     "Northern Barrens",
-    "spell=258477"
+    "zone=17"
    ],
    [
     "Turbulent Vortex",
@@ -436,6 +444,10 @@
    [
     "Securing the Way",
     "quest=42872"
+   ],
+   [
+    "Coldridge Valley",
+    "zone=8640"
    ],
    [
     "Swift Discipline",
@@ -448,10 +460,6 @@
    [
     "Sassy Hardwrench",
     "npc=34668"
-   ],
-   [
-    "Pilgrim's Bounty",
-    "item=116404"
    ],
    [
     "Spectral Feather",
@@ -511,7 +519,7 @@
    ],
    [
     "Black Rook Hold",
-    "quest=38716"
+    "zone=7805"
    ],
    [
     "The Call of War",
@@ -534,6 +542,10 @@
     "npc=28448"
    ],
    [
+    "Tirisfal Glades",
+    "zone=85"
+   ],
+   [
     "Rockjaw Invader",
     "npc=37070"
    ],
@@ -552,10 +564,6 @@
    [
     "Seek the Sister",
     "quest=14278"
-   ],
-   [
-    "Children's Week",
-    "quest=10943"
    ],
    [
     "Big Love Rocket",
@@ -618,6 +626,10 @@
     "spell=140293"
    ],
    [
+    "Dreadscar Rift",
+    "zone=7875"
+   ],
+   [
     "Gift of the Ox",
     "spell=124502"
    ],
@@ -627,11 +639,15 @@
    ],
    [
     "Rescue Koltira",
-    "npc=108703"
+    "zone=8250"
    ],
    [
     "Feast of Souls",
     "spell=181973"
+   ],
+   [
+    "Stormwind City",
+    "zone=1519"
    ],
    [
     "Artisan Riding",
@@ -648,6 +664,14 @@
    [
     "Eye of Acherus",
     "npc=28511"
+   ],
+   [
+    "Azuremyst Isle",
+    "zone=3524"
+   ],
+   [
+    "Eversong Woods",
+    "zone=3430"
    ],
    [
     "Brother Paxton",
@@ -686,10 +710,6 @@
     "npc=118114"
    ],
    [
-    "Trial of Style",
-    "spell=243549"
-   ],
-   [
     "Ancient Flames",
     "spell=40657"
    ],
@@ -699,7 +719,7 @@
    ],
    [
     "Grimrail Depot",
-    "npc=79905"
+    "zone=6984"
    ],
    [
     "All Will Serve",
@@ -708,6 +728,10 @@
    [
     "Demonic Circle",
     "npc=77808"
+   ],
+   [
+    "Dalaran Sewers",
+    "zone=8392"
    ],
    [
     "Focus in Chaos",
@@ -778,6 +802,10 @@
     "spell=215856"
    ],
    [
+    "Deadwind Pass",
+    "zone=41"
+   ],
+   [
     "Immortal Soul",
     "quest=42510"
    ],
@@ -799,7 +827,15 @@
    ],
    [
     "Blasted Lands",
-    "spell=258505"
+    "zone=4"
+   ],
+   [
+    "Timeless Isle",
+    "zone=6757"
+   ],
+   [
+    "Tanaan Jungle",
+    "zone=6723"
    ],
    [
     "Thunder Forge",
@@ -858,6 +894,10 @@
     "spell=217785"
    ],
    [
+    "Ursoc's Lair",
+    "zone=7974"
+   ],
+   [
     "Soul Barrier",
     "spell=138979"
    ],
@@ -902,8 +942,12 @@
     "spell=207349"
    ],
    [
+    "Broken Shore",
+    "zone=7534"
+   ],
+   [
     "Violet Hold",
-    "quest=44259"
+    "zone=7996"
    ],
    [
     "Titanstrike",
@@ -955,7 +999,7 @@
    ],
    [
     "Molten Core",
-    "spell=150678"
+    "zone=2717"
    ],
    [
     "Lord Kazzak",
@@ -1004,6 +1048,10 @@
    [
     "Death Gate",
     "spell=50977"
+   ],
+   [
+    "Dun Morogh",
+    "zone=1"
    ],
    [
     "Oakenscowl",
@@ -1138,16 +1186,16 @@
     "npc=114816"
    ],
    [
-    "Eversong",
-    "npc=93705"
-   ],
-   [
     "Amanitar",
     "npc=30258"
    ],
    [
     "Azuregos",
     "npc=6109"
+   ],
+   [
+    "End Time",
+    "zone=5789"
    ],
    [
     "Calydus",
@@ -1273,7 +1321,7 @@
    ],
    [
     "Vault of the Wardens",
-    "quest=44261"
+    "zone=7787"
    ],
    [
     "Rise of the Illidari",
@@ -1301,7 +1349,7 @@
    ],
    [
     "Shadowmoon Valley",
-    "spell=258516"
+    "zone=3520"
    ],
    [
     "Headless Horseman",
@@ -1370,6 +1418,10 @@
    [
     "Stop the Fires",
     "quest=11219"
+   ],
+   [
+    "Eversong Woods",
+    "zone=3430"
    ],
    [
     "Spires of Woe",
@@ -1444,10 +1496,6 @@
     "item=134069"
    ],
    [
-    "Eversong",
-    "npc=93705"
-   ],
-   [
     "Crusher",
     "item=127868"
    ],
@@ -1495,11 +1543,11 @@
   "links": [
    [
     "Shadowmoon Burial Grounds",
-    "quest=37792"
+    "zone=6932"
    ],
    [
     "Bloodmaul Slag Mines",
-    "quest=37795"
+    "zone=6874"
    ],
    [
     "Nitrogg Thundertower",
@@ -1519,7 +1567,7 @@
    ],
    [
     "Shadowmoon Valley",
-    "spell=258516"
+    "zone=3520"
    ],
    [
     "Qiana Moonshadow",
@@ -1531,7 +1579,7 @@
    ],
    [
     "Frostfire Ridge",
-    "spell=258537"
+    "zone=6720"
    ],
    [
     "Fel Lord Betrug",
@@ -1547,15 +1595,15 @@
    ],
    [
     "Grimrail Depot",
-    "npc=79905"
+    "zone=6984"
    ],
    [
     "Spires of Arak",
-    "spell=258540"
+    "zone=6722"
    ],
    [
     "The Everbloom",
-    "quest=37790"
+    "zone=7109"
    ],
    [
     "Skylord Tovra",
@@ -1567,11 +1615,11 @@
    ],
    [
     "Violet Hold",
-    "quest=44259"
+    "zone=7996"
    ],
    [
     "Iron Docks",
-    "quest=37793"
+    "zone=6951"
    ],
    [
     "Auchindoun",
@@ -1652,12 +1700,16 @@
     "spell=204132"
    ],
    [
+    "Broken Shore",
+    "zone=7534"
+   ],
+   [
     "War Supplies",
     "quest=13509"
    ],
    [
     "Mount Hyjal",
-    "spell=258526"
+    "zone=616"
    ],
    [
     "Mage Tower",
@@ -1726,16 +1778,20 @@
     "quest=44556"
    ],
    [
-    "Call of the Scarab",
-    "quest=45787"
+    "Tomb of Sargeras",
+    "zone=8524"
+   ],
+   [
+    "Trial of Valor",
+    "zone=8440"
+   ],
+   [
+    "Broken Shore",
+    "zone=7534"
    ],
    [
     "Karazhan",
     "npc=115829"
-   ],
-   [
-    "Sargeras",
-    "npc=113978"
    ],
    [
     "Suramar",
@@ -1756,6 +1812,14 @@
  {
   "links": [
    [
+    "Antorus, the Burning Throne",
+    "zone=8638"
+   ],
+   [
+    "Cathedral of Eternal Night",
+    "zone=8527"
+   ],
+   [
     "Honorable Medallion",
     "spell=195710"
    ],
@@ -1768,16 +1832,48 @@
     "spell=78528"
    ],
    [
+    "Tomb of Sargeras",
+    "zone=8524"
+   ],
+   [
     "Eye of the Storm",
-    "npc=101758"
+    "zone=3820"
+   ],
+   [
+    "Isle of Conquest",
+    "zone=4710"
+   ],
+   [
+    "Trial of Valor",
+    "zone=8440"
+   ],
+   [
+    "Alterac Valley",
+    "zone=2597"
+   ],
+   [
+    "Seething Shore",
+    "zone=9136"
    ],
    [
     "The Nighthold",
-    "quest=45177"
+    "zone=8025"
+   ],
+   [
+    "Warsong Gulch",
+    "zone=3277"
+   ],
+   [
+    "Arathi Basin",
+    "zone=3358"
    ],
    [
     "Kil'jaeden",
     "npc=25315"
+   ],
+   [
+    "Twin Peaks",
+    "zone=5031"
    ],
    [
     "Jin'thala",
@@ -1786,14 +1882,6 @@
    [
     "Karazhan",
     "npc=115829"
-   ],
-   [
-    "Sargeras",
-    "npc=113978"
-   ],
-   [
-    "Burning",
-    "npc=78826"
    ],
    [
     "William",
@@ -1830,8 +1918,12 @@
     "spell=235122"
    ],
    [
+    "Blackwing Lair",
+    "zone=2677"
+   ],
+   [
     "Spires of Arak",
-    "spell=258540"
+    "zone=6722"
    ],
    [
     "Dreadstalkers",
@@ -1839,7 +1931,11 @@
    ],
    [
     "Blasted Lands",
-    "spell=258505"
+    "zone=4"
+   ],
+   [
+    "Broken Shore",
+    "zone=7534"
    ],
    [
     "Nethershard",
@@ -1860,10 +1956,6 @@
    [
     "Doomguard",
     "npc=11859"
-   ],
-   [
-    "Blackwing",
-    "npc=15198"
    ],
    [
     "WoW Token",

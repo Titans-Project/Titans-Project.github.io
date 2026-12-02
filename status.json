@@ -3560,7 +3560,7 @@
             },
             {
               "name": "The Golden Banana",
-              "status": "untested",
+              "status": "working",
               "name_fr": "La banane d'or",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_food_24.jpg",
               "wowhead": "item=80822"

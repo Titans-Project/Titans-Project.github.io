@@ -1369,7 +1369,7 @@
             },
             {
               "name": "Crystalline Campfire",
-              "status": "untested",
+              "status": "partial",
               "name_fr": "Feu de camp cristallin",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/oshugun_crystalfragments.jpg",
               "wowhead": "item=153039"
@@ -1474,7 +1474,7 @@
             },
             {
               "name": "Darkspear Pride",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Fierté des Sombrelances",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_tournaments_symbol_troll.jpg",
               "wowhead": "item=54653"
@@ -1705,21 +1705,21 @@
             },
             {
               "name": "Everlasting Alliance Firework",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Feu d'artifice éternel de l'Alliance",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_missilelarge_blue.jpg",
               "wowhead": "item=89999"
             },
             {
               "name": "Everlasting Darkmoon Firework",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Feu d'artifice éternel de Sombrelune",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_missilelarge_purple.jpg",
               "wowhead": "item=122119"
             },
             {
               "name": "Everlasting Horde Firework",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Feu d'artifice éternel de la Horde",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_missilelarge_red.jpg",
               "wowhead": "item=90000"
@@ -1817,7 +1817,7 @@
             },
             {
               "name": "Fire-Eater's Vial",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Fiole du cracheur de feu",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_flaskofvolatility.jpg",
               "wowhead": "item=122129"
@@ -1999,7 +1999,7 @@
             },
             {
               "name": "Gnomeregan Pride",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Fierté de Gnomeregan",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_tournaments_symbol_gnome.jpg",
               "wowhead": "item=54651"
@@ -2874,7 +2874,7 @@
             },
             {
               "name": "Perpetual Purple Firework",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Feu d'artifice violet perpétuel",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_missilesmall_purple.jpg",
               "wowhead": "item=49703"
@@ -3637,7 +3637,7 @@
             },
             {
               "name": "Time-Lost Figurine",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Figurine perdue dans le temps",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_qirajidol_war.jpg",
               "wowhead": "item=32782"
@@ -3721,7 +3721,7 @@
             },
             {
               "name": "Tournament Favor",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Faveur du tournoi",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_emberweavecloth.jpg",
               "wowhead": "item=130169"
@@ -3854,14 +3854,14 @@
             },
             {
               "name": "Vial of Green Goo",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Fiole de gelée verte",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_potion_22.jpg",
               "wowhead": "item=141331"
             },
             {
               "name": "Vial of Red Goo",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Fiole de poix rouge",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_potion_52.jpg",
               "wowhead": "item=127666"
@@ -3952,7 +3952,7 @@
             },
             {
               "name": "Wayfarer's Bonfire",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Feu de joie de voyageur",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_summerfest_firespirit.jpg",
               "wowhead": "item=117573"
@@ -4022,7 +4022,7 @@
             },
             {
               "name": "Wisp in a Bottle",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Feu follet en bouteille",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/trade_alchemy_potione2.jpg",
               "wowhead": "item=141306"

@@ -212,46 +212,132 @@
               "icon": "https://wow.zamimg.com/images/wow/icons/large/achievement_worganhead.jpg"
             }
           ]
-        },
-        {
-          "title": "Allied races",
-          "title_fr": "Races alliées",
-          "title_zh": "同盟种族",
-          "items": [
-            {
-              "name": "Void Elf",
-              "status": "untested",
-              "name_fr": "Elfe du Vide",
-              "name_zh": "虚空精灵",
-              "icon": "images/races/voidelf.png"
-            },
-            {
-              "name": "Lightforged Draenei",
-              "status": "working",
-              "name_fr": "Draeneï sancteforgé",
-              "name_zh": "光铸德莱尼",
-              "icon": "images/races/lightforged.png"
-            },
-            {
-              "name": "Highmountain Tauren",
-              "status": "untested",
-              "name_fr": "Tauren de Haut-Roc",
-              "name_zh": "至高岭牛头人",
-              "icon": "images/races/highmountain.png"
-            },
-            {
-              "name": "Nightborne",
-              "status": "untested",
-              "name_fr": "Sacrenuit",
-              "name_zh": "夜之子",
-              "icon": "images/races/nightborne.png"
-            }
-          ]
         }
       ],
       "title_fr": "Montée en niveau",
       "title_zh": "升级",
       "icon": "images/systemes/achievement_level_110.jpg",
+      "era": "general"
+    },
+    {
+      "title": "Allied races",
+      "title_fr": "Races alliées",
+      "title_zh": "同盟种族",
+      "icon": "images/races/lightforged.png",
+      "groups": [
+        {
+          "title": "Void Elf",
+          "title_fr": "Elfe du Vide",
+          "title_zh": "虚空精灵",
+          "items": [
+            {
+              "name": "Recruitment scenario",
+              "status": "untested",
+              "name_fr": "Scénario de recrutement",
+              "name_zh": "招募场景",
+              "icon": "images/races/voidelf.png"
+            },
+            {
+              "name": "Heritage armor",
+              "status": "untested",
+              "name_fr": "Armure d'héritage",
+              "name_zh": "传承护甲",
+              "icon": "images/races/voidelf.png"
+            },
+            {
+              "name": "Starting zone",
+              "status": "untested",
+              "name_fr": "Zone de départ",
+              "name_zh": "起始区域",
+              "icon": "images/races/voidelf.png"
+            }
+          ]
+        },
+        {
+          "title": "Lightforged Draenei",
+          "title_fr": "Draeneï sancteforgé",
+          "title_zh": "光铸德莱尼",
+          "items": [
+            {
+              "name": "Recruitment scenario",
+              "status": "working",
+              "name_fr": "Scénario de recrutement",
+              "name_zh": "招募场景",
+              "icon": "images/races/lightforged.png"
+            },
+            {
+              "name": "Heritage armor",
+              "status": "untested",
+              "name_fr": "Armure d'héritage",
+              "name_zh": "传承护甲",
+              "icon": "images/races/lightforged.png"
+            },
+            {
+              "name": "Starting zone",
+              "status": "untested",
+              "name_fr": "Zone de départ",
+              "name_zh": "起始区域",
+              "icon": "images/races/lightforged.png"
+            }
+          ]
+        },
+        {
+          "title": "Highmountain Tauren",
+          "title_fr": "Tauren de Haut-Roc",
+          "title_zh": "至高岭牛头人",
+          "items": [
+            {
+              "name": "Recruitment quests",
+              "status": "untested",
+              "name_fr": "Quêtes de recrutement",
+              "name_zh": "招募任务",
+              "icon": "images/races/highmountain.png"
+            },
+            {
+              "name": "Heritage armor",
+              "status": "untested",
+              "name_fr": "Armure d'héritage",
+              "name_zh": "传承护甲",
+              "icon": "images/races/highmountain.png"
+            },
+            {
+              "name": "Starting zone",
+              "status": "untested",
+              "name_fr": "Zone de départ",
+              "name_zh": "起始区域",
+              "icon": "images/races/highmountain.png"
+            }
+          ]
+        },
+        {
+          "title": "Nightborne",
+          "title_fr": "Sacrenuit",
+          "title_zh": "夜之子",
+          "items": [
+            {
+              "name": "Recruitment scenario",
+              "status": "untested",
+              "name_fr": "Scénario de recrutement",
+              "name_zh": "招募场景",
+              "icon": "images/races/nightborne.png"
+            },
+            {
+              "name": "Heritage armor",
+              "status": "untested",
+              "name_fr": "Armure d'héritage",
+              "name_zh": "传承护甲",
+              "icon": "images/races/nightborne.png"
+            },
+            {
+              "name": "Starting zone",
+              "status": "untested",
+              "name_fr": "Zone de départ",
+              "name_zh": "起始区域",
+              "icon": "images/races/nightborne.png"
+            }
+          ]
+        }
+      ],
       "era": "general"
     },
     {

@@ -99,6 +99,14 @@ html[lang="zh-CN"] .gradient-title, html[lang="zh-CN"] h2.era { font-family: "Pi
 .rlines li:last-child { border-bottom: 0; }
 .rlines .dot { width: 11px; height: 11px; flex: none; }
 
+/* planned for the release: the category is greyed out, and one big veil covers its content (faintly visible below) */
+.cat.planned { filter: grayscale(1); opacity: .55; }
+.cat.planned:hover { opacity: .8; }
+.view-head.planned img { filter: grayscale(1); opacity: .6; }
+.plannedwrap { position: relative; min-height: 260px; }
+.bigveil { position: absolute; inset: -6px; z-index: 5; display: flex; justify-content: center; align-items: flex-start; border-radius: var(--radius); background: color-mix(in srgb, var(--bg) 62%, transparent); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); }
+.bigveil .msg { position: sticky; top: 38vh; margin-top: 110px; padding: 16px 30px; max-width: 86%; text-align: center; font-size: 22px; font-weight: 700; line-height: 1.3; color: var(--text); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow), 0 10px 30px rgba(0,0,0,.25); }
+
 /* tabs */
 .tabs { display: flex; gap: 4px; margin-top: 26px; }
 .tab { border: 0; background: transparent; color: #b9c4ad; padding: 12px 18px 14px; font-weight: 600; font-size: 15px; cursor: pointer; border-radius: 12px 12px 0 0; display: inline-flex; align-items: center; gap: 8px; }
@@ -386,6 +394,7 @@ const T = {
     fixes: n => n > 1 ? 'fixes' : 'fix', changes: n => n > 1 ? 'changes' : 'change', crashes: n => n > 1 ? 'crashes fixed' : 'crash fixed', leaks: n => n > 1 ? 'memory leaks fixed' : 'memory leak fixed', loading: 'Loading the release notes…', noreleases: 'The release notes could not be loaded.', indev: 'In progress', devbadge: 'Already pushed', devupdated: d => 'Updated ' + d, devnote: 'The fixes pushed since the last version: they are already in the repository, and the list grows as new ones land until the next version gathers them.',
     footer: '<b>Working</b> does not mean bug-free: small bugs may remain. When something does not behave as it did on retail, please <a href="https://github.com/Titans-Project/LegionCore-Reforged/issues/new?template=bug_report.md">open an issue</a>. Item, quest and creature tooltips by <a href="https://www.wowhead.com">Wowhead</a>.',
     title: 'Reforged Development Tracker', locale: 'en-GB',
+    planned: 'Planned for the "release" version',
     rcruit: 'Recruitment', rarmor: 'Heritage armor', rzone: 'Starting zone'
   },
   fr: {
@@ -399,6 +408,7 @@ const T = {
     fixes: n => n > 1 ? 'correctifs' : 'correctif', changes: n => n > 1 ? 'changements' : 'changement', crashes: n => n > 1 ? 'plantages corrigés' : 'plantage corrigé', leaks: n => n > 1 ? 'fuites mémoire corrigées' : 'fuite mémoire corrigée', loading: 'Chargement des notes de version…', noreleases: 'Les notes de version n’ont pas pu être chargées.', indev: 'En cours', devbadge: 'Déjà poussés', devupdated: d => 'Mise à jour le ' + d, devnote: 'Les correctifs poussés depuis la dernière version : ils sont déjà dans le dépôt, et la liste s’allonge au fil des corrections jusqu’à ce que la prochaine version les regroupe.',
     footer: '<b>Fonctionnel</b> ne veut pas dire sans bug : de petits défauts peuvent rester. Quand quelque chose ne se comporte pas comme sur les serveurs officiels, <a href="https://github.com/Titans-Project/LegionCore-Reforged/issues/new?template=bug_report.md">ouvrez un ticket</a>. Infobulles des objets, quêtes et créatures par <a href="https://www.wowhead.com/fr">Wowhead</a>.',
     title: 'Suivi du développement de Reforged', locale: 'fr-FR',
+    planned: 'Prévu pour la version "release"',
     rcruit: 'Recrutement', rarmor: 'Armure d’héritage', rzone: 'Zone de départ'
   },
   zh: {
@@ -412,6 +422,7 @@ const T = {
     fixes: n => '项修复', changes: n => '项更改', crashes: n => '个崩溃已修复', leaks: n => '处内存泄漏已修复', loading: '正在加载更新说明……', noreleases: '无法加载更新说明。', indev: '开发中', devbadge: '已推送', devupdated: d => '更新于 ' + d, devnote: '自上一个版本以来已推送的修复：它们已经在代码仓库中，随着新的修复陆续加入，列表会不断增长，直到下一个版本将它们汇总。',
     footer: '<b>正常运行</b>并不代表没有错误：可能仍有细小的问题。如果某些行为与正式服不一致，请<a href="https://github.com/Titans-Project/LegionCore-Reforged/issues/new?template=bug_report.md">提交 issue</a>。物品、任务和生物的提示信息由 <a href="https://www.wowhead.com/cn">Wowhead</a> 提供。',
     title: 'Reforged 开发进度', locale: 'zh-CN',
+    planned: '计划在“正式发布”版本中推出',
     rcruit: '招募', rarmor: '传承护甲', rzone: '起始区域'
   }
 };
@@ -435,7 +446,8 @@ const t = k => T[lang][k];
 // an entry split in parts (Alliance and Horde) counts one point per part
 // an entry with a weight counts that many points (starting zones: one per class)
 const points = list => list.flatMap(it => it.parts ? it.parts.map(p => ({ ...it, status: p.status })) : it.weight ? Array.from({ length: it.weight }, () => it) : [it]);
-const items = s => points(s.groups.flatMap(g => g.items));
+// a category flagged planned (not for now, for the release) counts for nothing: its statuses are kept in the data but hidden
+const items = s => s.planned ? [] : points(s.groups.flatMap(g => g.items));
 const all = () => data.sections.flatMap(items);
 // two categories may share a title (Legion and Draenor dungeons): the id tells them apart
 const secId = s => s.id || slug(s.title);
@@ -454,6 +466,7 @@ function route() {
 
 /* ---------- tracker ---------- */
 function matches(it, s, g) {
+  if (s.planned && active.size) return false;
   if (active.size && !(it.parts ? it.parts.some(p => active.has(p.status)) : active.has(it.status))) return false;
   if (!query) return true;
   const hay = ['name', 'detail', 'group', 'note'].flatMap(k => [it[k], it[k + '_fr'], it[k + '_zh']])
@@ -476,13 +489,20 @@ function tile(it, s, showWhere) {
   const note = it.note ? `<div class="note">${esc(tr(it, 'note'))}</div>` : '';
   const where = showWhere ? `<div class="where">${esc(tr(s, 'title'))}</div>` : '';
   const name = whName(it);
-  const body = `<div class="name">${name}</div>${grp}${detail}${note}<div class="labels">${it.parts ? it.parts.map(p => label(p.status, tr(p, 'label'))).join('') : label(st) + (it.also ? label(it.also) : '')}</div>${where}`;
-  if (!it.icon) return `<div class="tile ${st}-c" style="--c:var(--${st})">${body}</div>`;
+  // a category planned for the release shows its cards without status: one veil covers them all (see section)
+  const noStatus = !!(s && s.planned);
+  const body = `<div class="name">${name}</div>${grp}${detail}${note}${noStatus ? '' : `<div class="labels">${it.parts ? it.parts.map(p => label(p.status, tr(p, 'label'))).join('') : label(st) + (it.also ? label(it.also) : '')}</div>`}${where}`;
+  const cls = noStatus ? 'neutral' : `${st}-c`, sty = noStatus ? '' : ` style="--c:var(--${st})"`;
+  if (!it.icon) return `<div class="tile ${cls}"${sty}>${body}</div>`;
   const wide = it.icon.includes('/boss/') ? ' wide' : '';
-  return `<div class="tile with-icon ${st}-c" style="--c:var(--${st})"><img class="ticon${wide}" src="${esc(it.icon)}" alt="" loading="lazy"><div class="tbody">${body}</div></div>`;
+  return `<div class="tile with-icon ${cls}"${sty}><img class="ticon${wide}" src="${esc(it.icon)}" alt="" loading="lazy"><div class="tbody">${body}</div></div>`;
 }
 
-function heroCard(it) {
+function heroCard(it, s) {
+  if (s && s.planned) {
+    return `<div class="herocard${it.image ? '' : ' noimg'}">${it.image ? `<img src="${esc(it.image)}" alt="" loading="lazy">` : ''}
+    <div class="body"><div class="w"><div class="name">${esc(tr(it, 'name'))}</div></div></div></div>`;
+  }
   const st = it.status;
   const note = it.note ? `<div class="note">${esc(tr(it, 'note'))}</div>` : '';
   return `<div class="herocard${it.image ? '' : ' noimg'}" style="--c:var(--${st})">${it.image ? `<img src="${esc(it.image)}" alt="" loading="lazy">` : ''}
@@ -541,14 +561,14 @@ function groupHtml(g, s) {
   const list = g.items.filter(it => matches(it, s, g));
   if (!list.length) return '';
   if (s.layout === 'feature') return head + `<div class="features">${list.map(feature).join('')}</div>`;
-  if (s.layout === 'hero') return head + `<div class="heroes">${list.map(heroCard).join('')}</div>`;
+  if (s.layout === 'hero') return head + `<div class="heroes">${list.map(it => heroCard(it, s)).join('')}</div>`;
   return head + `<div class="tiles">${list.map(it => tile(it, s)).join('')}</div>`;
 }
 
 function card(s) {
   const c = count(items(s));
   const icon = s.icon ? `<img src="${esc(s.icon)}" alt="">` : '';
-  return `<button class="cat" data-cat="${secId(s)}"><div class="head">${icon}<div><h2>${esc(tr(s, 'title'))}</h2>
+  return `<button class="cat${s.planned ? ' planned' : ''}" data-cat="${secId(s)}"><div class="head">${icon}<div><h2>${esc(tr(s, 'title'))}</h2>
     </div></div>${bars(c, 'minibar')}</button>`;
 }
 
@@ -584,13 +604,13 @@ function section(s) {
   const list = items(s), c = count(list);
   const body = s.layout === 'races' ? racesView(s) : s.groups.map(g => groupHtml(g, s)).join('');
   const icon = s.icon ? `<img src="${esc(s.icon)}" alt="">` : '';
-  return `<div class="view-head"><button class="back" data-cat="">${t('back')}</button>${icon}<h2>${esc(tr(s, 'title'))}</h2>
-    </div>${bars(c, 'minibar headbar')}` + (body || `<p class="empty">${t('none')}</p>`);
+  return `<div class="view-head${s.planned ? ' planned' : ''}"><button class="back" data-cat="">${t('back')}</button>${icon}<h2>${esc(tr(s, 'title'))}</h2>
+    </div>${bars(c, 'minibar headbar')}` + (body ? (s.planned ? `<div class="plannedwrap">${body}<div class="bigveil"><div class="msg">${esc(t('planned'))}</div></div></div>` : body) : `<p class="empty">${t('none')}</p>`);
 }
 
 function results() {
   const out = [];
-  for (const s of data.sections) for (const g of s.groups) for (const it of g.items) if (matches(it, s, g)) out.push(tile(it, s, true));
+  for (const s of data.sections) if (!s.planned) for (const g of s.groups) for (const it of g.items) if (matches(it, s, g)) out.push(tile(it, s, true));
   return `<div class="view-head"><button class="back" data-cat="" id="clear">${t('back')}</button><span class="sub">${T[lang].results(out.length)}</span></div>` +
     (out.length ? `<div class="tiles" style="margin-top:14px">${out.join('')}</div>` : `<p class="empty">${t('none')}</p>`);
 }

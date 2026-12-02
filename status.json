@@ -1502,7 +1502,7 @@
             },
             {
               "name": "Decahedral Dwarven Dice",
-              "status": "untested",
+              "status": "broken",
               "name_fr": "Dés nains décaèdraux",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_dice_01.jpg",
               "wowhead": "item=36863"
@@ -1768,7 +1768,7 @@
             },
             {
               "name": "Falanaar Echo",
-              "status": "untested",
+              "status": "broken",
               "name_fr": "Echo de Falanaar",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/sha_spell_warlock_demonsoul_nightborne.jpg",
               "wowhead": "item=140779"
@@ -2496,7 +2496,7 @@
             },
             {
               "name": "Loaded Gnomish Dice",
-              "status": "untested",
+              "status": "broken",
               "name_fr": "Dés gnomes pipés",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_dice_02.jpg",
               "wowhead": "item=63269"
@@ -3028,7 +3028,7 @@
             },
             {
               "name": "Ravenbear Disguise",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Déguisement de corvursidé",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/trade_archaeology_antleredcloakclasp.jpg",
               "wowhead": "item=129093"
@@ -3175,7 +3175,7 @@
             },
             {
               "name": "Sargerei Disguise",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Déguisement sargereï",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/spell_fel_incinerate.jpg",
               "wowhead": "item=119134"
@@ -3245,7 +3245,7 @@
             },
             {
               "name": "Shard of Archstone",
-              "status": "untested",
+              "status": "partial",
               "name_fr": "Eclat de la clé-de voûte",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_stone_15.jpg",
               "wowhead": "item=86573"
@@ -3518,7 +3518,7 @@
             },
             {
               "name": "Tasty Talador Lunch",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Délicieux repas de Talador",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_food_115_condorsoup.jpg",
               "wowhead": "item=116120"
@@ -3735,14 +3735,14 @@
             },
             {
               "name": "Toy Weapon Set",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Ensemble d'armure factice",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shield_1h_alliancetoy_a_01.jpg",
-              "wowhead": "item=151348"
+              "wowhead": "item=151349"
             },
             {
               "name": "Toy Weapon Set",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Ensemble d'armure factice",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_shield_1h_hordetoy_a_01.jpg",
               "wowhead": "item=151348"
@@ -3826,7 +3826,7 @@
             },
             {
               "name": "Unstable Portal Emitter",
-              "status": "untested",
+              "status": "partial",
               "name_fr": "Emetteur de portail instable",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/spell_priest_void-blast.jpg",
               "wowhead": "item=153004"
@@ -3994,7 +3994,7 @@
             },
             {
               "name": "Wind-Up Train Wrecker",
-              "status": "untested",
+              "status": "partial",
               "name_fr": "Dérailleur à ressort",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_head_clockworkgnome_01.jpg",
               "wowhead": "item=45057"
@@ -4078,7 +4078,7 @@
             },
             {
               "name": "Worn Troll Dice",
-              "status": "untested",
+              "status": "broken",
               "name_fr": "Dés trolls usés",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_dice_02.jpg",
               "wowhead": "item=36862"

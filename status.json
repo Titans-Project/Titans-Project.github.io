@@ -5499,7 +5499,8 @@
             },
             {
               "name": "Legion Assaults – Broken Isles",
-              "status": "progress",
+              "status": "partial",
+              "also": "progress",
               "name_fr": "Assauts de la Légion – îles Brisées",
               "name_zh": "军团突袭 – 破碎群岛",
               "image": "images/events/legion-assaults.jpg",

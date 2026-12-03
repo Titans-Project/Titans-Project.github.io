@@ -8,13 +8,6 @@
           "title": null,
           "items": [
             {
-              "name": "Artifacts",
-              "status": "working",
-              "name_fr": "Armes prodigieuses",
-              "name_zh": "神器",
-              "icon": "images/systemes/inv_artifact_xp05.jpg"
-            },
-            {
               "name": "Mythic+ (with the weekly chest)",
               "status": "working",
               "name_fr": "Mythique+ (avec le coffre hebdomadaire)",
@@ -4425,11 +4418,19 @@
       "era": "legion"
     },
     {
-      "title": "Class halls and campaigns",
+      "id": "class-halls-and-campaigns",
+      "title": "Artifacts, class halls and campaigns",
       "groups": [
         {
-          "title": "Class hall systems",
+          "title": "Systems",
           "items": [
+            {
+              "name": "Artifacts",
+              "status": "working",
+              "name_fr": "Armes prodigieuses",
+              "name_zh": "神器",
+              "icon": "images/systemes/inv_artifact_xp05.jpg"
+            },
             {
               "name": "Class hall systems",
               "status": "progress",
@@ -4440,8 +4441,8 @@
               "note_zh": "神器熔炉、外观、任务和勇士"
             }
           ],
-          "title_fr": "Systèmes des domaines",
-          "title_zh": "职业大厅系统"
+          "title_fr": "Systèmes",
+          "title_zh": "系统"
         },
         {
           "title": "Class hall campaigns",
@@ -5102,8 +5103,8 @@
           ]
         }
       ],
-      "title_fr": "Domaines de classe",
-      "title_zh": "职业大厅与战役",
+      "title_fr": "Armes prodigieuses, domaines de classe et campagnes",
+      "title_zh": "神器、职业大厅与战役",
       "icon": "images/armes/inv_sword_2h_artifactashbringer_d_01.jpg",
       "era": "legion"
     },

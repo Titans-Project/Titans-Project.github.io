@@ -5157,70 +5157,80 @@
               "status": "partial",
               "name_fr": "L’assaut sur le fort Pourpre",
               "name_zh": "突袭紫罗兰监狱",
-              "image": "images/instances/assault-on-violet-hold.jpg"
+              "image": "images/instances/assault-on-violet-hold.jpg",
+              "patch": "7.0"
             },
             {
               "name": "Black Rook Hold",
               "status": "untested",
               "name_fr": "Bastion du Freux",
               "name_zh": "黑鸦堡垒",
-              "image": "images/instances/black-rook-hold.jpg"
+              "image": "images/instances/black-rook-hold.jpg",
+              "patch": "7.0"
             },
             {
               "name": "Court of Stars",
               "status": "untested",
               "name_fr": "Cour des Étoiles",
               "name_zh": "群星庭院",
-              "image": "images/instances/court-of-stars.jpg"
+              "image": "images/instances/court-of-stars.jpg",
+              "patch": "7.0"
             },
             {
               "name": "Darkheart Thicket",
               "status": "working",
               "name_fr": "Fourré Sombrecœur",
               "name_zh": "黑心林地",
-              "image": "images/instances/darkheart-thicket.jpg"
+              "image": "images/instances/darkheart-thicket.jpg",
+              "patch": "7.0"
             },
             {
               "name": "Eye of Azshara",
               "status": "working",
               "name_fr": "L’Œil d’Azshara",
               "name_zh": "艾萨拉之眼",
-              "image": "images/instances/eye-of-azshara.jpg"
+              "image": "images/instances/eye-of-azshara.jpg",
+              "patch": "7.0"
             },
             {
               "name": "Halls of Valor",
               "status": "untested",
               "name_fr": "Salles des Valeureux",
               "name_zh": "英灵殿",
-              "image": "images/instances/halls-of-valor.jpg"
+              "image": "images/instances/halls-of-valor.jpg",
+              "patch": "7.0"
             },
             {
               "name": "Maw of Souls",
               "status": "untested",
               "name_fr": "Gueule des âmes",
               "name_zh": "噬魂之喉",
-              "image": "images/instances/maw-of-souls.jpg"
+              "image": "images/instances/maw-of-souls.jpg",
+              "patch": "7.0"
             },
             {
               "name": "Neltharion's Lair",
               "status": "untested",
               "name_fr": "Repaire de Neltharion",
               "name_zh": "奈萨里奥的巢穴",
-              "image": "images/instances/neltharions-lair.jpg"
+              "image": "images/instances/neltharions-lair.jpg",
+              "patch": "7.0"
             },
             {
               "name": "The Arcway",
               "status": "untested",
               "name_fr": "L’Arcavia",
               "name_zh": "魔法回廊",
-              "image": "images/instances/the-arcway.jpg"
+              "image": "images/instances/the-arcway.jpg",
+              "patch": "7.0"
             },
             {
               "name": "Vault of the Wardens",
               "status": "untested",
               "name_fr": "Caveau des Gardiennes",
               "name_zh": "守望者地窟",
-              "image": "images/instances/vault-of-the-wardens.jpg"
+              "image": "images/instances/vault-of-the-wardens.jpg",
+              "patch": "7.0"
             },
             {
               "name": "Return to Karazhan",
@@ -5228,7 +5238,8 @@
               "name_fr": "Retour à Karazhan",
               "name_zh": "重返卡拉赞",
               "image": "images/instances/karazhan.jpg",
-              "planned": true
+              "planned": true,
+              "patch": "7.1"
             },
             {
               "name": "Cathedral of Eternal Night",
@@ -5236,7 +5247,8 @@
               "name_fr": "Cathédrale de la Nuit éternelle",
               "name_zh": "永夜大教堂",
               "image": "images/instances/cathedral-of-eternal-night.jpg",
-              "planned": true
+              "planned": true,
+              "patch": "7.2"
             },
             {
               "name": "Seat of the Triumvirate",
@@ -5244,7 +5256,8 @@
               "name_fr": "Siège du triumvirat",
               "name_zh": "执政团之座",
               "image": "images/instances/seat-of-triumvirate.jpg",
-              "planned": true
+              "planned": true,
+              "patch": "7.3"
             }
           ],
           "title_fr": "Donjons",
@@ -5259,7 +5272,8 @@
               "name_fr": "Le Cauchemar d’émeraude",
               "name_zh": "翡翠梦魇",
               "image": "images/instances/the-emerald-nightmare.jpg",
-              "planned": true
+              "planned": true,
+              "patch": "7.0"
             },
             {
               "name": "Trial of Valor",
@@ -5267,7 +5281,8 @@
               "name_fr": "Le Jugement des Valeureux",
               "name_zh": "勇气试炼",
               "image": "images/instances/trial-of-valor.jpg",
-              "planned": true
+              "planned": true,
+              "patch": "7.1"
             },
             {
               "name": "The Nighthold",
@@ -5275,7 +5290,8 @@
               "name_fr": "Palais Sacrenuit",
               "name_zh": "暗夜要塞",
               "image": "images/instances/the-nighthold.jpg",
-              "planned": true
+              "planned": true,
+              "patch": "7.1"
             },
             {
               "name": "Tomb of Sargeras",
@@ -5283,7 +5299,8 @@
               "name_fr": "Tombe de Sargeras",
               "name_zh": "萨格拉斯之墓",
               "image": "images/instances/tomb-of-sargeras.jpg",
-              "planned": true
+              "planned": true,
+              "patch": "7.2"
             },
             {
               "name": "Antorus, the Burning Throne",
@@ -5291,7 +5308,8 @@
               "name_fr": "Antorus, le Trône ardent",
               "name_zh": "安托鲁斯，燃烧王座",
               "image": "images/instances/antorus-the-burning-throne.jpg",
-              "planned": true
+              "planned": true,
+              "patch": "7.3"
             }
           ],
           "title_fr": "Raids",
@@ -5315,14 +5333,16 @@
               "detail": "Azsuna",
               "detail_zh": "阿苏纳",
               "status": "partial",
-              "icon": "images/boss/calamir.png"
+              "icon": "images/boss/calamir.png",
+              "patch": "7.0"
             },
             {
               "name": "Levantus",
               "detail": "Azsuna",
               "detail_zh": "阿苏纳",
               "status": "partial",
-              "icon": "images/boss/levantus.png"
+              "icon": "images/boss/levantus.png",
+              "patch": "7.0"
             },
             {
               "name": "Withered J'im",
@@ -5330,14 +5350,16 @@
               "detail_zh": "阿苏纳",
               "status": "partial",
               "name_fr": "J’im le Flétri",
-              "icon": "images/boss/withered-jim.png"
+              "icon": "images/boss/withered-jim.png",
+              "patch": "7.0"
             },
             {
               "name": "Ana-Mouz",
               "detail": "Suramar",
               "detail_zh": "苏拉玛",
               "status": "partial",
-              "icon": "images/boss/ana-mouz.png"
+              "icon": "images/boss/ana-mouz.png",
+              "patch": "7.0"
             },
             {
               "name": "Na'zak the Fiend",
@@ -5345,7 +5367,8 @@
               "detail_zh": "苏拉玛",
               "status": "partial",
               "name_fr": "Na’zak le démon",
-              "icon": "images/boss/nazak-the-fiend.png"
+              "icon": "images/boss/nazak-the-fiend.png",
+              "patch": "7.0"
             },
             {
               "name": "Humongris",
@@ -5354,7 +5377,8 @@
               "name_fr": "Balmorgue",
               "detail_fr": "Val’sharah",
               "detail_zh": "瓦尔莎拉",
-              "icon": "images/boss/humongris.png"
+              "icon": "images/boss/humongris.png",
+              "patch": "7.0"
             },
             {
               "name": "Shar'thos",
@@ -5363,7 +5387,8 @@
               "name_fr": "Shar’thos",
               "detail_fr": "Val’sharah",
               "detail_zh": "瓦尔莎拉",
-              "icon": "images/boss/sharthos.png"
+              "icon": "images/boss/sharthos.png",
+              "patch": "7.0"
             },
             {
               "name": "Drugon the Frostblood",
@@ -5372,7 +5397,8 @@
               "name_fr": "Drugon le Givre-Sang",
               "detail_fr": "Haut-Roc",
               "detail_zh": "至高岭",
-              "icon": "images/boss/drugon-the-frostblood.png"
+              "icon": "images/boss/drugon-the-frostblood.png",
+              "patch": "7.0"
             },
             {
               "name": "Flotsam",
@@ -5381,7 +5407,8 @@
               "name_fr": "Débris",
               "detail_fr": "Haut-Roc",
               "detail_zh": "至高岭",
-              "icon": "images/boss/flotsam.png"
+              "icon": "images/boss/flotsam.png",
+              "patch": "7.0"
             },
             {
               "name": "Nithogg",
@@ -5389,7 +5416,8 @@
               "status": "partial",
               "detail_fr": "Tornheim",
               "detail_zh": "风暴峡湾",
-              "icon": "images/boss/nithogg.png"
+              "icon": "images/boss/nithogg.png",
+              "patch": "7.0"
             },
             {
               "name": "The Soultakers",
@@ -5398,7 +5426,8 @@
               "name_fr": "Les faucheurs d’âmes",
               "detail_fr": "Tornheim",
               "detail_zh": "风暴峡湾",
-              "icon": "images/boss/the-soultakers.png"
+              "icon": "images/boss/the-soultakers.png",
+              "patch": "7.0"
             },
             {
               "name": "Apocron",
@@ -5407,7 +5436,8 @@
               "detail_fr": "Rivage Brisé",
               "detail_zh": "破碎海滩",
               "icon": "images/boss/felreaver.png",
-              "planned": true
+              "planned": true,
+              "patch": "7.2"
             },
             {
               "name": "Brutallus",
@@ -5416,7 +5446,8 @@
               "detail_fr": "Rivage Brisé",
               "detail_zh": "破碎海滩",
               "icon": "images/boss/brutallus.png",
-              "planned": true
+              "planned": true,
+              "patch": "7.2"
             },
             {
               "name": "Malificus",
@@ -5425,7 +5456,8 @@
               "detail_fr": "Rivage Brisé",
               "detail_zh": "破碎海滩",
               "icon": "images/boss/malificus.png",
-              "planned": true
+              "planned": true,
+              "patch": "7.2"
             },
             {
               "name": "Si'vash",
@@ -5434,7 +5466,8 @@
               "detail_fr": "Rivage Brisé",
               "detail_zh": "破碎海滩",
               "icon": "images/boss/sivash.png",
-              "planned": true
+              "planned": true,
+              "patch": "7.2"
             },
             {
               "name": "Inquisitor Meto",
@@ -5443,7 +5476,8 @@
               "status": "untested",
               "name_fr": "Inquisiteur Méto",
               "icon": "images/boss/inquisitormeto.png",
-              "planned": true
+              "planned": true,
+              "patch": "7.3"
             },
             {
               "name": "Matron Folnuna",
@@ -5452,7 +5486,8 @@
               "status": "untested",
               "name_fr": "Matrone Folnuna",
               "icon": "images/boss/matronfolnuna.png",
-              "planned": true
+              "planned": true,
+              "patch": "7.3"
             },
             {
               "name": "Mistress Alluradel",
@@ -5461,7 +5496,8 @@
               "status": "untested",
               "name_fr": "Maîtresse Alluradel",
               "icon": "images/boss/mistressalluradel.png",
-              "planned": true
+              "planned": true,
+              "patch": "7.3"
             },
             {
               "name": "Occularus",
@@ -5469,7 +5505,8 @@
               "detail_zh": "阿古斯",
               "status": "untested",
               "icon": "images/boss/occularus.png",
-              "planned": true
+              "planned": true,
+              "patch": "7.3"
             },
             {
               "name": "Pit Lord Vilemus",
@@ -5478,7 +5515,8 @@
               "status": "untested",
               "name_fr": "Seigneur des abîmes Vilemus",
               "icon": "images/boss/pitlordvilemus.png",
-              "planned": true
+              "planned": true,
+              "patch": "7.3"
             },
             {
               "name": "Sotanathor",
@@ -5486,7 +5524,8 @@
               "detail_zh": "阿古斯",
               "status": "untested",
               "icon": "images/boss/sotanathor.png",
-              "planned": true
+              "planned": true,
+              "patch": "7.3"
             }
           ]
         }

@@ -81,9 +81,9 @@ html[lang="zh-CN"] .gradient-title, html[lang="zh-CN"] h2.era { font-family: "Pi
 
 /* allied races: portrait cards and status table */
 /* the portrait of a card rises about 50px above its frame: when the cards wrap (phone), the rows need that much room between them */
-.races-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 76px 44px; margin: 62px 0 30px; }
-.race { width: 200px; flex: none; text-align: center; }
-.rframe { position: relative; width: 200px; height: 258px; background: #111; border: 1px solid rgba(127,178,232,.45); transition: border-color .3s, box-shadow .3s; }
+.races-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 76px 40px; margin: 62px 0 30px; }
+.race { width: 236px; flex: none; text-align: center; }
+.rframe { position: relative; width: 200px; height: 258px; margin: 0 auto; background: #111; border: 1px solid rgba(127,178,232,.45); transition: border-color .3s, box-shadow .3s; }
 .race.horde .rframe { border-color: rgba(232,127,127,.45); }
 .rframe:hover { border-color: var(--accent); box-shadow: 0 0 20px rgba(155,211,79,.3); z-index: 5; }
 .rclip { position: absolute; inset: 0; overflow: hidden; z-index: 1; }
@@ -95,9 +95,10 @@ html[lang="zh-CN"] .gradient-title, html[lang="zh-CN"] h2.era { font-family: "Pi
 .rname { margin-top: 28px; font-size: 16px; font-weight: 700; color: var(--accent-strong); transition: color .3s; }
 .race:hover .rname { color: var(--text); }
 .rlines { list-style: none; margin: 12px 0 0; padding: 0 6px; }
-.rlines li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 7px 4px; font-size: 13.5px; color: var(--muted); border-bottom: 1px solid var(--line); }
+.rlines li { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 9px 4px; font-size: 13.5px; color: var(--muted); border-bottom: 1px solid var(--line); }
 .rlines li:last-child { border-bottom: 0; }
 .rlines .dot { width: 11px; height: 11px; flex: none; }
+.rlines li span:first-child { white-space: nowrap; }
 
 /* planned for the release: the category is greyed out, and one big veil covers its content (faintly visible below) */
 .cat.planned { filter: grayscale(1); opacity: .55; }
@@ -433,8 +434,7 @@ const T = {
     footer: '<b>Working</b> does not mean bug-free: small bugs may remain. When something does not behave as it did on retail, please <a href="https://github.com/Titans-Project/LegionCore-Reforged/issues/new?template=bug_report.md">open an issue</a>. Item, quest and creature tooltips by <a href="https://www.wowhead.com">Wowhead</a>.',
     title: 'Reforged Development Tracker', locale: 'en-GB',
     patch: 'Patch',
-    planned: 'Planned for the "release" version',
-    rcruit: 'Recruitment', rarmor: 'Heritage armor', rzone: 'Starting zone'
+    planned: 'Planned for the "release" version'
   },
   fr: {
     tagline: 'Un émulateur de serveur World of Warcraft: Legion 7.3.5, peaufiné. Suivez ce qui fonctionne, ce qui avance et chaque mise à jour.',
@@ -450,8 +450,7 @@ const T = {
     footer: '<b>Fonctionnel</b> ne veut pas dire sans bug : de petits défauts peuvent rester. Quand quelque chose ne se comporte pas comme sur les serveurs officiels, <a href="https://github.com/Titans-Project/LegionCore-Reforged/issues/new?template=bug_report.md">ouvrez un ticket</a>. Infobulles des objets, quêtes et créatures par <a href="https://www.wowhead.com/fr">Wowhead</a>.',
     title: 'Suivi du développement de Reforged', locale: 'fr-FR',
     patch: 'Patch',
-    planned: 'Prévu pour la version "release"',
-    rcruit: 'Recrutement', rarmor: 'Armure d’héritage', rzone: 'Zone de départ'
+    planned: 'Prévu pour la version "release"'
   },
   zh: {
     tagline: '经过精心打磨的《魔兽世界：军团再临》7.3.5 服务器模拟器。关注哪些功能可用、哪些正在开发，以及每一次更新。',
@@ -467,8 +466,7 @@ const T = {
     footer: '<b>正常运行</b>并不代表没有错误：可能仍有细小的问题。如果某些行为与正式服不一致，请<a href="https://github.com/Titans-Project/LegionCore-Reforged/issues/new?template=bug_report.md">提交 issue</a>。物品、任务和生物的提示信息由 <a href="https://www.wowhead.com/cn">Wowhead</a> 提供。',
     title: 'Reforged 开发进度', locale: 'zh-CN',
     patch: '补丁',
-    planned: '计划在“正式发布”版本中推出',
-    rcruit: '招募', rarmor: '传承护甲', rzone: '起始区域'
+    planned: '计划在“正式发布”版本中推出'
   }
 };
 const store = {
@@ -664,14 +662,13 @@ const RACES = {
 };
 function racesView(s) {
   const groups = s.groups.filter(g => RACES[g.title]);
-  const cols = ['rcruit', 'rarmor', 'rzone'];
   // under each card, one line per thing to check: its name and a dot in the colour of its status
-  const line = (g, i) => { const it = g.items[i]; return it ? `<li title="${esc(tr(it, 'name'))} : ${esc(t(it.status))}"><span>${t(cols[i])}</span><span class="dot" role="img" aria-label="${esc(t(it.status))}" style="background:var(--${it.status})"></span></li>` : ''; };
+  const line = it => `<li title="${esc(tr(it, 'name'))} : ${esc(t(it.status))}"><span>${esc(tr(it, 'name'))}</span><span class="dot" role="img" aria-label="${esc(t(it.status))}" style="background:var(--${it.status})"></span></li>`;
   const cards = groups.map(g => {
     const [slug, fac] = RACES[g.title], name = esc(tr(g, 'title'));
     return `<div class="race ${fac}"><div class="rframe"><div class="rclip"><div class="rback" style="background-image:url(images/races/cartes/${slug}.webp)" role="img" aria-label="${name}"></div></div>`
       + `<div class="rhover" style="background-image:url(images/races/cartes/${slug}-hover.webp)"></div><img class="rbadge" src="images/races/${fac}.png" alt=""></div><div class="rname">${name}</div>`
-      + `<ul class="rlines">${cols.map((c, i) => line(g, i)).join('')}</ul></div>`;
+      + `<ul class="rlines">${g.items.map(line).join('')}</ul></div>`;
   }).join('');
   return `<div class="races-row">${cards}</div>`;
 }

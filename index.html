@@ -168,6 +168,7 @@ a.whl:hover { color: var(--accent-strong); text-decoration: underline; }
 .cat .sub b { color: var(--text); font-variant-numeric: tabular-nums; }
 .minibar { display: flex; height: 6px; border-radius: 4px; overflow: hidden; background: var(--untested-bg); }
 .minibar span { height: 100%; }
+.minibar span.hatch { background: repeating-linear-gradient(135deg, color-mix(in srgb, var(--untested) 70%, transparent) 0 2px, transparent 2px 5px), var(--untested-bg); }
 .headbar { margin: -4px 0 26px; height: 8px; }
 .pips { display: flex; flex-wrap: wrap; gap: 4px; }
 .pip { width: 11px; height: 11px; border-radius: 3px; }
@@ -477,8 +478,10 @@ const count = list => Object.fromEntries(ORDER.map(k => [k, list.filter(i => i.s
 const fmtDate = d => new Date(d + 'T12:00:00Z').toLocaleDateString(t('locale'), { day: 'numeric', month: 'long', year: 'numeric' });
 const label = (st, who) => `<span class="label" style="--c:var(--${st})"><span class="dot" style="background:var(--${st})"></span><span class="t">${who ? esc(who) + ' : ' : ''}${t(st)}</span></span>`;
 const pips = list => `<div class="pips" aria-hidden="true">${points(list).map(i => `<span class="pip" style="background:var(--${i.status})"></span>`).join('')}</div>`;
-const bars = (c, cls) => { const n = ORDER.reduce((a, k) => a + c[k], 0) || 1;
-  return `<div class="${cls}">${ORDER.map(k => `<span style="width:${c[k] / n * 100}%;background:var(--${k})"></span>`).join('')}</div>`; };
+// entries planned for the release are not counted in the statuses, but the bar keeps their share, in hatched grey
+const plannedPoints = s => points(s.groups.flatMap(g => g.items.filter(i => s.planned || i.planned))).length;
+const bars = (c, cls, p = 0) => { const n = ORDER.reduce((a, k) => a + c[k], 0) + p || 1;
+  return `<div class="${cls}">${ORDER.map(k => `<span style="width:${c[k] / n * 100}%;background:var(--${k})"></span>`).join('')}${p ? `<span class="hatch" style="width:${p / n * 100}%"></span>` : ''}</div>`; };
 
 function route() {
   const h = decodeURIComponent(location.hash.slice(1));
@@ -612,7 +615,7 @@ function card(s) {
   const c = count(items(s));
   const icon = s.icon ? `<img src="${esc(s.icon)}" alt="">` : '';
   return `<button class="cat${s.planned ? ' planned' : ''}" data-cat="${secId(s)}"><div class="head">${icon}<div><h2>${esc(tr(s, 'title'))}</h2>
-    </div></div>${bars(c, 'minibar')}</button>`;
+    </div></div>${bars(c, 'minibar', plannedPoints(s))}</button>`;
 }
 
 function home() {
@@ -648,7 +651,7 @@ function section(s) {
   const body = s.layout === 'races' ? racesView(s) : s.groups.map(g => groupHtml(g, s)).join('');
   const icon = s.icon ? `<img src="${esc(s.icon)}" alt="">` : '';
   return `<div class="view-head${s.planned ? ' planned' : ''}"><button class="back" data-cat="">${t('back')}</button>${icon}<h2>${esc(tr(s, 'title'))}</h2>
-    </div>${bars(c, 'minibar headbar')}` + (body ? (s.planned ? `<div class="plannedwrap">${body}<div class="bigveil"><div class="msg">${esc(t('planned'))}</div></div></div>` : body) : `<p class="empty">${t('none')}</p>`);
+    </div>${bars(c, 'minibar headbar', plannedPoints(s))}` + (body ? (s.planned ? `<div class="plannedwrap">${body}<div class="bigveil"><div class="msg">${esc(t('planned'))}</div></div></div>` : body) : `<p class="empty">${t('none')}</p>`);
 }
 
 function results() {

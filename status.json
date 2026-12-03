@@ -5227,21 +5227,24 @@
               "status": "untested",
               "name_fr": "Retour à Karazhan",
               "name_zh": "重返卡拉赞",
-              "image": "images/instances/karazhan.jpg"
+              "image": "images/instances/karazhan.jpg",
+              "planned": true
             },
             {
               "name": "Cathedral of Eternal Night",
               "status": "untested",
               "name_fr": "Cathédrale de la Nuit éternelle",
               "name_zh": "永夜大教堂",
-              "image": "images/instances/cathedral-of-eternal-night.jpg"
+              "image": "images/instances/cathedral-of-eternal-night.jpg",
+              "planned": true
             },
             {
               "name": "Seat of the Triumvirate",
               "status": "untested",
               "name_fr": "Siège du triumvirat",
               "name_zh": "执政团之座",
-              "image": "images/instances/seat-of-triumvirate.jpg"
+              "image": "images/instances/seat-of-triumvirate.jpg",
+              "planned": true
             }
           ],
           "title_fr": "Donjons",
@@ -5255,35 +5258,40 @@
               "status": "untested",
               "name_fr": "Le Cauchemar d’émeraude",
               "name_zh": "翡翠梦魇",
-              "image": "images/instances/the-emerald-nightmare.jpg"
+              "image": "images/instances/the-emerald-nightmare.jpg",
+              "planned": true
             },
             {
               "name": "Trial of Valor",
               "status": "untested",
               "name_fr": "Le Jugement des Valeureux",
               "name_zh": "勇气试炼",
-              "image": "images/instances/trial-of-valor.jpg"
+              "image": "images/instances/trial-of-valor.jpg",
+              "planned": true
             },
             {
               "name": "The Nighthold",
               "status": "untested",
               "name_fr": "Palais Sacrenuit",
               "name_zh": "暗夜要塞",
-              "image": "images/instances/the-nighthold.jpg"
+              "image": "images/instances/the-nighthold.jpg",
+              "planned": true
             },
             {
               "name": "Tomb of Sargeras",
               "status": "untested",
               "name_fr": "Tombe de Sargeras",
               "name_zh": "萨格拉斯之墓",
-              "image": "images/instances/tomb-of-sargeras.jpg"
+              "image": "images/instances/tomb-of-sargeras.jpg",
+              "planned": true
             },
             {
               "name": "Antorus, the Burning Throne",
               "status": "untested",
               "name_fr": "Antorus, le Trône ardent",
               "name_zh": "安托鲁斯，燃烧王座",
-              "image": "images/instances/antorus-the-burning-throne.jpg"
+              "image": "images/instances/antorus-the-burning-throne.jpg",
+              "planned": true
             }
           ],
           "title_fr": "Raids",
@@ -5294,7 +5302,6 @@
       "title_zh": "地下城与团队副本",
       "layout": "hero",
       "icon": "https://wow.zamimg.com/images/wow/icons/large/achievement_dungeon_blackrookhold.jpg",
-      "planned": true,
       "era": "legion"
     },
     {
@@ -5399,7 +5406,8 @@
               "status": "untested",
               "detail_fr": "Rivage Brisé",
               "detail_zh": "破碎海滩",
-              "icon": "images/boss/felreaver.png"
+              "icon": "images/boss/felreaver.png",
+              "planned": true
             },
             {
               "name": "Brutallus",
@@ -5407,7 +5415,8 @@
               "status": "untested",
               "detail_fr": "Rivage Brisé",
               "detail_zh": "破碎海滩",
-              "icon": "images/boss/brutallus.png"
+              "icon": "images/boss/brutallus.png",
+              "planned": true
             },
             {
               "name": "Malificus",
@@ -5415,7 +5424,8 @@
               "status": "untested",
               "detail_fr": "Rivage Brisé",
               "detail_zh": "破碎海滩",
-              "icon": "images/boss/malificus.png"
+              "icon": "images/boss/malificus.png",
+              "planned": true
             },
             {
               "name": "Si'vash",
@@ -5423,7 +5433,8 @@
               "status": "untested",
               "detail_fr": "Rivage Brisé",
               "detail_zh": "破碎海滩",
-              "icon": "images/boss/sivash.png"
+              "icon": "images/boss/sivash.png",
+              "planned": true
             },
             {
               "name": "Inquisitor Meto",
@@ -5431,7 +5442,8 @@
               "detail_zh": "阿古斯",
               "status": "untested",
               "name_fr": "Inquisiteur Méto",
-              "icon": "images/boss/inquisitormeto.png"
+              "icon": "images/boss/inquisitormeto.png",
+              "planned": true
             },
             {
               "name": "Matron Folnuna",
@@ -5439,7 +5451,8 @@
               "detail_zh": "阿古斯",
               "status": "untested",
               "name_fr": "Matrone Folnuna",
-              "icon": "images/boss/matronfolnuna.png"
+              "icon": "images/boss/matronfolnuna.png",
+              "planned": true
             },
             {
               "name": "Mistress Alluradel",
@@ -5447,14 +5460,16 @@
               "detail_zh": "阿古斯",
               "status": "untested",
               "name_fr": "Maîtresse Alluradel",
-              "icon": "images/boss/mistressalluradel.png"
+              "icon": "images/boss/mistressalluradel.png",
+              "planned": true
             },
             {
               "name": "Occularus",
               "detail": "Argus",
               "detail_zh": "阿古斯",
               "status": "untested",
-              "icon": "images/boss/occularus.png"
+              "icon": "images/boss/occularus.png",
+              "planned": true
             },
             {
               "name": "Pit Lord Vilemus",
@@ -5462,14 +5477,16 @@
               "detail_zh": "阿古斯",
               "status": "untested",
               "name_fr": "Seigneur des abîmes Vilemus",
-              "icon": "images/boss/pitlordvilemus.png"
+              "icon": "images/boss/pitlordvilemus.png",
+              "planned": true
             },
             {
               "name": "Sotanathor",
               "detail": "Argus",
               "detail_zh": "阿古斯",
               "status": "untested",
-              "icon": "images/boss/sotanathor.png"
+              "icon": "images/boss/sotanathor.png",
+              "planned": true
             }
           ]
         }
@@ -5477,7 +5494,6 @@
       "title_fr": "Boss hors instance",
       "title_zh": "世界首领",
       "icon": "images/boss/levantus.png",
-      "planned": true,
       "era": "legion"
     },
     {

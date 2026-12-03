@@ -107,8 +107,9 @@ html[lang="zh-CN"] .gradient-title, html[lang="zh-CN"] h2.era { font-family: "Pi
 .tile.plannedown.with-icon { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 12px; row-gap: 7px; align-items: center; }
 .plannedrow { grid-column: 1 / -1; }
 .herocard.plannedown img { filter: grayscale(1); opacity: .6; }
-.herocard.plannedown .body { flex-direction: column; align-items: flex-start; justify-content: flex-end; gap: 6px; }
-.herocard .plannedline { color: #e6e8e3; background: rgba(255,255,255,.14); border-color: rgba(255,255,255,.32); align-self: flex-start; }
+/* the status (or the planned label) sits in the top right corner, so the name has the bottom line to itself */
+.herocard .badge, .herocard .plannedline { position: absolute; top: 10px; right: 10px; z-index: 2; }
+.herocard .plannedline { color: #e6e8e3; background: rgba(0,0,0,.55); border-color: rgba(255,255,255,.3); }
 .tile.plannedown .ticon, .tile.plannedown .name, .tile.plannedown .detail, .tile.plannedown .where,
 .feature.plannedown .pic, .feature.plannedown .txt { opacity: .55; filter: grayscale(1); }
 .plannedline { display: inline-block; align-self: flex-start; padding: 2px 9px; border-radius: 999px; font-size: 10.5px; font-weight: 600; line-height: 1.4; max-width: 100%; color: color-mix(in srgb, var(--text) 78%, var(--muted)); background: color-mix(in srgb, var(--text) 9%, var(--surface)); border: 1px solid color-mix(in srgb, var(--text) 24%, transparent); }
@@ -517,13 +518,13 @@ function heroCard(it, s) {
   }
   if (it.planned) {   // one card planned for the release in a category that is not
     return `<div class="herocard plannedown${it.image ? '' : ' noimg'}">${it.image ? `<img src="${esc(it.image)}" alt="" loading="lazy">` : ''}
-    <div class="body"><div class="w"><div class="name">${esc(tr(it, 'name'))}</div></div><span class="plannedline">${esc(t('planned'))}</span></div></div>`;
+    <div class="body"><div class="w"><div class="name">${esc(tr(it, 'name'))}</div></div></div><span class="plannedline">${esc(t('planned'))}</span></div>`;
   }
   const st = it.status;
   const note = it.note ? `<div class="note">${esc(tr(it, 'note'))}</div>` : '';
   return `<div class="herocard${it.image ? '' : ' noimg'}" style="--c:var(--${st})">${it.image ? `<img src="${esc(it.image)}" alt="" loading="lazy">` : ''}
-    <div class="body"><div class="w"><div class="name">${esc(tr(it, 'name'))}</div>${note}</div>
-    <span class="badge ${st}"><span class="dot" style="background:var(--${st})"></span>${t(st)}</span></div></div>`;
+    <div class="body"><div class="w"><div class="name">${esc(tr(it, 'name'))}</div>${note}</div></div>
+    <span class="badge ${st}"><span class="dot" style="background:var(--${st})"></span>${t(st)}</span></div>`;
 }
 
 function classCards(g, s) {

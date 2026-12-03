@@ -144,6 +144,24 @@ main { padding: 24px 0 56px; }
 .chip[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); }
 .dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; flex: none; }
 
+/* word from the developer: a message bubble coming from the avatar */
+.dnote { display: flex; gap: 18px; align-items: flex-start; margin: 22px 0 0; }
+.dnote .av { flex: none; line-height: 0; border-radius: 50%; padding: 3px; background: linear-gradient(140deg, var(--accent), color-mix(in srgb, var(--accent) 25%, transparent)); box-shadow: var(--shadow); }
+.dnote img { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; background: var(--surface-2); border: 2px solid var(--bg); }
+.dnote .bubble { position: relative; flex: 1; min-width: 0; padding: 14px 18px 16px; background: var(--accent-soft); border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); border-radius: 4px 16px 16px 16px; box-shadow: var(--shadow); }
+.dnote .bubble::before { content: ""; position: absolute; left: -8px; top: 20px; width: 14px; height: 14px; background: var(--accent-soft); border-left: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); border-bottom: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); transform: rotate(45deg); }
+.dnote .who { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin-bottom: 8px; }
+.dnote .who a { font-weight: 700; font-size: 15px; color: var(--text); text-decoration: none; }
+.dnote .who a:hover { text-decoration: underline; }
+.dnote .who .role { font-size: 12.5px; color: var(--muted); }
+.dnote .who .tag { margin-left: auto; padding: 2px 10px; border-radius: 999px; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent-strong); background: var(--surface); border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); }
+.dnote p { margin: 0; font-size: 15px; line-height: 1.55; color: var(--text); }
+@media (max-width: 600px) {
+  .dnote { flex-direction: column; gap: 12px; }
+  .dnote img { width: 44px; height: 44px; }
+  .dnote .bubble { width: 100%; border-radius: 16px; }
+  .dnote .bubble::before { left: 22px; top: -8px; border-left: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); border-bottom: 0; border-top: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); }
+}
 .searchrow { margin: 18px 0 6px; }
 .search { width: 100%; border: 1px solid var(--line); background: var(--surface); color: var(--text); border-radius: 12px; padding: 11px 14px 11px 40px; font: inherit;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%238a8f96' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='7' cy='7' r='5'/%3E%3Cpath d='m11 11 3.5 3.5'/%3E%3C/svg%3E");
@@ -407,6 +425,8 @@ const T = {
     tracker: 'Development tracker', updates: 'Updates',
     working: 'Working', partial: 'Partially working', progress: 'In progress', broken: 'Not working', untested: 'Untested',
     search: 'Search a dungeon, a class, a holiday…',
+    notelabel: 'Announcement', noterole: 'Developer',
+    note: 'Legion is one of the most complete expansions, with an impressive amount of content and many complex systems still to fix. Some features will therefore be postponed to the "release" version: I am focusing first on the basics and the initial content, as it makes little sense to build late content while more fundamental parts are still missing.',
     back: '← All categories', results: n => n + (n === 1 ? ' result' : ' results'), none: 'Nothing matches.', page: 'Page', allspecs: 'All specializations',
     versions: 'Versions', latest: 'Latest update', pre: 'Pre-release', ongh: 'View on GitHub', released: d => 'Released ' + d,
     fixes: n => n > 1 ? 'fixes' : 'fix', changes: n => n > 1 ? 'changes' : 'change', crashes: n => n > 1 ? 'crashes fixed' : 'crash fixed', leaks: n => n > 1 ? 'memory leaks fixed' : 'memory leak fixed', loading: 'Loading the release notes…', noreleases: 'The release notes could not be loaded.', indev: 'In progress', devbadge: 'Already pushed', devupdated: d => 'Updated ' + d, devnote: 'The fixes pushed since the last version: they are already in the repository, and the list grows as new ones land until the next version gathers them.',
@@ -422,6 +442,8 @@ const T = {
     tracker: 'Suivi du développement', updates: 'Mises à jour',
     working: 'Fonctionnel', partial: 'Partiellement fonctionnel', progress: 'En cours', broken: 'Non fonctionnel', untested: 'Non testé',
     search: 'Chercher un donjon, une classe, une fête…',
+    notelabel: 'Annonce', noterole: 'Développeur',
+    note: 'Legion est l’une des extensions les plus complètes, avec une quantité de contenu impressionnante et beaucoup de systèmes complexes encore à corriger. Certaines fonctionnalités seront donc reportées à la version "release" : je me concentre d’abord sur les bases et le contenu initial, car cela n’aurait pas de sens de coder du contenu tardif alors que des éléments plus fondamentaux ne sont pas encore faits.',
     back: '← Toutes les catégories', results: n => n + ' résultat' + (n > 1 ? 's' : ''), none: 'Aucun résultat.', page: 'Page', allspecs: 'Toutes les spécialisations',
     versions: 'Versions', latest: 'Dernière mise à jour', pre: 'Préversion', ongh: 'Voir sur GitHub', released: d => 'Publiée le ' + d,
     fixes: n => n > 1 ? 'correctifs' : 'correctif', changes: n => n > 1 ? 'changements' : 'changement', crashes: n => n > 1 ? 'plantages corrigés' : 'plantage corrigé', leaks: n => n > 1 ? 'fuites mémoire corrigées' : 'fuite mémoire corrigée', loading: 'Chargement des notes de version…', noreleases: 'Les notes de version n’ont pas pu être chargées.', indev: 'En cours', devbadge: 'Déjà poussés', devupdated: d => 'Mise à jour le ' + d, devnote: 'Les correctifs poussés depuis la dernière version : ils sont déjà dans le dépôt, et la liste s’allonge au fil des corrections jusqu’à ce que la prochaine version les regroupe.',
@@ -437,6 +459,8 @@ const T = {
     tracker: '开发进度', updates: '更新',
     working: '正常运行', partial: '部分可用', progress: '开发中', broken: '无法使用', untested: '未测试',
     search: '搜索副本、职业、节日……',
+    notelabel: '公告', noterole: '开发者',
+    note: '军团再临是最完整的资料片之一，内容数量惊人，仍有许多复杂的系统需要修复。因此，部分功能将推迟到“正式发布”版本：我会先专注于基础功能和初始内容，因为在更基础的部分尚未完成时，去开发后期内容是没有意义的。',
     back: '← 所有分类', results: n => n + ' 条结果', none: '没有匹配的结果。', page: '页', allspecs: '所有专精',
     versions: '版本', latest: '最新更新', pre: '预发布版', ongh: '在 GitHub 上查看', released: d => '发布于 ' + d,
     fixes: n => '项修复', changes: n => '项更改', crashes: n => '个崩溃已修复', leaks: n => '处内存泄漏已修复', loading: '正在加载更新说明……', noreleases: '无法加载更新说明。', indev: '开发中', devbadge: '已推送', devupdated: d => '更新于 ' + d, devnote: '自上一个版本以来已推送的修复：它们已经在代码仓库中，随着新的修复陆续加入，列表会不断增长，直到下一个版本将它们汇总。',
@@ -498,6 +522,12 @@ function matches(it, s, g) {
 }
 
 // no overall bar: one figure for the whole game would misread the work done; each category keeps its own bar
+// a short word from the developer, above the search bar on the home page
+function devnote() {
+  return `<aside class="dnote"><a class="av" href="https://github.com/Apheleos" target="_blank" rel="noopener"><img src="https://avatars.githubusercontent.com/u/25911899?s=112" alt="Apheleos" width="56" height="56"></a>
+    <div class="bubble"><div class="who"><a href="https://github.com/Apheleos" target="_blank" rel="noopener">Apheleos</a><span class="role">${esc(t('noterole'))}</span><span class="tag">${esc(t('notelabel'))}</span></div><p>${esc(t('note'))}</p></div></aside>`;
+}
+
 function overview() {
   return `<div class="searchrow"><input class="search" id="search" type="search" placeholder="${esc(t('search'))}" value="${esc(query)}"></div>`;
 }
@@ -668,7 +698,7 @@ function tracker(cat) {
   if (query) body = results();
   else if (s) body = section(s);
   else body = home() + (active.size ? results().replace(/^<div class="view-head">[\s\S]*?<\/div>/, '') : '');
-  return overview() + body;
+  return (!s && !query ? devnote() : '') + overview() + body;
 }
 
 /* ---------- updates ---------- */

@@ -4239,7 +4239,8 @@
               "name_zh": "雷神岛开放",
               "note_fr": "Code de base en place, non testé",
               "note_zh": "基础代码已就绪，尚未测试",
-              "icon": "images/autres/spell_nature_callstorm.jpg"
+              "icon": "images/autres/spell_nature_callstorm.jpg",
+              "planned": true
             }
           ]
         },
@@ -4253,28 +4254,32 @@
               "status": "untested",
               "name_fr": "Dresseurs des Îles Brisées",
               "name_zh": "破碎群岛训练师",
-              "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pet_battlepettraining.jpg"
+              "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pet_battlepettraining.jpg",
+              "planned": true
             },
             {
               "name": "Celestial Tournament",
               "status": "untested",
               "name_fr": "Tournoi céleste",
               "name_zh": "天神锦标赛",
-              "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_celestialserpentmount.jpg"
+              "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_celestialserpentmount.jpg",
+              "planned": true
             },
             {
               "name": "Wailing Caverns pet battle dungeon",
               "status": "untested",
               "name_fr": "Cavernes des Lamentations (combats de mascottes)",
               "name_zh": "哀嚎洞穴宠物对战地下城",
-              "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pet_achievement_win10pvp.jpg"
+              "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pet_achievement_win10pvp.jpg",
+              "planned": true
             },
             {
               "name": "Deadmines pet battle dungeon",
               "status": "untested",
               "name_fr": "Mortemines (combats de mascottes)",
               "name_zh": "死亡矿井宠物对战地下城",
-              "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pet_achievement_win5000pvp.jpg"
+              "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pet_achievement_win5000pvp.jpg",
+              "planned": true
             }
           ]
         }
@@ -5087,6 +5092,7 @@
       "title_fr": "Argus",
       "title_zh": "阿古斯",
       "icon": "https://wow.zamimg.com/images/wow/icons/large/achievement_explore_argus.jpg",
+      "planned": true,
       "groups": [
         {
           "title": "Zones",
@@ -5511,7 +5517,8 @@
               "icon": "images/events/icones/sentinax.png",
               "desc": "Beacons on the Broken Shore open portals beneath the Sentinax and can summon Apocron, Brutallus, Malificus or Si'vash.",
               "desc_fr": "Système de balises sur le rivage Brisé ouvrant des portails sous le Sentinax, pouvant faire apparaître Apocron, Brutallus, Malificus ou Si'vash.",
-              "desc_zh": "破碎海滩上的信标会在 Sentinax 下方开启传送门，并可能召唤 Apocron、Brutallus、Malificus 或 Si'vash。"
+              "desc_zh": "破碎海滩上的信标会在 Sentinax 下方开启传送门，并可能召唤 Apocron、Brutallus、Malificus 或 Si'vash。",
+              "planned": true
             },
             {
               "name": "Legionfall – Broken Shore",
@@ -5522,7 +5529,8 @@
               "desc": "A functional base is planned so the event can be played. The most complex content, such as the Mage Tower, will stay on the private version only.",
               "desc_fr": "Une base fonctionnelle est prévue pour que l’événement soit jouable. Le contenu le plus complexe, comme la tour des mages, restera réservé à la version privée.",
               "desc_zh": "计划提供可正常游玩的基础功能，使该事件可以进行。法师塔等最复杂的内容将仅在私人版本中提供。",
-              "icon": "images/events/icones/legionfall.png"
+              "icon": "images/events/icones/legionfall.png",
+              "planned": true
             },
             {
               "name": "Invasion Points – Argus",
@@ -5536,7 +5544,8 @@
               "icon": "images/events/icones/argus.png",
               "desc": "Minor invasion points on Argus, rotating between Krokuun, Mac'Aree and the Antoran Wastes.",
               "desc_fr": "Sites d’invasion mineurs sur Argus, en rotation entre Krokuun, Mac’Aree et les étendues Antoréennes.",
-              "desc_zh": "阿古斯上的次要入侵点，在克罗库恩、玛凯雷和安托兰废土之间轮换。"
+              "desc_zh": "阿古斯上的次要入侵点，在克罗库恩、玛凯雷和安托兰废土之间轮换。",
+              "planned": true
             }
           ]
         }

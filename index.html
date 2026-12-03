@@ -181,6 +181,8 @@ a.whl:hover { color: var(--accent-strong); text-decoration: underline; }
 .view-head .sub { color: var(--muted); font-size: 14px; }
 h3.group { font-size: 12.5px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 26px 0 10px; display: flex; align-items: center; gap: 10px; }
 h3.group::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+h4.subgroup { margin: 20px 0 10px; font-size: 14px; font-weight: 700; color: var(--accent-strong); }
+h3.group + h4.subgroup { margin-top: 6px; }
 .pagehead { margin: 18px 0 8px; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--line); padding-bottom: 4px; }
 .pagehead:first-of-type { margin-top: 4px; }
 .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
@@ -406,6 +408,7 @@ const T = {
     fixes: n => n > 1 ? 'fixes' : 'fix', changes: n => n > 1 ? 'changes' : 'change', crashes: n => n > 1 ? 'crashes fixed' : 'crash fixed', leaks: n => n > 1 ? 'memory leaks fixed' : 'memory leak fixed', loading: 'Loading the release notes…', noreleases: 'The release notes could not be loaded.', indev: 'In progress', devbadge: 'Already pushed', devupdated: d => 'Updated ' + d, devnote: 'The fixes pushed since the last version: they are already in the repository, and the list grows as new ones land until the next version gathers them.',
     footer: '<b>Working</b> does not mean bug-free: small bugs may remain. When something does not behave as it did on retail, please <a href="https://github.com/Titans-Project/LegionCore-Reforged/issues/new?template=bug_report.md">open an issue</a>. Item, quest and creature tooltips by <a href="https://www.wowhead.com">Wowhead</a>.',
     title: 'Reforged Development Tracker', locale: 'en-GB',
+    patch: 'Patch',
     planned: 'Planned for the "release" version',
     rcruit: 'Recruitment', rarmor: 'Heritage armor', rzone: 'Starting zone'
   },
@@ -420,6 +423,7 @@ const T = {
     fixes: n => n > 1 ? 'correctifs' : 'correctif', changes: n => n > 1 ? 'changements' : 'changement', crashes: n => n > 1 ? 'plantages corrigés' : 'plantage corrigé', leaks: n => n > 1 ? 'fuites mémoire corrigées' : 'fuite mémoire corrigée', loading: 'Chargement des notes de version…', noreleases: 'Les notes de version n’ont pas pu être chargées.', indev: 'En cours', devbadge: 'Déjà poussés', devupdated: d => 'Mise à jour le ' + d, devnote: 'Les correctifs poussés depuis la dernière version : ils sont déjà dans le dépôt, et la liste s’allonge au fil des corrections jusqu’à ce que la prochaine version les regroupe.',
     footer: '<b>Fonctionnel</b> ne veut pas dire sans bug : de petits défauts peuvent rester. Quand quelque chose ne se comporte pas comme sur les serveurs officiels, <a href="https://github.com/Titans-Project/LegionCore-Reforged/issues/new?template=bug_report.md">ouvrez un ticket</a>. Infobulles des objets, quêtes et créatures par <a href="https://www.wowhead.com/fr">Wowhead</a>.',
     title: 'Suivi du développement de Reforged', locale: 'fr-FR',
+    patch: 'Patch',
     planned: 'Prévu pour la version "release"',
     rcruit: 'Recrutement', rarmor: 'Armure d’héritage', rzone: 'Zone de départ'
   },
@@ -434,6 +438,7 @@ const T = {
     fixes: n => '项修复', changes: n => '项更改', crashes: n => '个崩溃已修复', leaks: n => '处内存泄漏已修复', loading: '正在加载更新说明……', noreleases: '无法加载更新说明。', indev: '开发中', devbadge: '已推送', devupdated: d => '更新于 ' + d, devnote: '自上一个版本以来已推送的修复：它们已经在代码仓库中，随着新的修复陆续加入，列表会不断增长，直到下一个版本将它们汇总。',
     footer: '<b>正常运行</b>并不代表没有错误：可能仍有细小的问题。如果某些行为与正式服不一致，请<a href="https://github.com/Titans-Project/LegionCore-Reforged/issues/new?template=bug_report.md">提交 issue</a>。物品、任务和生物的提示信息由 <a href="https://www.wowhead.com/cn">Wowhead</a> 提供。',
     title: 'Reforged 开发进度', locale: 'zh-CN',
+    patch: '补丁',
     planned: '计划在“正式发布”版本中推出',
     rcruit: '招募', rarmor: '传承护甲', rzone: '起始区域'
   }
@@ -582,9 +587,16 @@ function groupHtml(g, s) {
   }
   const list = g.items.filter(it => matches(it, s, g));
   if (!list.length) return '';
-  if (s.layout === 'feature') return head + `<div class="features">${list.map(feature).join('')}</div>`;
-  if (s.layout === 'hero') return head + `<div class="heroes">${list.map(it => heroCard(it, s)).join('')}</div>`;
-  return head + `<div class="tiles">${list.map(it => tile(it, s)).join('')}</div>`;
+  const render = l => s.layout === 'feature' ? `<div class="features">${l.map(feature).join('')}</div>`
+    : s.layout === 'hero' ? `<div class="heroes">${l.map(it => heroCard(it, s)).join('')}</div>`
+    : `<div class="tiles">${l.map(it => tile(it, s)).join('')}</div>`;
+  // entries with a patch (7.0, 7.2, 7.3...) are listed under a heading per patch, oldest first
+  if (list.some(i => i.patch)) {
+    const by = new Map();
+    for (const it of list) { const p = it.patch || ''; if (!by.has(p)) by.set(p, []); by.get(p).push(it); }
+    return head + [...by].sort((a, b) => parseFloat(a[0]) - parseFloat(b[0])).map(([p, l]) => `<h4 class="subgroup">${t('patch')} ${esc(p)}</h4>` + render(l)).join('');
+  }
+  return head + render(list);
 }
 
 function card(s) {

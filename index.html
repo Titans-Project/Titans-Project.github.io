@@ -643,7 +643,8 @@ function groupHtml(g, s) {
     // one grid of columns for the whole category (5 for the cards of dungeons, 4 for the small tiles); a block takes as many
     // columns as it has cards, so the blocks sit side by side, wrap to the next row when it is full, and the cards use the whole width
     const total = s.layout === 'hero' ? 5 : 4;
-    const cols = n => s.layout === 'hero' ? Math.min(n, total) : n >= 8 ? total : Math.min(n, 2);
+    // the wide cards of events take the whole row: one patch under the other
+    const cols = n => s.layout === 'feature' ? total : s.layout === 'hero' ? Math.min(n, total) : n >= 8 ? total : Math.min(n, 2);
     const blocks = [...by].sort((a, b) => parseFloat(a[0]) - parseFloat(b[0])).map(([p, l]) =>
       `<section class="patchblock" style="--cols:${cols(l.length)};grid-column:span ${cols(l.length)}"><h4 class="subgroup">${t('patch')} ${esc(p)}</h4>${render(l)}</section>`).join('');
     return head + `<div class="patchrow" style="--tc:${total}">${blocks}</div>`;

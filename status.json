@@ -4977,7 +4977,8 @@
               "detail": "Battlelord's Bloodthirsty War Wyrm",
               "detail_fr": "Wyrm sanguinaire de seigneur de bataille",
               "icon": "images/classes/classicon_warrior.jpg",
-              "planned": true
+              "planned": true,
+              "patch": "7.2"
             },
             {
               "name": "Paladin",
@@ -4986,7 +4987,8 @@
               "detail": "Highlord's Golden Charger",
               "detail_fr": "Destrier doré de généralissime",
               "icon": "images/classes/classicon_paladin.jpg",
-              "planned": true
+              "planned": true,
+              "patch": "7.2"
             },
             {
               "name": "Hunter",
@@ -4996,7 +4998,8 @@
               "detail": "Huntmaster's Loyal Wolfhawk",
               "detail_fr": "Loup-faucon loyal de maître chasseur",
               "icon": "images/classes/classicon_hunter.jpg",
-              "planned": true
+              "planned": true,
+              "patch": "7.2"
             },
             {
               "name": "Rogue",
@@ -5006,7 +5009,8 @@
               "detail": "Shadowblade's Murderous Omen",
               "detail_fr": "Présage meurtrier de lame-de-l'ombre",
               "icon": "images/classes/classicon_rogue.jpg",
-              "planned": true
+              "planned": true,
+              "patch": "7.2"
             },
             {
               "name": "Priest",
@@ -5016,7 +5020,8 @@
               "detail": "High Priest's Lightsworn Seeker",
               "detail_fr": "Veilleur ligelumière de grand prêtre",
               "icon": "images/classes/classicon_priest.jpg",
-              "planned": true
+              "planned": true,
+              "patch": "7.2"
             },
             {
               "name": "Shaman",
@@ -5026,7 +5031,8 @@
               "detail": "Farseer's Raging Tempest",
               "detail_fr": "Tempête déchaînée de long-voyant",
               "icon": "images/classes/classicon_shaman.jpg",
-              "planned": true
+              "planned": true,
+              "patch": "7.2"
             },
             {
               "name": "Mage",
@@ -5035,7 +5041,8 @@
               "detail": "Archmage's Prismatic Disc",
               "detail_fr": "Disque prismatique d'archimage",
               "icon": "images/classes/classicon_mage.jpg",
-              "planned": true
+              "planned": true,
+              "patch": "7.2"
             },
             {
               "name": "Warlock",
@@ -5045,7 +5052,8 @@
               "detail": "Netherlord's Chaotic Wrathsteed",
               "detail_fr": "Destrier du courroux chaotique de seigneur du Néant",
               "icon": "images/classes/classicon_warlock.jpg",
-              "planned": true
+              "planned": true,
+              "patch": "7.2"
             },
             {
               "name": "Monk",
@@ -5055,7 +5063,8 @@
               "detail": "Ban-Lu, Grandmaster's Companion",
               "detail_fr": "Ban Lu, compagnon de grand maître",
               "icon": "images/classes/classicon_monk.jpg",
-              "planned": true
+              "planned": true,
+              "patch": "7.2"
             },
             {
               "name": "Druid",
@@ -5065,7 +5074,8 @@
               "detail": "Archdruid's Lunarwing Form",
               "detail_fr": "Forme de sélénaile d'archidruide",
               "icon": "images/classes/classicon_druid.jpg",
-              "planned": true
+              "planned": true,
+              "patch": "7.2"
             },
             {
               "name": "Death Knight",
@@ -5075,7 +5085,8 @@
               "detail": "Deathlord's Vilebrood Vanquisher",
               "detail_fr": "Vainqueur couvepeste de seigneur de la mort",
               "icon": "images/classes/classicon_deathknight.jpg",
-              "planned": true
+              "planned": true,
+              "patch": "7.2"
             },
             {
               "name": "Demon Hunter",
@@ -5085,7 +5096,8 @@
               "detail": "Slayer's Felbroken Shrieker",
               "detail_fr": "Hurleur gangrebrisé de vengeur",
               "icon": "images/classes/classicon_demonhunter.jpg",
-              "planned": true
+              "planned": true,
+              "patch": "7.2"
             }
           ]
         }

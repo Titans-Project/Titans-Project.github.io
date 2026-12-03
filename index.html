@@ -603,7 +603,7 @@ function groupHtml(g, s) {
     const by = new Map();
     for (const it of list) { const p = it.patch || ''; if (!by.has(p)) by.set(p, []); by.get(p).push(it); }
     // the blocks sit side by side, and wrap to the next line when the row is full; a block of a few cards stays compact
-    const cols = n => s.layout === 'hero' ? Math.min(n, 4) : n >= 8 ? 4 : Math.min(n, 2);
+    const cols = n => s.layout === 'hero' ? Math.min(n, 5) : n >= 8 ? 4 : Math.min(n, 2);
     const blocks = [...by].sort((a, b) => parseFloat(a[0]) - parseFloat(b[0])).map(([p, l]) =>
       `<section class="patchblock${l.length >= 8 || (s.layout === 'hero' && l.length > 4) ? ' wide' : ''}" style="--cols:${cols(l.length)}"><h4 class="subgroup">${t('patch')} ${esc(p)}</h4>${render(l)}</section>`).join('');
     return head + `<div class="patchrow">${blocks}</div>`;

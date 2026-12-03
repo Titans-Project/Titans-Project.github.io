@@ -180,6 +180,10 @@ a.whl:hover { color: var(--accent-strong); text-decoration: underline; }
   transition: transform .12s ease, border-color .12s ease; display: flex; flex-direction: column; gap: 12px; }
 .cat:hover { transform: translateY(-2px); border-color: var(--accent); }
 .cat:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.newtag { display: inline-block; vertical-align: middle; margin-left: 8px; padding: 2px 8px; border-radius: 999px; font-size: 10.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; line-height: 1.4; color: var(--surface); background: var(--accent); }
+.newtag.corner { position: absolute; top: -9px; right: 14px; margin: 0; z-index: 7; box-shadow: 0 2px 8px rgba(0,0,0,.35); }
+.cat { position: relative; }
+.rframe .newtag.corner { top: 10px; right: 10px; }
 .cat .head { display: flex; align-items: center; gap: 12px; min-height: 42px; }
 .cat .head img { width: 42px; height: 42px; object-fit: cover; border-radius: 9px; border: 1px solid rgba(0,0,0,.5); box-shadow: 0 2px 6px rgba(0,0,0,.25); flex: none; }
 .cat h2 { margin: 0; font-size: 16px; line-height: 1.25; }
@@ -434,6 +438,7 @@ const T = {
     footer: '<b>Working</b> does not mean bug-free: small bugs may remain. When something does not behave as it did on retail, please <a href="https://github.com/Titans-Project/LegionCore-Reforged/issues/new?template=bug_report.md">open an issue</a>. Item, quest and creature tooltips by <a href="https://www.wowhead.com">Wowhead</a>.',
     title: 'Reforged Development Tracker', locale: 'en-GB',
     patch: 'Patch',
+    newtag: 'New', newsince: 'Updated on',
     planned: 'Planned for the "release" version'
   },
   fr: {
@@ -450,6 +455,7 @@ const T = {
     footer: '<b>Fonctionnel</b> ne veut pas dire sans bug : de petits défauts peuvent rester. Quand quelque chose ne se comporte pas comme sur les serveurs officiels, <a href="https://github.com/Titans-Project/LegionCore-Reforged/issues/new?template=bug_report.md">ouvrez un ticket</a>. Infobulles des objets, quêtes et créatures par <a href="https://www.wowhead.com/fr">Wowhead</a>.',
     title: 'Suivi du développement de Reforged', locale: 'fr-FR',
     patch: 'Patch',
+    newtag: 'Nouveau', newsince: 'Mis à jour le',
     planned: 'Prévu pour la version "release"'
   },
   zh: {
@@ -466,6 +472,7 @@ const T = {
     footer: '<b>正常运行</b>并不代表没有错误：可能仍有细小的问题。如果某些行为与正式服不一致，请<a href="https://github.com/Titans-Project/LegionCore-Reforged/issues/new?template=bug_report.md">提交 issue</a>。物品、任务和生物的提示信息由 <a href="https://www.wowhead.com/cn">Wowhead</a> 提供。',
     title: 'Reforged 开发进度', locale: 'zh-CN',
     patch: '补丁',
+    newtag: '新', newsince: '更新于',
     planned: '计划在“正式发布”版本中推出'
   }
 };
@@ -496,6 +503,11 @@ const all = () => data.sections.flatMap(items);
 const secId = s => s.id || slug(s.title);
 const count = list => Object.fromEntries(ORDER.map(k => [k, list.filter(i => i.status === k).length]));
 const fmtDate = d => new Date(d + 'T12:00:00Z').toLocaleDateString(t('locale'), { day: 'numeric', month: 'long', year: 'numeric' });
+// an entry carries "new": "YYYY-MM-DD" the day it changed for the better; the New tag shows for two weeks, then disappears by itself
+const NEW_DAYS = 14;
+const isNew = it => !!it.new && !it.planned && (Date.now() - new Date(it.new + 'T12:00:00Z')) / 864e5 <= NEW_DAYS;
+const sectionNew = s => !s.planned && s.groups.some(g => g.items.some(isNew));
+const newTag = it => isNew(it) ? `<span class="newtag" title="${esc(t('newsince'))} ${esc(fmtDate(it.new))}">${esc(t('newtag'))}</span>` : '';
 const label = (st, who) => `<span class="label" style="--c:var(--${st})"><span class="dot" style="background:var(--${st})"></span><span class="t">${who ? esc(who) + ' : ' : ''}${t(st)}</span></span>`;
 const pips = list => `<div class="pips" aria-hidden="true">${points(list).map(i => `<span class="pip" style="background:var(--${i.status})"></span>`).join('')}</div>`;
 // entries planned for the release are not counted in the statuses, but the bar keeps their share, in hatched grey
@@ -543,7 +555,7 @@ function tile(it, s, showWhere) {
   // a category planned for the release shows its cards without status: one veil covers them all (see section)
   const ownPlanned = !!(it.planned && !(s && s.planned));   // one entry planned in a category that is not
   const noStatus = !!(s && s.planned) || ownPlanned;
-  const body = `<div class="name">${name}</div>${grp}${detail}${ownPlanned ? '' : note}${ownPlanned ? (it.icon ? '' : `<div class="plannedline">${esc(t('planned'))}</div>`) : noStatus ? '' : `<div class="labels">${it.parts ? it.parts.map(p => label(p.status, tr(p, 'label'))).join('') : label(st) + (it.also ? label(it.also) : '')}</div>`}${where}`;
+  const body = `<div class="name">${name}${newTag(it)}</div>${grp}${detail}${ownPlanned ? '' : note}${ownPlanned ? (it.icon ? '' : `<div class="plannedline">${esc(t('planned'))}</div>`) : noStatus ? '' : `<div class="labels">${it.parts ? it.parts.map(p => label(p.status, tr(p, 'label'))).join('') : label(st) + (it.also ? label(it.also) : '')}</div>`}${where}`;
   const cls = ownPlanned ? 'neutral plannedown' : noStatus ? 'neutral' : `${st}-c`, sty = noStatus ? '' : ` style="--c:var(--${st})"`;
   if (!it.icon) return `<div class="tile ${cls}"${sty}>${body}</div>`;
   const wide = it.icon.includes('/boss/') ? ' wide' : '';
@@ -642,7 +654,8 @@ function groupHtml(g, s) {
 function card(s) {
   const c = count(items(s));
   const icon = s.icon ? `<img src="${esc(s.icon)}" alt="">` : '';
-  return `<button class="cat${s.planned ? ' planned' : ''}" data-cat="${secId(s)}"><div class="head">${icon}<div><h2>${esc(tr(s, 'title'))}</h2>
+  const fresh = sectionNew(s) ? `<span class="newtag corner">${esc(t('newtag'))}</span>` : '';
+  return `<button class="cat${s.planned ? ' planned' : ''}" data-cat="${secId(s)}">${fresh}<div class="head">${icon}<div><h2>${esc(tr(s, 'title'))}</h2>
     </div></div>${bars(c, 'minibar', plannedPoints(s))}</button>`;
 }
 
@@ -667,7 +680,7 @@ function racesView(s) {
   const cards = groups.map(g => {
     const [slug, fac] = RACES[g.title], name = esc(tr(g, 'title'));
     return `<div class="race ${fac}"><div class="rframe"><div class="rclip"><div class="rback" style="background-image:url(images/races/cartes/${slug}.webp)" role="img" aria-label="${name}"></div></div>`
-      + `<div class="rhover" style="background-image:url(images/races/cartes/${slug}-hover.webp)"></div><img class="rbadge" src="images/races/${fac}.png" alt=""></div><div class="rname">${name}</div>`
+      + `<div class="rhover" style="background-image:url(images/races/cartes/${slug}-hover.webp)"></div>${g.items.some(isNew) ? `<span class="newtag corner">${esc(t('newtag'))}</span>` : ''}<img class="rbadge" src="images/races/${fac}.png" alt=""></div><div class="rname">${name}</div>`
       + `<ul class="rlines">${g.items.map(line).join('')}</ul></div>`;
   }).join('');
   return `<div class="races-row">${cards}</div>`;

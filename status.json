@@ -4980,7 +4980,8 @@
               "name_zh": "战士",
               "detail": "Battlelord's Bloodthirsty War Wyrm",
               "detail_fr": "Wyrm sanguinaire de seigneur de bataille",
-              "icon": "images/classes/classicon_warrior.jpg"
+              "icon": "images/classes/classicon_warrior.jpg",
+              "planned": true
             },
             {
               "name": "Paladin",
@@ -4988,7 +4989,8 @@
               "status": "untested",
               "detail": "Highlord's Golden Charger",
               "detail_fr": "Destrier doré de généralissime",
-              "icon": "images/classes/classicon_paladin.jpg"
+              "icon": "images/classes/classicon_paladin.jpg",
+              "planned": true
             },
             {
               "name": "Hunter",
@@ -4997,7 +4999,8 @@
               "name_zh": "猎人",
               "detail": "Huntmaster's Loyal Wolfhawk",
               "detail_fr": "Loup-faucon loyal de maître chasseur",
-              "icon": "images/classes/classicon_hunter.jpg"
+              "icon": "images/classes/classicon_hunter.jpg",
+              "planned": true
             },
             {
               "name": "Rogue",
@@ -5006,7 +5009,8 @@
               "name_zh": "潜行者",
               "detail": "Shadowblade's Murderous Omen",
               "detail_fr": "Présage meurtrier de lame-de-l'ombre",
-              "icon": "images/classes/classicon_rogue.jpg"
+              "icon": "images/classes/classicon_rogue.jpg",
+              "planned": true
             },
             {
               "name": "Priest",
@@ -5015,7 +5019,8 @@
               "name_zh": "牧师",
               "detail": "High Priest's Lightsworn Seeker",
               "detail_fr": "Veilleur ligelumière de grand prêtre",
-              "icon": "images/classes/classicon_priest.jpg"
+              "icon": "images/classes/classicon_priest.jpg",
+              "planned": true
             },
             {
               "name": "Shaman",
@@ -5024,7 +5029,8 @@
               "name_zh": "萨满祭司",
               "detail": "Farseer's Raging Tempest",
               "detail_fr": "Tempête déchaînée de long-voyant",
-              "icon": "images/classes/classicon_shaman.jpg"
+              "icon": "images/classes/classicon_shaman.jpg",
+              "planned": true
             },
             {
               "name": "Mage",
@@ -5032,7 +5038,8 @@
               "status": "untested",
               "detail": "Archmage's Prismatic Disc",
               "detail_fr": "Disque prismatique d'archimage",
-              "icon": "images/classes/classicon_mage.jpg"
+              "icon": "images/classes/classicon_mage.jpg",
+              "planned": true
             },
             {
               "name": "Warlock",
@@ -5041,7 +5048,8 @@
               "name_zh": "术士",
               "detail": "Netherlord's Chaotic Wrathsteed",
               "detail_fr": "Destrier du courroux chaotique de seigneur du Néant",
-              "icon": "images/classes/classicon_warlock.jpg"
+              "icon": "images/classes/classicon_warlock.jpg",
+              "planned": true
             },
             {
               "name": "Monk",
@@ -5050,7 +5058,8 @@
               "name_zh": "武僧",
               "detail": "Ban-Lu, Grandmaster's Companion",
               "detail_fr": "Ban Lu, compagnon de grand maître",
-              "icon": "images/classes/classicon_monk.jpg"
+              "icon": "images/classes/classicon_monk.jpg",
+              "planned": true
             },
             {
               "name": "Druid",
@@ -5059,7 +5068,8 @@
               "name_zh": "德鲁伊",
               "detail": "Archdruid's Lunarwing Form",
               "detail_fr": "Forme de sélénaile d'archidruide",
-              "icon": "images/classes/classicon_druid.jpg"
+              "icon": "images/classes/classicon_druid.jpg",
+              "planned": true
             },
             {
               "name": "Death Knight",
@@ -5068,7 +5078,8 @@
               "name_zh": "死亡骑士",
               "detail": "Deathlord's Vilebrood Vanquisher",
               "detail_fr": "Vainqueur couvepeste de seigneur de la mort",
-              "icon": "images/classes/classicon_deathknight.jpg"
+              "icon": "images/classes/classicon_deathknight.jpg",
+              "planned": true
             },
             {
               "name": "Demon Hunter",
@@ -5077,7 +5088,8 @@
               "name_zh": "恶魔猎手",
               "detail": "Slayer's Felbroken Shrieker",
               "detail_fr": "Hurleur gangrebrisé de vengeur",
-              "icon": "images/classes/classicon_demonhunter.jpg"
+              "icon": "images/classes/classicon_demonhunter.jpg",
+              "planned": true
             }
           ]
         }

@@ -181,8 +181,12 @@ a.whl:hover { color: var(--accent-strong); text-decoration: underline; }
 .view-head .sub { color: var(--muted); font-size: 14px; }
 h3.group { font-size: 12.5px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 26px 0 10px; display: flex; align-items: center; gap: 10px; }
 h3.group::after { content: ""; flex: 1; height: 1px; background: var(--line); }
-h4.subgroup { margin: 20px 0 10px; font-size: 14px; font-weight: 700; color: var(--accent-strong); }
-h3.group + h4.subgroup { margin-top: 6px; }
+h4.subgroup { margin: 14px 0 10px; font-size: 14px; font-weight: 700; color: var(--accent-strong); }
+.patchrow { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 6px 36px; }
+.patchblock { flex: 0 0 auto; max-width: 100%; }
+.patchblock .heroes { grid-template-columns: repeat(var(--cols, 4), 220px); }
+.patchblock .tiles { grid-template-columns: repeat(var(--cols, 4), 250px); }
+@media (max-width: 760px) { .patchrow { display: block; } .patchblock .heroes, .patchblock .tiles { grid-template-columns: 1fr; } }
 .pagehead { margin: 18px 0 8px; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--line); padding-bottom: 4px; }
 .pagehead:first-of-type { margin-top: 4px; }
 .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
@@ -594,7 +598,11 @@ function groupHtml(g, s) {
   if (list.some(i => i.patch)) {
     const by = new Map();
     for (const it of list) { const p = it.patch || ''; if (!by.has(p)) by.set(p, []); by.get(p).push(it); }
-    return head + [...by].sort((a, b) => parseFloat(a[0]) - parseFloat(b[0])).map(([p, l]) => `<h4 class="subgroup">${t('patch')} ${esc(p)}</h4>` + render(l)).join('');
+    // the blocks sit side by side, and wrap to the next line when the row is full; a block of a few cards stays compact
+    const cols = n => s.layout === 'hero' ? Math.min(n, 4) : n >= 8 ? 4 : Math.min(n, 2);
+    const blocks = [...by].sort((a, b) => parseFloat(a[0]) - parseFloat(b[0])).map(([p, l]) =>
+      `<section class="patchblock" style="--cols:${cols(l.length)}"><h4 class="subgroup">${t('patch')} ${esc(p)}</h4>${render(l)}</section>`).join('');
+    return head + `<div class="patchrow">${blocks}</div>`;
   }
   return head + render(list);
 }

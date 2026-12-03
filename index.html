@@ -103,9 +103,16 @@ html[lang="zh-CN"] .gradient-title, html[lang="zh-CN"] h2.era { font-family: "Pi
 .cat.planned { filter: grayscale(1); opacity: .55; }
 .cat.planned:hover { opacity: .8; }
 .view-head.planned img { filter: grayscale(1); opacity: .6; }
+/* an entry planned for the release: its content is greyed out, the label saying so is not */
+.tile.plannedown.with-icon { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 12px; row-gap: 7px; align-items: center; }
+.plannedrow { grid-column: 1 / -1; }
+.tile.plannedown .ticon, .tile.plannedown .name, .tile.plannedown .detail, .tile.plannedown .where,
+.feature.plannedown .pic, .feature.plannedown .txt { opacity: .55; filter: grayscale(1); }
+.plannedline { display: inline-block; align-self: flex-start; padding: 2px 9px; border-radius: 999px; font-size: 10.5px; font-weight: 600; line-height: 1.4; max-width: 100%; color: color-mix(in srgb, var(--text) 78%, var(--muted)); background: color-mix(in srgb, var(--text) 9%, var(--surface)); border: 1px solid color-mix(in srgb, var(--text) 24%, transparent); }
+.feature .plannedline { flex: none; align-self: center; font-size: 11.5px; padding: 3px 11px; }
 .plannedwrap { position: relative; min-height: 260px; }
 .bigveil { position: absolute; inset: -6px; z-index: 5; display: flex; justify-content: center; align-items: flex-start; border-radius: var(--radius); background: color-mix(in srgb, var(--bg) 62%, transparent); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); }
-.bigveil .msg { position: sticky; top: 38vh; margin-top: 110px; padding: 16px 30px; max-width: 86%; text-align: center; font-size: 22px; font-weight: 700; line-height: 1.3; color: var(--text); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow), 0 10px 30px rgba(0,0,0,.25); }
+.bigveil .msg { position: sticky; top: 38vh; margin-top: 110px; padding: 16px 30px; max-width: 86%; text-align: center; font-size: 22px; font-weight: 700; line-height: 1.3; color: var(--text); background: var(--surface); border: 1px solid color-mix(in srgb, var(--text) 26%, transparent); border-radius: var(--radius); box-shadow: var(--shadow), 0 10px 30px rgba(0,0,0,.25); }
 
 /* tabs */
 .tabs { display: flex; gap: 4px; margin-top: 26px; }
@@ -447,7 +454,7 @@ const t = k => T[lang][k];
 // an entry with a weight counts that many points (starting zones: one per class)
 const points = list => list.flatMap(it => it.parts ? it.parts.map(p => ({ ...it, status: p.status })) : it.weight ? Array.from({ length: it.weight }, () => it) : [it]);
 // a category flagged planned (not for now, for the release) counts for nothing: its statuses are kept in the data but hidden
-const items = s => s.planned ? [] : points(s.groups.flatMap(g => g.items));
+const items = s => s.planned ? [] : points(s.groups.flatMap(g => g.items.filter(i => !i.planned)));
 const all = () => data.sections.flatMap(items);
 // two categories may share a title (Legion and Draenor dungeons): the id tells them apart
 const secId = s => s.id || slug(s.title);
@@ -466,7 +473,7 @@ function route() {
 
 /* ---------- tracker ---------- */
 function matches(it, s, g) {
-  if (s.planned && active.size) return false;
+  if ((s.planned || it.planned) && active.size) return false;
   if (active.size && !(it.parts ? it.parts.some(p => active.has(p.status)) : active.has(it.status))) return false;
   if (!query) return true;
   const hay = ['name', 'detail', 'group', 'note'].flatMap(k => [it[k], it[k + '_fr'], it[k + '_zh']])
@@ -490,12 +497,13 @@ function tile(it, s, showWhere) {
   const where = showWhere ? `<div class="where">${esc(tr(s, 'title'))}</div>` : '';
   const name = whName(it);
   // a category planned for the release shows its cards without status: one veil covers them all (see section)
-  const noStatus = !!(s && s.planned);
-  const body = `<div class="name">${name}</div>${grp}${detail}${note}${noStatus ? '' : `<div class="labels">${it.parts ? it.parts.map(p => label(p.status, tr(p, 'label'))).join('') : label(st) + (it.also ? label(it.also) : '')}</div>`}${where}`;
-  const cls = noStatus ? 'neutral' : `${st}-c`, sty = noStatus ? '' : ` style="--c:var(--${st})"`;
+  const ownPlanned = !!(it.planned && !(s && s.planned));   // one entry planned in a category that is not
+  const noStatus = !!(s && s.planned) || ownPlanned;
+  const body = `<div class="name">${name}</div>${grp}${detail}${ownPlanned ? '' : note}${ownPlanned ? (it.icon ? '' : `<div class="plannedline">${esc(t('planned'))}</div>`) : noStatus ? '' : `<div class="labels">${it.parts ? it.parts.map(p => label(p.status, tr(p, 'label'))).join('') : label(st) + (it.also ? label(it.also) : '')}</div>`}${where}`;
+  const cls = ownPlanned ? 'neutral plannedown' : noStatus ? 'neutral' : `${st}-c`, sty = noStatus ? '' : ` style="--c:var(--${st})"`;
   if (!it.icon) return `<div class="tile ${cls}"${sty}>${body}</div>`;
   const wide = it.icon.includes('/boss/') ? ' wide' : '';
-  return `<div class="tile with-icon ${cls}"${sty}><img class="ticon${wide}" src="${esc(it.icon)}" alt="" loading="lazy"><div class="tbody">${body}</div></div>`;
+  return `<div class="tile with-icon ${cls}"${sty}><img class="ticon${wide}" src="${esc(it.icon)}" alt="" loading="lazy"><div class="tbody">${body}</div>${ownPlanned ? `<div class="plannedrow"><span class="plannedline">${esc(t('planned'))}</span></div>` : ''}</div>`;
 }
 
 function heroCard(it, s) {
@@ -532,6 +540,11 @@ function classCards(g, s) {
 }
 
 function feature(it) {
+  if (it.planned) {
+    return `<div class="feature plannedown"><div class="pic"><img class="art" src="${esc(it.image)}" alt="" loading="lazy">${it.icon ? `<img class="icon" src="${esc(it.icon)}" alt="">` : ''}</div>
+    <div class="txt"><h4>${esc(tr(it, 'name'))}</h4>${it.desc ? `<p>${esc(tr(it, 'desc'))}</p>` : ''}</div>
+    <span class="plannedline">${esc(t('planned'))}</span></div>`;
+  }
   const st = it.status;
   const icon = it.icon ? `<img class="icon" src="${esc(it.icon)}" alt="">` : '';
   const desc = it.desc ? `<p>${esc(tr(it, 'desc'))}</p>` : '';

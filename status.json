@@ -4410,7 +4410,27 @@
               "name": "Emissaries",
               "status": "working",
               "name_fr": "Émissaires",
-              "name_zh": "使者"
+              "name_zh": "使者",
+              "patch": "7.0"
+            },
+            {
+              "name": "Emissary – Legionfall",
+              "status": "untested",
+              "name_fr": "Émissaire – Déclin de la Légion",
+              "name_zh": "使者 – 军团陨落",
+              "planned": true,
+              "patch": "7.2"
+            },
+            {
+              "name": "Emissaries – Argus",
+              "status": "untested",
+              "name_fr": "Émissaires – Argus",
+              "name_zh": "使者 – 阿古斯",
+              "detail": "Army of the Light and Argussian Reach",
+              "detail_fr": "Armée de la Lumière et Front argusséen",
+              "detail_zh": "光明军团与阿古斯防线",
+              "planned": true,
+              "patch": "7.3"
             }
           ]
         }

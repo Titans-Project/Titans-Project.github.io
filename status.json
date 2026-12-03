@@ -723,7 +723,8 @@
             },
             {
               "name": "A Tiny Set of Warglaives",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Minuscules glaives de guerre",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/ability_demonhunter_chaosstrike.jpg",
               "wowhead": "item=147537"
@@ -744,7 +745,8 @@
             },
             {
               "name": "Ai-Li's Skymirror",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Moire ciel d'Ai Li",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/trade_archaeology_highbornesoulmirror.jpg",
               "wowhead": "item=86589"
@@ -1010,7 +1012,8 @@
             },
             {
               "name": "Blight Boar Microphone",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Microphone des Sangliers noirs",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_mace_122.jpg",
               "wowhead": "item=151265"
@@ -1157,21 +1160,24 @@
             },
             {
               "name": "Burning Blade",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Lame-Ardente",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_sword_2h_pvpcataclysms3_c_01.jpg",
               "wowhead": "item=128310"
             },
             {
               "name": "Burning Defender's Medallion",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Médaillon du défenseur brûlant",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_neck_firelands_03.jpg",
               "wowhead": "item=116440"
             },
             {
               "name": "Burning Legion Missive",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Missive de la Légion ardente",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/creatureportrait_illidancrystal01.jpg",
               "wowhead": "item=116122"
@@ -1192,7 +1198,8 @@
             },
             {
               "name": "Celestial Defender's Medallion",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Médaillon du défenseur céleste",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_trinketpanda_07.jpg",
               "wowhead": "item=103685"
@@ -1479,7 +1486,8 @@
             },
             {
               "name": "Darkmoon Ring-Flinger",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Lance-anneaux de Sombrelune",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_ring_03.jpg",
               "wowhead": "item=122123"
@@ -2060,14 +2068,16 @@
             },
             {
               "name": "Goblin Gumbo Kettle",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Marmite de gumbo gobelin",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_drink_17.jpg",
               "wowhead": "item=33219"
             },
             {
               "name": "Goblin Weather Machine - Prototype 01-B",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Machine météorologique gobeline - Prototype 01-B",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_weathermachine_01.jpg",
               "wowhead": "item=35227"
@@ -2186,7 +2196,7 @@
             },
             {
               "name": "Highborne Soul Mirror",
-              "status": "untested",
+              "status": "broken",
               "name_fr": "Miroir de l'âme de Bien-né",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/trade_archaeology_highbornesoulmirror.jpg",
               "wowhead": "item=64358"
@@ -2200,7 +2210,8 @@
             },
             {
               "name": "Home Made Party Mask",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Masque de fête artisanal",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_helm_mask_fittedalpha_b_01_nightborne_01.jpg",
               "wowhead": "item=140325"
@@ -2333,14 +2344,16 @@
             },
             {
               "name": "Jewel of Hellfire",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Joyau des Flammes infernales",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_tradeskillitem_sorcerersfire.jpg",
               "wowhead": "item=127668"
             },
             {
               "name": "JewelCraft",
-              "status": "untested",
+              "status": "partial",
+              "new": "2026-12-03",
               "name_fr": "Jeu des joyaux",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelcrafting_70_jeweltoy.jpg",
               "wowhead": "item=130251"
@@ -2403,7 +2416,8 @@
             },
             {
               "name": "Ken-Ken's Mask",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Masque de Ken-Ken",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_mask_01.jpg",
               "wowhead": "item=88580"
@@ -2466,7 +2480,8 @@
             },
             {
               "name": "Leather Pet Leash",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Laisse en cuir pour mascotte",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_leatherworking_70_petleash.jpg",
               "wowhead": "item=129958"
@@ -2501,7 +2516,8 @@
             },
             {
               "name": "Leyara's Locket",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Médaillon de Leyara",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_necklace_firelands_2.jpg",
               "wowhead": "item=71259"
@@ -2571,7 +2587,8 @@
             },
             {
               "name": "Magic Pet Mirror",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Miroir de mascotte magique",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/spell_mage_temporalshield.jpg",
               "wowhead": "item=127696"
@@ -2606,7 +2623,8 @@
             },
             {
               "name": "Mark of the Ashtongue",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Marque des Cendrelangues",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/achievement_reputation_ashtonguedeathsworn.jpg",
               "wowhead": "item=129926"
@@ -2704,7 +2722,8 @@
             },
             {
               "name": "Mrgrglhjorn",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Mrgrgl de brume",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_horn_01.jpg",
               "wowhead": "item=143660"
@@ -2760,7 +2779,8 @@
             },
             {
               "name": "Narcissa's Mirror",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Miroir de Narcissa",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_7_0raid_trinket_010a.jpg",
               "wowhead": "item=140231"
@@ -2858,7 +2878,8 @@
             },
             {
               "name": "Pandaren Firework Launcher",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Lanceur de feux d'artifice pandaren",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_musket_04.jpg",
               "wowhead": "item=86588"
@@ -2879,7 +2900,8 @@
             },
             {
               "name": "Paper Flying Machine Kit",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Kit de machine volante en papier",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_toy_06.jpg",
               "wowhead": "item=34499"
@@ -2991,7 +3013,8 @@
             },
             {
               "name": "Portable Audiophone",
-              "status": "untested",
+              "status": "partial",
+              "new": "2026-12-03",
               "name_fr": "Lecteur de musique portable",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_gizmo_goblinboombox_01.jpg",
               "wowhead": "item=122700"
@@ -3019,7 +3042,8 @@
             },
             {
               "name": "Pretty Draenor Pearl",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Jolie perle de Draenor",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_gem_pearl_08.jpg",
               "wowhead": "item=108739"
@@ -3033,7 +3057,8 @@
             },
             {
               "name": "Puntable Marmot",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Marmotte dégageable",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelcrafting_goldenhare.jpg",
               "wowhead": "item=88370"
@@ -3082,14 +3107,15 @@
             },
             {
               "name": "Red Ribbon Pet Leash",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Laisse de familier en ruban rouge",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_bandage_16.jpg",
               "wowhead": "item=44820"
             },
             {
               "name": "Red Wooden Sled",
-              "status": "untested",
+              "status": "broken",
               "name_fr": "Luge en bois rouge",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_xmassled.jpg",
               "wowhead": "item=128776"
@@ -3138,7 +3164,8 @@
             },
             {
               "name": "Rope Pet Leash",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Laisse en corde pour mascotte",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_bandage_15.jpg",
               "wowhead": "item=37460"
@@ -3173,7 +3200,8 @@
             },
             {
               "name": "S.F.E. Interceptor",
-              "status": "untested",
+              "status": "partial",
+              "new": "2026-12-03",
               "name_fr": "Intercepteur M.G.U.",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/ability_felarakkoa_feldetonation_green.jpg",
               "wowhead": "item=153253"
@@ -3362,7 +3390,8 @@
             },
             {
               "name": "Slightly-Chewed Insult Book",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Livre d'insultes légèrement mâchouillé",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_book_10.jpg",
               "wowhead": "item=138415"
@@ -3467,7 +3496,8 @@
             },
             {
               "name": "Steamy Romance Novel Kit",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Kit pour roman d'amour torride",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/70_inscription_steamy_romance_novel_kit.jpg",
               "wowhead": "item=129211"
@@ -3565,7 +3595,8 @@
             },
             {
               "name": "Tear of the Green Aspect",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Larme de l'Aspect vert",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_gem_pearl_13.jpg",
               "wowhead": "item=130170"
@@ -3586,7 +3617,8 @@
             },
             {
               "name": "The Azeroth Campaign",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "La campagne d'Azeroth",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/icon_treasuremap.jpg",
               "wowhead": "item=150745"
@@ -3607,14 +3639,16 @@
             },
             {
               "name": "The Heartbreaker",
-              "status": "untested",
+              "status": "partial",
+              "new": "2026-12-03",
               "name_fr": "Le Bourreau des cœurs",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/spell_brokenheart.jpg",
               "wowhead": "item=50471"
             },
             {
               "name": "The Innkeeper's Daughter",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "La fille de l'aubergiste",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/trade_archaeology_theinnkeepersdaughter.jpg",
               "wowhead": "item=64488"
@@ -3642,7 +3676,8 @@
             },
             {
               "name": "The Schools of Arcane Magic - Mastery",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Les écoles de magie des Arcanes - Maîtrise",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_book_11.jpg",
               "wowhead": "item=43824"
@@ -3712,7 +3747,8 @@
             },
             {
               "name": "To Modernize the Provisioning of Azeroth",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Modernisation des chaînes d'approvisionnement logistiques en Azeroth",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/icon_treasuremap.jpg",
               "wowhead": "item=150746"
@@ -3908,7 +3944,8 @@
             },
             {
               "name": "Vindicator's Armor Polish Kit",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Kit de polissage d'armure de redresseur de torts",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_legarmorkit.jpg",
               "wowhead": "item=113375"
@@ -4006,7 +4043,8 @@
             },
             {
               "name": "Whispers of Rai'Vosh",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Murmures de Rai'Vosh",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_elemental_mote_air01.jpg",
               "wowhead": "item=113542"
@@ -4041,7 +4079,8 @@
             },
             {
               "name": "Winning Hand",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Main gagnante",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/item_hearthstone_card.jpg",
               "wowhead": "item=119212"

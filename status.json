@@ -260,10 +260,10 @@
           "title_zh": "至高岭牛头人",
           "items": [
             {
-              "name": "Recruitment quests",
+              "name": "Recruitment scenario",
               "status": "untested",
-              "name_fr": "Quêtes de recrutement",
-              "name_zh": "招募任务",
+              "name_fr": "Scénario de recrutement",
+              "name_zh": "招募场景",
               "icon": "images/races/highmountain.png"
             }
           ]

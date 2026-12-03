@@ -4426,9 +4426,6 @@
               "status": "untested",
               "name_fr": "Émissaires – Argus",
               "name_zh": "使者 – 阿古斯",
-              "detail": "Army of the Light and Argussian Reach",
-              "detail_fr": "Armée de la Lumière et Front argusséen",
-              "detail_zh": "光明军团与阿古斯防线",
               "planned": true,
               "patch": "7.3"
             }

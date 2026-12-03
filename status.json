@@ -249,6 +249,7 @@
             {
               "name": "Recruitment scenario",
               "status": "working",
+              "new": "2026-12-03",
               "name_fr": "Scénario de recrutement",
               "name_zh": "招募场景",
               "icon": "images/races/lightforged.png"

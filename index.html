@@ -183,11 +183,9 @@ a.whl:hover { color: var(--accent-strong); text-decoration: underline; }
 h3.group { font-size: 12.5px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 26px 0 10px; display: flex; align-items: center; gap: 10px; }
 h3.group::after { content: ""; flex: 1; height: 1px; background: var(--line); }
 h4.subgroup { margin: 14px 0 10px; font-size: 14px; font-weight: 700; color: var(--accent-strong); }
-.patchrow { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 6px 24px; }
-.patchblock { flex: 0 0 auto; max-width: 100%; }
-.patchblock.wide { flex-basis: 100%; }   /* a long list keeps a row to itself */
-.patchblock .heroes { grid-template-columns: repeat(var(--cols, 4), 200px); gap: 10px; }
-.patchblock .tiles { grid-template-columns: repeat(var(--cols, 4), 250px); }
+.patchrow { display: grid; grid-template-columns: repeat(var(--tc, 5), minmax(0, 1fr)); gap: 6px 10px; align-items: start; }
+.patchblock { min-width: 0; }
+.patchblock .heroes, .patchblock .tiles { grid-template-columns: repeat(var(--cols, 4), minmax(0, 1fr)); gap: 10px; }
 @media (max-width: 760px) { .patchrow { display: block; } .patchblock .heroes, .patchblock .tiles { grid-template-columns: 1fr; } }
 .pagehead { margin: 18px 0 8px; font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--line); padding-bottom: 4px; }
 .pagehead:first-of-type { margin-top: 4px; }
@@ -602,11 +600,13 @@ function groupHtml(g, s) {
   if (list.some(i => i.patch)) {
     const by = new Map();
     for (const it of list) { const p = it.patch || ''; if (!by.has(p)) by.set(p, []); by.get(p).push(it); }
-    // the blocks sit side by side, and wrap to the next line when the row is full; a block of a few cards stays compact
-    const cols = n => s.layout === 'hero' ? Math.min(n, 5) : n >= 8 ? 4 : Math.min(n, 2);
+    // one grid of columns for the whole category (5 for the cards of dungeons, 4 for the small tiles); a block takes as many
+    // columns as it has cards, so the blocks sit side by side, wrap to the next row when it is full, and the cards use the whole width
+    const total = s.layout === 'hero' ? 5 : 4;
+    const cols = n => s.layout === 'hero' ? Math.min(n, total) : n >= 8 ? total : Math.min(n, 2);
     const blocks = [...by].sort((a, b) => parseFloat(a[0]) - parseFloat(b[0])).map(([p, l]) =>
-      `<section class="patchblock${l.length >= 8 || (s.layout === 'hero' && l.length > 4) ? ' wide' : ''}" style="--cols:${cols(l.length)}"><h4 class="subgroup">${t('patch')} ${esc(p)}</h4>${render(l)}</section>`).join('');
-    return head + `<div class="patchrow">${blocks}</div>`;
+      `<section class="patchblock" style="--cols:${cols(l.length)};grid-column:span ${cols(l.length)}"><h4 class="subgroup">${t('patch')} ${esc(p)}</h4>${render(l)}</section>`).join('');
+    return head + `<div class="patchrow" style="--tc:${total}">${blocks}</div>`;
   }
   return head + render(list);
 }

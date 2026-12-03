@@ -237,20 +237,6 @@
               "name_fr": "Scénario de recrutement",
               "name_zh": "招募场景",
               "icon": "images/races/voidelf.png"
-            },
-            {
-              "name": "Heritage armor",
-              "status": "untested",
-              "name_fr": "Armure d'héritage",
-              "name_zh": "传承护甲",
-              "icon": "images/races/voidelf.png"
-            },
-            {
-              "name": "Starting zone",
-              "status": "untested",
-              "name_fr": "Zone de départ",
-              "name_zh": "起始区域",
-              "icon": "images/races/voidelf.png"
             }
           ]
         },
@@ -264,20 +250,6 @@
               "status": "working",
               "name_fr": "Scénario de recrutement",
               "name_zh": "招募场景",
-              "icon": "images/races/lightforged.png"
-            },
-            {
-              "name": "Heritage armor",
-              "status": "untested",
-              "name_fr": "Armure d'héritage",
-              "name_zh": "传承护甲",
-              "icon": "images/races/lightforged.png"
-            },
-            {
-              "name": "Starting zone",
-              "status": "untested",
-              "name_fr": "Zone de départ",
-              "name_zh": "起始区域",
               "icon": "images/races/lightforged.png"
             }
           ]
@@ -293,20 +265,6 @@
               "name_fr": "Quêtes de recrutement",
               "name_zh": "招募任务",
               "icon": "images/races/highmountain.png"
-            },
-            {
-              "name": "Heritage armor",
-              "status": "untested",
-              "name_fr": "Armure d'héritage",
-              "name_zh": "传承护甲",
-              "icon": "images/races/highmountain.png"
-            },
-            {
-              "name": "Starting zone",
-              "status": "untested",
-              "name_fr": "Zone de départ",
-              "name_zh": "起始区域",
-              "icon": "images/races/highmountain.png"
             }
           ]
         },
@@ -320,20 +278,6 @@
               "status": "untested",
               "name_fr": "Scénario de recrutement",
               "name_zh": "招募场景",
-              "icon": "images/races/nightborne.png"
-            },
-            {
-              "name": "Heritage armor",
-              "status": "untested",
-              "name_fr": "Armure d'héritage",
-              "name_zh": "传承护甲",
-              "icon": "images/races/nightborne.png"
-            },
-            {
-              "name": "Starting zone",
-              "status": "untested",
-              "name_fr": "Zone de départ",
-              "name_zh": "起始区域",
               "icon": "images/races/nightborne.png"
             }
           ]
@@ -8997,33 +8941,39 @@
             {
               "name": "Battle for Shattrath",
               "status": "working",
-              "name_fr": "La bataille de Shattrath"
+              "name_fr": "La bataille de Shattrath",
+              "icon": "images/draenor/achievement_zone_talador.jpg"
             },
             {
               "name": "Defense of Karabor",
               "status": "partial",
               "name_fr": "La défense de Karabor",
-              "name_zh": "卡拉波保卫战"
+              "name_zh": "卡拉波保卫战",
+              "icon": "images/draenor/achievement_zone_shadowmoon.jpg"
             },
             {
               "name": "Battle of Thunder Pass",
               "status": "untested",
-              "name_fr": "La bataille du col du Tonnerre"
+              "name_fr": "La bataille du col du Tonnerre",
+              "icon": "images/draenor/achievement_zone_frostfire.jpg"
             },
             {
               "name": "Grommashar",
               "status": "untested",
-              "name_fr": "Grommashar"
+              "name_fr": "Grommashar",
+              "icon": "images/draenor/achievement_zone_nagrand.jpg"
             },
             {
               "name": "Trial of Faith",
               "status": "untested",
-              "name_fr": "Épreuve de foi"
+              "name_fr": "Épreuve de foi",
+              "icon": "images/systemes/achievement_zone_draenor_01.jpg"
             },
             {
               "name": "Iron Approach",
               "status": "untested",
-              "name_fr": "Approche de fer"
+              "name_fr": "Approche de fer",
+              "icon": "images/draenor/achievement_zone_gorgrond.jpg"
             }
           ]
         }

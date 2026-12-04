@@ -140,7 +140,7 @@
     }
    ],
    "why": {
-    "en": "Following the patches one by one lets a realm open Legion the way it was played at the time, with the values and the content of each patch, and without the imbalance caused by the end of expansion values (7.3.5, pre-BFA).",
+    "en": "Following the patches one by one lets a realm open Legion the way it was played at the time, with the values and the content of each patch, and without the imbalance caused by end-of-expansion values (7.3.5, pre-BFA).",
     "fr": "Suivre les patchs un par un permet à un serveur d'ouvrir Legion comme on l'a joué à l'époque, avec les valeurs et le contenu de chaque patch, et ce, sans déséquilibre causé par les valeurs de fin d'extension (7.3.5 pré-BFA).",
     "zh": "逐个补丁推进，可以让服务器按当年的游玩方式开放军团再临，使用每个补丁的数值和内容，并且不会因资料片末期的数值（7.3.5，争霸艾泽拉斯前夕）而造成失衡。"
    }
@@ -153,7 +153,7 @@
     "zh": "神器武器"
    },
    "summary": {
-    "en": "Retail 7.3.5 ships the end of expansion system. Reforged follows the one of the launch of Legion (7.0).",
+    "en": "Retail 7.3.5 ships the end-of-expansion system. Reforged follows the one of the launch of Legion (7.0).",
     "fr": "Le retail 7.3.5 livre le système de fin d'extension. Reforged suit celui du lancement de Legion (7.0).",
     "zh": "正式服 7.3.5 使用资料片末期的系统，而 Reforged 沿用军团再临上线时（7.0）的系统。"
    },
@@ -215,7 +215,7 @@
     }
    ],
    "why": {
-    "en": "Technically the server is a 7.3.5 one, so it was meant to use the end of expansion data. We went back to the launch system: Artifact Knowledge grows through play and books instead of automatically every week, and its cap rises with the content tier (Game.Patch) like the rest of the progression.",
+    "en": "Technically the server is a 7.3.5 one, so it was meant to use the end-of-expansion data. We went back to the launch system: Artifact Knowledge grows through play and books instead of automatically every week, and its cap rises with the content tier (Game.Patch) like the rest of the progression.",
     "fr": "Techniquement, le serveur est un 7.3.5 et devait donc reprendre les données de fin d'extension. Nous sommes revenus au système du lancement : la Connaissance de l'arme prodigieuse monte en jouant et grâce aux livres, plutôt que seule chaque semaine, et son plafond suit le palier de contenu (Game.Patch) comme le reste de la progression.",
     "zh": "从技术上说，服务器是 7.3.5 版本，本应使用资料片末期的数据。我们改回了上线时的系统：神器知识通过游玩和书籍提升，而不是每周自动提升，并且它的上限与其他进度一样，随内容阶段（Game.Patch）提高。"
    }

@@ -645,11 +645,11 @@
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_food_15.jpg"
             },
             {
-              "name": "Fishing and the Underlight Angler",
+              "name": "Fishing",
               "status": "working",
               "new": "2026-12-04",
-              "name_fr": "Pêche et la Canne à pêche de Lumineau",
-              "name_zh": "钓鱼与幽光垂钓者",
+              "name_fr": "Pêche",
+              "name_zh": "钓鱼",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/trade_fishing.jpg"
             },
             {

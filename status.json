@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "sections": [
     {
       "title": "Systems",
@@ -638,14 +638,16 @@
           "items": [
             {
               "name": "Cooking",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-04",
               "name_fr": "Cuisine",
               "name_zh": "烹饪",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_food_15.jpg"
             },
             {
               "name": "Fishing and the Underlight Angler",
-              "status": "untested",
+              "status": "working",
+              "new": "2026-12-04",
               "name_fr": "Pêche et la Canne à pêche de Lumineau",
               "name_zh": "钓鱼与幽光垂钓者",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/trade_fishing.jpg"

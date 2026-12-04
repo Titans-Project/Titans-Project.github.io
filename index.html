@@ -99,6 +99,8 @@ html[lang="zh-CN"] .gradient-title, html[lang="zh-CN"] h2.era { font-family: "Pi
 .rlines li:last-child { border-bottom: 0; }
 .rlines .dot { width: 11px; height: 11px; flex: none; }
 .rlines li span:first-child { white-space: nowrap; }
+.rstatus { display: flex; align-items: center; justify-content: center; gap: 9px; margin-top: 12px; font-size: 15px; font-weight: 600; }
+.rstatus .dot { width: 11px; height: 11px; flex: none; }
 
 /* planned for the release: the category is greyed out, and one big veil covers its content (faintly visible below) */
 .cat.planned { filter: grayscale(1); opacity: .55; }
@@ -678,13 +680,17 @@ function racesView(s) {
   const groups = s.groups.filter(g => RACES[g.title]);
   // under each card, one line per thing to check: its name and a dot in the colour of its status
   const line = it => `<li title="${esc(tr(it, 'name'))} : ${esc(t(it.status))}"><span>${esc(tr(it, 'name'))}</span><span class="dot" role="img" aria-label="${esc(t(it.status))}" style="background:var(--${it.status})"></span></li>`;
+  // when every race has the same single thing to check (the recruitment scenario), it is the heading of the row, as a category,
+  // and each race only shows whether it works or is in progress
+  const one = groups.length && groups.every(g => g.items.length === 1 && g.items[0].name === groups[0].items[0].name);
+  const status = it => `<div class="rstatus" style="color:var(--${it.status})"><span class="dot" role="img" aria-label="${esc(t(it.status))}" style="background:var(--${it.status})"></span><span>${esc(t(it.status))}</span></div>`;
   const cards = groups.map(g => {
     const [slug, fac] = RACES[g.title], name = esc(tr(g, 'title'));
     return `<div class="race ${fac}"><div class="rframe"><div class="rclip"><div class="rback" style="background-image:url(images/races/cartes/${slug}.webp)" role="img" aria-label="${name}"></div></div>`
       + `<div class="rhover" style="background-image:url(images/races/cartes/${slug}-hover.webp)"></div>${g.items.some(isNew) ? `<span class="newtag corner">${esc(t('newtag'))}</span>` : ''}<img class="rbadge" src="images/races/${fac}.png" alt=""></div><div class="rname">${name}</div>`
-      + `<ul class="rlines">${g.items.map(line).join('')}</ul></div>`;
+      + (one ? status(g.items[0]) : `<ul class="rlines">${g.items.map(line).join('')}</ul>`) + `</div>`;
   }).join('');
-  return `<div class="races-row">${cards}</div>`;
+  return (one ? `<h3 class="group">${esc(tr(groups[0].items[0], 'name'))}</h3>` : '') + `<div class="races-row">${cards}</div>`;
 }
 
 function section(s) {

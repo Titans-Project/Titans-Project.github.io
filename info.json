@@ -1,0 +1,321 @@
+{
+ "updated": "2026-12-04",
+ "labels": {
+  "retail": {
+   "en": "Retail 7.3.5",
+   "fr": "Retail 7.3.5",
+   "zh": "正式服 7.3.5"
+  },
+  "ours": {
+   "en": "Reforged",
+   "fr": "Reforged",
+   "zh": "Reforged"
+  },
+  "note": {
+   "en": "Note",
+   "fr": "Note",
+   "zh": "说明"
+  }
+ },
+ "intro": {
+  "en": "LegionCore - Reforged reproduces the retail game of Legion, as faithfully as possible to the version of the time. This page only lists the differences or changes compared with retail: everything that is not listed is faithful to the official game.",
+  "fr": "LegionCore - Reforged reproduit le jeu retail de Legion, le plus fidèlement possible à la version de l'époque. Cette page ne liste que les écarts ou modifications avec le retail : tout ce qui n'y figure pas est fidèle à l'officiel.",
+  "zh": "LegionCore - Reforged 尽可能忠实地复刻当年的军团再临正式服。本页只列出与正式服的差异或改动：未列出的内容均与官方版本一致。"
+ },
+ "sections": [
+  {
+   "id": "tiers",
+   "title": {
+    "en": "Content tiers",
+    "fr": "Paliers de contenu",
+    "zh": "内容阶段"
+   },
+   "summary": {
+    "en": "Retail 7.3.5 opens all the content of Legion at once. Reforged moves forward in tiers, one per patch.",
+    "fr": "Le retail 7.3.5 ouvre tout le contenu de Legion d'un coup. Notre serveur avance par paliers, un par patch.",
+    "zh": "正式服 7.3.5 一次性开放军团再临的全部内容，而 Reforged 按阶段推进，每个补丁一个阶段。"
+   },
+   "chips": {
+    "label": {
+     "en": "Game.Patch",
+     "fr": "Game.Patch",
+     "zh": "Game.Patch"
+    },
+    "items": [
+     {
+      "k": "1",
+      "v": "7.0"
+     },
+     {
+      "k": "2",
+      "v": "7.1"
+     },
+     {
+      "k": "3",
+      "v": "7.1.5"
+     },
+     {
+      "k": "4",
+      "v": "7.2"
+     },
+     {
+      "k": "5",
+      "v": "7.2.5"
+     },
+     {
+      "k": "6",
+      "v": "7.3"
+     },
+     {
+      "k": "7",
+      "v": "7.3.5",
+      "def": {
+       "en": "default",
+       "fr": "défaut",
+       "zh": "默认"
+      }
+     }
+    ]
+   },
+   "rows": [
+    {
+     "title": {
+      "en": "Content",
+      "fr": "Contenu",
+      "zh": "内容"
+     },
+     "retail": {
+      "en": "Everything is open at once",
+      "fr": "Tout est ouvert d'un coup",
+      "zh": "全部内容一次性开放"
+     },
+     "ours": {
+      "en": "One tier per patch. Each tier takes the retail values of its patch: item levels of the dungeons, of Mythic+ and of the world quests, the Artifact Knowledge cap, currencies, quests and zones. These values cannot be configured.",
+      "fr": "Un palier par patch. Chaque palier reprend les valeurs du retail au moment de son patch : niveaux d'objet des donjons, du mythique+ et des expéditions, plafond de Connaissance de l'arme prodigieuse, monnaies, quêtes et zones. Ces valeurs ne sont pas réglables.",
+      "zh": "每个补丁一个阶段。每个阶段采用其补丁时期正式服的数值：地下城、史诗钥石地下城和世界任务的物品等级、神器知识上限、货币、任务和区域。这些数值不可配置。"
+     },
+     "options": [
+      "Game.Patch"
+     ]
+    },
+    {
+     "title": {
+      "en": "Raids",
+      "fr": "Raids",
+      "zh": "团队副本"
+     },
+     "retail": {
+      "en": "All open at once",
+      "fr": "Tous ouverts d'un coup",
+      "zh": "全部一次性开放"
+     },
+     "ours": {
+      "en": "A raid stays closed until its tier is open. Once the tier is open, the server chooses the opening mode by mode and wing by wing. By default, all the wings and all the modes are open.",
+      "fr": "Un raid reste fermé tant que son palier n'est pas ouvert. Une fois le palier ouvert, le serveur choisit l'ouverture mode par mode et aile par aile. Par défaut, toutes les ailes et tous les modes sont ouverts.",
+      "zh": "团队副本在其阶段开放之前保持关闭。阶段开放后，服务器再逐个模式、逐个分区地决定开放。默认所有分区和所有模式均开放。"
+     },
+     "options": [
+      "Raid.<Raid>.LFR.Wing<N>",
+      "Raid.<Raid>.Normal",
+      "Raid.<Raid>.Heroic",
+      "Raid.<Raid>.Mythic"
+     ]
+    },
+    {
+     "title": {
+      "en": "Allied races",
+      "fr": "Races alliées",
+      "zh": "盟军种族"
+     },
+     "retail": {
+      "en": "Arrived with patch 7.3.5",
+      "fr": "Arrivées avec la 7.3.5",
+      "zh": "随 7.3.5 补丁加入"
+     },
+     "ours": {
+      "en": "The call to the allies opens from the 7.3 tier: waiting for 7.3.5 would bring nothing",
+      "fr": "L'appel aux alliés s'ouvre dès le palier 7.3 : attendre la 7.3.5 n'apporterait rien",
+      "zh": "盟军召唤从 7.3 阶段起开放：等到 7.3.5 没有任何意义"
+     }
+    }
+   ],
+   "why": {
+    "en": "Following the patches one by one lets a realm open Legion the way it was played at the time, with the values and the content of each patch, and without the imbalance caused by the end of expansion values (7.3.5, pre-BFA).",
+    "fr": "Suivre les patchs un par un permet à un serveur d'ouvrir Legion comme on l'a joué à l'époque, avec les valeurs et le contenu de chaque patch, et ce, sans déséquilibre causé par les valeurs de fin d'extension (7.3.5 pré-BFA).",
+    "zh": "逐个补丁推进，可以让服务器按当年的游玩方式开放军团再临，使用每个补丁的数值和内容，并且不会因资料片末期的数值（7.3.5，争霸艾泽拉斯前夕）而造成失衡。"
+   }
+  },
+  {
+   "id": "artifacts",
+   "title": {
+    "en": "Artifact weapons",
+    "fr": "Armes prodigieuses",
+    "zh": "神器武器"
+   },
+   "summary": {
+    "en": "Retail 7.3.5 ships the end of expansion system. Reforged follows the one of the launch of Legion (7.0).",
+    "fr": "Le retail 7.3.5 livre le système de fin d'extension. Reforged suit celui du lancement de Legion (7.0).",
+    "zh": "正式服 7.3.5 使用资料片末期的系统，而 Reforged 沿用军团再临上线时（7.0）的系统。"
+   },
+   "rows": [
+    {
+     "title": {
+      "en": "Artifact Knowledge",
+      "fr": "Connaissance de l'arme prodigieuse",
+      "zh": "神器知识"
+     },
+     "retail": {
+      "en": "Automatic weekly increase",
+      "fr": "Montée hebdomadaire automatique",
+      "zh": "每周自动提升"
+     },
+     "ours": {
+      "en": "The system of the launch (7.0): no automatic increase, and no level imposed at login",
+      "fr": "Le système du lancement (7.0) : plus de montée automatique, ni de niveau imposé à la connexion",
+      "zh": "上线时（7.0）的系统：不再自动提升，也不会在登录时强制设定等级"
+     }
+    },
+    {
+     "title": {
+      "en": "Knowledge cap",
+      "fr": "Plafond de Connaissance",
+      "zh": "神器知识上限"
+     },
+     "retail": {
+      "en": "55",
+      "fr": "55",
+      "zh": "55"
+     },
+     "ours": {
+      "en": "25 (7.0 to 7.1.5), 40 (7.2), 55 (7.3)",
+      "fr": "25 (7.0 à 7.1.5), 40 (7.2), 55 (7.3)",
+      "zh": "25（7.0 至 7.1.5），40（7.2），55（7.3）"
+     }
+    },
+    {
+     "title": {
+      "en": "Knowledge book",
+      "fr": "Livre de Connaissance",
+      "zh": "神器知识书"
+     },
+     "retail": {
+      "en": "Class hall only",
+      "fr": "Uniquement dans le domaine de classe",
+      "zh": "仅在职业大厅获得"
+     },
+     "ours": {
+      "en": "Class hall, and also Legion raid bosses, Mythic+ chests (end of dungeon and weekly) and PvP victory chests, one per week at most. Item 146745, +1 rank",
+      "fr": "Domaine de classe, et aussi les boss de raid Legion, les coffres de mythique+ (fin de donjon et hebdomadaire) et les coffres de victoire JcJ, un par semaine au plus. Objet 146745, +1 rang",
+      "zh": "职业大厅，另外还可从军团再临团队副本首领、史诗钥石地下城宝箱（地下城结束和每周）以及 PvP 胜利宝箱中获得，每周最多一本。物品 146745，+1 级"
+     },
+     "options": [
+      "Artifact.Knowledge.BookLoot.Enable",
+      "Artifact.Knowledge.BookLoot.Raids"
+     ]
+    }
+   ],
+   "why": {
+    "en": "Technically the server is a 7.3.5 one, so it was meant to use the end of expansion data. We went back to the launch system: Artifact Knowledge grows through play and books instead of automatically every week, and its cap rises with the content tier (Game.Patch) like the rest of the progression.",
+    "fr": "Techniquement, le serveur est un 7.3.5 et devait donc reprendre les données de fin d'extension. Nous sommes revenus au système du lancement : la Connaissance de l'arme prodigieuse monte en jouant et grâce aux livres, plutôt que seule chaque semaine, et son plafond suit le palier de contenu (Game.Patch) comme le reste de la progression.",
+    "zh": "从技术上说，服务器是 7.3.5 版本，本应使用资料片末期的数据。我们改回了上线时的系统：神器知识通过游玩和书籍提升，而不是每周自动提升，并且它的上限与其他进度一样，随内容阶段（Game.Patch）提高。"
+   }
+  },
+  {
+   "id": "other",
+   "title": {
+    "en": "Other differences",
+    "fr": "Autres écarts",
+    "zh": "其他差异"
+   },
+   "summary": {
+    "en": "Smaller differences worth knowing.",
+    "fr": "Des écarts plus petits, bons à connaître.",
+    "zh": "一些值得了解的较小差异。"
+   },
+   "rows": [
+    {
+     "title": {
+      "en": "Combat resurrections in Mythic+",
+      "fr": "Résurrections de combat en mythique+",
+      "zh": "史诗钥石中的战复"
+     },
+     "retail": {
+      "en": "The shared raid pool arrived with patch 7.3.5",
+      "fr": "La réserve commune du raid est arrivée avec la 7.3.5",
+      "zh": "团队共享的战复次数随 7.3.5 补丁加入"
+     },
+     "ours": {
+      "en": "The shared pool (1 charge at the start, +1 every 10 minutes, 5 at most) applies from tier 7.0 on",
+      "fr": "La réserve commune (1 charge au départ, +1 toutes les 10 minutes, 5 au plus) s'applique dès le palier 7.0",
+      "zh": "共享战复次数（开始时 1 次，每 10 分钟 +1，最多 5 次）从 7.0 阶段起就生效"
+     }
+    },
+    {
+     "title": {
+      "en": "Wakening Essence gains",
+      "fr": "Gains d'Essences d'éveil",
+      "zh": "觉醒精华获取量"
+     },
+     "retail": {
+      "en": "Patch 7.3.5 multiplied the gains by six",
+      "fr": "La 7.3.5 a multiplié les gains par six",
+      "zh": "7.3.5 补丁将获取量提高到了六倍"
+     },
+     "ours": {
+      "en": "The gains stay at the amounts before 7.3.5, at every tier. Prices do not change",
+      "fr": "Les gains restent aux montants d'avant la 7.3.5, à tous les paliers. Les prix ne changent pas",
+      "zh": "获取量保持 7.3.5 之前的数值，所有阶段均如此。价格不变"
+     },
+     "options": [
+      "Rate.WakeningEssence"
+     ]
+    },
+    {
+     "title": {
+      "en": "Damage variance",
+      "fr": "Variation des dégâts",
+      "zh": "伤害浮动"
+     },
+     "retail": {
+      "en": "Does not exist in Legion. Arrived with the 8.x patches (Battle for Azeroth)",
+      "fr": "N'existe pas dans Legion. Arrivée avec les patchs 8.x (Battle for Azeroth)",
+      "zh": "军团再临中不存在，随 8.x 补丁（争霸艾泽拉斯）加入"
+     },
+     "ours": {
+      "en": "A random spread on each hit, for players and creatures, in PvE and PvP. 5 by default, 0 removes it",
+      "fr": "Un écart aléatoire de part et d'autre de chaque coup, joueurs et créatures, JcE et JcJ. 5 par défaut, 0 le retire",
+      "zh": "每次攻击都有随机浮动，对玩家和生物、PvE 和 PvP 都生效。默认 5，设为 0 则取消"
+     },
+     "options": [
+      "Damage.Variance.Pct"
+     ]
+    },
+    {
+     "title": {
+      "en": "Pre-patch demon invasions",
+      "fr": "Invasions démoniaques du pré-patch",
+      "zh": "资料片前夕的恶魔入侵"
+     },
+     "retail": {
+      "en": "Only during the pre-patch of Legion",
+      "fr": "Uniquement pendant le pré-patch de Legion",
+      "zh": "仅在军团再临资料片前夕期间出现"
+     },
+     "ours": {
+      "en": "An extra you can turn on: the demon invasions from before Legion. Off by default",
+      "fr": "Un petit plus que l'on peut activer : les invasions démoniaques d'avant Legion. Coupées par défaut",
+      "zh": "一个可以开启的额外内容：军团再临之前的恶魔入侵。默认关闭"
+     },
+     "options": [
+      "Custom.DemonInvasionPrepatch.Enable"
+     ],
+     "note": {
+      "en": "Some client data was removed, so the invasions do not appear on the map. We are looking for an alternative solution. Meanwhile, their start is announced in the chat window, and the .demoninvasion command tells where they are happening.",
+      "fr": "Certaines données du client ont été supprimées, donc les invasions n'apparaissent pas sur la carte. Nous cherchons une solution alternative. En attendant, leur début est annoncé dans la fenêtre de discussion, et la commande .demoninvasion indique où elles ont lieu.",
+      "zh": "客户端中的部分数据已被删除，因此入侵不会显示在地图上。我们正在寻找替代方案。在此期间，入侵开始时会在聊天窗口中公告，并可用 .demoninvasion 命令查询发生的位置。"
+     }
+    }
+   ]
+  }
+ ]
+}

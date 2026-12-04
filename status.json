@@ -256,7 +256,7 @@
           "items": [
             {
               "name": "Recruitment scenario",
-              "status": "untested",
+              "status": "progress",
               "name_fr": "Scénario de recrutement",
               "name_zh": "招募场景",
               "icon": "images/races/highmountain.png"
@@ -270,7 +270,7 @@
           "items": [
             {
               "name": "Recruitment scenario",
-              "status": "untested",
+              "status": "progress",
               "name_fr": "Scénario de recrutement",
               "name_zh": "招募场景",
               "icon": "images/races/nightborne.png"

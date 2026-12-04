@@ -1,0 +1,2982 @@
+{
+ "updated": "2026-12-04",
+ "blocks": {
+  "new": {
+   "en": "What opens",
+   "fr": "Nouveautés",
+   "zh": "新增内容"
+  },
+  "items": {
+   "en": "Items and values",
+   "fr": "Objets et valeurs",
+   "zh": "物品与数值"
+  },
+  "changed": {
+   "en": "Replaced or changed",
+   "fr": "Remplacé ou modifié",
+   "zh": "替换或修改"
+  }
+ },
+ "tiers": [
+  {
+   "id": "7-0",
+   "tier": "7.0",
+   "name": {
+    "en": "Launch",
+    "fr": "Lancement",
+    "zh": "上线"
+   },
+   "blocks": {
+    "new": [
+     {
+      "cat": {
+       "en": "Raid",
+       "fr": "Raid",
+       "zh": "团队副本"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Cauchemar d'émeraude"
+        ],
+        "en": [
+         "The Emerald Nightmare"
+        ],
+        "zh": [
+         "翡翠梦魇"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Dungeons",
+       "fr": "Donjons",
+       "zh": "地下城"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Les donjons de lancement de Legion"
+        ],
+        "en": [
+         "The Legion launch dungeons"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Timewalking",
+       "fr": "Marcheurs du temps",
+       "zh": "时光漫游"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Burning Crusade"
+        ],
+        "en": [
+         "Burning Crusade"
+        ],
+        "zh": [
+         "燃烧的远征"
+        ]
+       },
+       {
+        "fr": [
+         "Wrath of the Lich King"
+        ],
+        "en": [
+         "Wrath of the Lich King"
+        ],
+        "zh": [
+         "巫妖王之怒"
+        ]
+       },
+       {
+        "fr": [
+         "Cataclysm"
+        ],
+        "en": [
+         "Cataclysm"
+        ],
+        "zh": [
+         "大地的裂变"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Mythic+",
+       "fr": "Mythique+",
+       "zh": "史诗钥石"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Les donjons de lancement de Legion"
+        ],
+        "en": [
+         "The Legion launch dungeons"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Questlines",
+       "fr": "Suites de quêtes",
+       "zh": "任务线"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Domaine de classe (partie 1)"
+        ],
+        "en": [
+         "Class hall (part 1)"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Emissaries",
+       "fr": "Émissaires",
+       "zh": "特使"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Cour de Farondis"
+        ],
+        "en": [
+         "Court of Farondis"
+        ]
+       },
+       {
+        "fr": [
+         "Tisse-Rêves"
+        ],
+        "en": [
+         "Dreamweavers"
+        ]
+       },
+       {
+        "fr": [
+         "Tribus de Haut-Roc"
+        ],
+        "en": [
+         "Highmountain Tribe"
+        ]
+       },
+       {
+        "fr": [
+         "Valarjar"
+        ],
+        "en": [
+         "Valarjar"
+        ]
+       },
+       {
+        "fr": [
+         "Gardiennes"
+        ],
+        "en": [
+         "The Wardens"
+        ]
+       },
+       {
+        "fr": [
+         "Souffrenuit"
+        ],
+        "en": [
+         "The Nightfallen"
+        ]
+       },
+       {
+        "fr": [
+         "Kirin Tor"
+        ],
+        "en": [
+         "Kirin Tor"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Events",
+       "fr": "Événements",
+       "zh": "事件"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Invasion de démons (Azeroth)"
+        ],
+        "en": [
+         "Demon invasion (Azeroth)"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "World bosses",
+       "fr": "World boss",
+       "zh": "世界首领"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Nithogg"
+        ],
+        "en": [
+         "Nithogg"
+        ],
+        "zh": [
+         "尼索格"
+        ]
+       },
+       {
+        "fr": [
+         "Shar'thos"
+        ],
+        "en": [
+         "Shar'thos"
+        ],
+        "zh": [
+         "沙索斯"
+        ]
+       },
+       {
+        "fr": [
+         "Levantus"
+        ],
+        "en": [
+         "Levantus"
+        ],
+        "zh": [
+         "勒凡图斯"
+        ]
+       },
+       {
+        "fr": [
+         "Faucheurs d'âmes"
+        ],
+        "en": [
+         "The Soultakers"
+        ]
+       },
+       {
+        "fr": [
+         "Balmorgue"
+        ],
+        "en": [
+         "Humongris"
+        ],
+        "zh": [
+         "胡墨格里斯"
+        ]
+       },
+       {
+        "fr": [
+         "Calamir"
+        ],
+        "en": [
+         "Calamir"
+        ],
+        "zh": [
+         "卡拉米尔"
+        ]
+       },
+       {
+        "fr": [
+         "J'im le Flétri"
+        ],
+        "en": [
+         "Withered J'im"
+        ],
+        "zh": [
+         "凋零者吉姆"
+        ]
+       },
+       {
+        "fr": [
+         "Ana-Mouz"
+        ],
+        "en": [
+         "Ana-Mouz"
+        ],
+        "zh": [
+         "鬼母阿娜"
+        ]
+       },
+       {
+        "fr": [
+         "Na'zak le démon"
+        ],
+        "en": [
+         "Na'zak the Fiend"
+        ],
+        "zh": [
+         "魔王纳扎克"
+        ]
+       },
+       {
+        "fr": [
+         "Drugon le Givre-Sang"
+        ],
+        "en": [
+         "Drugon the Frostblood"
+        ],
+        "zh": [
+         "冷血的杜贡"
+        ]
+       },
+       {
+        "fr": [
+         "Flotsam"
+        ],
+        "en": [
+         "Flotsam"
+        ]
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "cat": {
+       "en": "Legendary",
+       "fr": "Légendaire",
+       "zh": "传奇"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Niveau d'objet 895"
+        ],
+        "en": [
+         "Item level 895"
+        ],
+        "zh": [
+         "物品等级 895"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Dungeons",
+       "fr": "Donjons",
+       "zh": "地下城"
+      },
+      "lines": [
+       {
+        "fr": [
+         "805 (NM), 825 (HM), 840 (MM)"
+        ],
+        "en": [
+         "805 (NM), 825 (HM), 840 (MM)"
+        ],
+        "zh": [
+         "805（普通）、825（英雄）、840（史诗）"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Mythic+",
+       "fr": "Mythique+",
+       "zh": "史诗钥石"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Butin jusqu'à la clef +10"
+        ],
+        "en": [
+         "Loot up to the +10 key"
+        ],
+        "zh": [
+         "战利品最高至 +10 钥石"
+        ]
+       },
+       {
+        "fr": [
+         "Fin de donjon 865, coffre 880"
+        ],
+        "en": [
+         "End of dungeon 865, chest 880"
+        ],
+        "zh": [
+         "地下城结束 865，宝箱 880"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "World quests",
+       "fr": "Expéditions",
+       "zh": "世界任务"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Niveau d'objet plafonné à 835"
+        ],
+        "en": [
+         "Item level capped at 835"
+        ],
+        "zh": [
+         "物品等级上限 835"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Timewalking",
+       "fr": "Marcheurs du temps",
+       "zh": "时光漫游"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Donjons : niveau d'objet 820"
+        ],
+        "en": [
+         "Dungeons: item level 820"
+        ],
+        "zh": [
+         "地下城：物品等级 820"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Artifact weapon",
+       "fr": "Arme prodigieuse",
+       "zh": "神器武器"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Connaissance plafonnée à 25"
+        ],
+        "en": [
+         "Knowledge capped at 25"
+        ],
+        "zh": [
+         "神器知识上限 25"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "PvP",
+       "fr": "JcJ",
+       "zh": "PvP"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Prestige jusqu'au rang 14"
+        ],
+        "en": [
+         "Prestige up to rank 14"
+        ],
+        "zh": [
+         "威望等级最高 14"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Currencies",
+       "fr": "Monnaies",
+       "zh": "货币"
+      },
+      "lines": [
+       {
+        "fr": [
+         {
+          "t": "Ressources de domaine",
+          "l": "currency=1220"
+         }
+        ],
+        "en": [
+         {
+          "t": "Order Resources",
+          "l": "currency=1220"
+         }
+        ]
+       },
+       {
+        "fr": [
+         {
+          "t": "Mana ancestral",
+          "l": "currency=1155"
+         }
+        ],
+        "en": [
+         {
+          "t": "Ancient Mana",
+          "l": "currency=1155"
+         }
+        ]
+       },
+       {
+        "fr": [
+         {
+          "t": "Œil clos",
+          "l": "currency=1149"
+         }
+        ],
+        "en": [
+         {
+          "t": "Sightless Eye",
+          "l": "currency=1149"
+         }
+        ]
+       },
+       {
+        "fr": [
+         {
+          "t": "Sceau du destin brisé",
+          "l": "currency=1273"
+         }
+        ],
+        "en": [
+         {
+          "t": "Seal of Broken Fate",
+          "l": "currency=1273"
+         }
+        ]
+       },
+       {
+        "fr": [
+         {
+          "t": "Pièce curieuse",
+          "l": "currency=1275"
+         }
+        ],
+        "en": [
+         {
+          "t": "Curious Coin",
+          "l": "currency=1275"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "changed": [
+     {
+      "cat": {
+       "en": "Currencies",
+       "fr": "Monnaies",
+       "zh": "货币"
+      },
+      "lines": [
+       {
+        "fr": [
+         {
+          "t": "Fournitures de guerre du Déclin de la Légion",
+          "l": "currency=1342"
+         },
+         " : converties en or"
+        ],
+        "en": [
+         {
+          "t": "Legionfall War Supplies",
+          "l": "currency=1342"
+         },
+         ": converted to gold"
+        ]
+       },
+       {
+        "fr": [
+         {
+          "t": "Éclats du Néant",
+          "l": "currency=1226"
+         },
+         " : convertis en or"
+        ],
+        "en": [
+         {
+          "t": "Nethershards",
+          "l": "currency=1226"
+         },
+         ": converted to gold"
+        ]
+       },
+       {
+        "fr": [
+         {
+          "t": "Essence d'éveil",
+          "l": "currency=1533"
+         },
+         " : convertie en or"
+        ],
+        "en": [
+         {
+          "t": "Wakening Essence",
+          "l": "currency=1533"
+         },
+         ": converted to gold"
+        ]
+       },
+       {
+        "fr": [
+         {
+          "t": "Argunite voilée",
+          "l": "currency=1508"
+         },
+         " : convertie en or"
+        ],
+        "en": [
+         {
+          "t": "Veiled Argunite",
+          "l": "currency=1508"
+         },
+         ": converted to gold"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "7-1",
+   "tier": "7.1",
+   "name": {
+    "en": "Return to Karazhan",
+    "fr": "Retour à Karazhan",
+    "zh": "重返卡拉赞"
+   },
+   "blocks": {
+    "new": [
+     {
+      "cat": {
+       "en": "Raid",
+       "fr": "Raid",
+       "zh": "团队副本"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Jugement des Valeureux"
+        ],
+        "en": [
+         "Trial of Valor"
+        ],
+        "zh": [
+         "勇气试炼"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Zones",
+       "fr": "Zones",
+       "zh": "区域"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Refonte de l'île d'Alcaz (Docteur Dément)"
+        ],
+        "en": [
+         "Alcaz Island revamp (Doctor Weavil)"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Mega-dungeon",
+       "fr": "Méga-donjon",
+       "zh": "大型地下城"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Retour à Karazhan"
+        ],
+        "en": [
+         "Return to Karazhan"
+        ],
+        "zh": [
+         "重返卡拉赞"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Questlines",
+       "fr": "Suites de quêtes",
+       "zh": "任务线"
+      },
+      "lines": [
+       {
+        "fr": [
+         {
+          "t": "Insurrection de Suramar",
+          "l": "storyline/%C3%A9tat-d-alerte-285"
+         }
+        ],
+        "en": [
+         {
+          "t": "Suramar insurrection",
+          "l": "storyline/%C3%A9tat-d-alerte-285"
+         }
+        ]
+       },
+       {
+        "fr": [
+         {
+          "t": "Harmonisation de Karazhan",
+          "l": "storyline/retour-%C3%A0-karazhan-294"
+         }
+        ],
+        "en": [
+         {
+          "t": "Karazhan attunement",
+          "l": "storyline/retour-%C3%A0-karazhan-294"
+         }
+        ]
+       },
+       {
+        "fr": [
+         {
+          "t": "La conquête de Helya",
+          "l": "quest=44721"
+         }
+        ],
+        "en": [
+         {
+          "t": "The Conquest of Helya",
+          "l": "quest=44721"
+         }
+        ]
+       },
+       {
+        "fr": [
+         {
+          "t": "Jugement des Valeureux",
+          "l": "storyline/digne-de-rejoindre-les-%C3%A9lus-280"
+         }
+        ],
+        "en": [
+         {
+          "t": "Trial of Valor",
+          "l": "storyline/digne-de-rejoindre-les-%C3%A9lus-280"
+         }
+        ],
+        "zh": [
+         {
+          "t": "勇气试炼",
+          "l": "storyline/digne-de-rejoindre-les-%C3%A9lus-280"
+         }
+        ]
+       },
+       {
+        "fr": [
+         {
+          "t": "La traque d'Illidan Hurlorage",
+          "l": "storyline/la-traque-d-illidan-hurlorage-336"
+         }
+        ],
+        "en": [
+         {
+          "t": "The Hunt for Illidan Stormrage",
+          "l": "storyline/la-traque-d-illidan-hurlorage-336"
+         }
+        ]
+       },
+       {
+        "fr": [
+         "Falcosaures (mascotte et monture)"
+        ],
+        "en": [
+         "Falcosaurs (pet and mount)"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Reputations",
+       "fr": "Réputations",
+       "zh": "声望"
+      },
+      "lines": [
+       {
+        "fr": [
+         {
+          "t": "Serre vengeresse",
+          "l": "faction=2018"
+         }
+        ],
+        "en": [
+         {
+          "t": "Talon's Vengeance",
+          "l": "faction=2018"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "World quests",
+       "fr": "Expéditions",
+       "zh": "世界任务"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Troupes de Hel (îles Brisées)"
+        ],
+        "en": [
+         "Helya's troops (Broken Isles)"
+        ]
+       },
+       {
+        "fr": [
+         "Invasions de falcosaures (côtes des îles Brisées)"
+        ],
+        "en": [
+         "Falcosaur invasions (Broken Isles coast)"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Battle pets",
+       "fr": "Mascottes",
+       "zh": "战斗宠物"
+      },
+      "lines": [
+       {
+        "fr": [
+         {
+          "t": "Raid de mascottes IV : la colère du roi des laisses",
+          "l": "achievement=11320"
+         }
+        ],
+        "en": [
+         {
+          "t": "Raiding with Leashes IV: Wrath of the Lick King",
+          "l": "achievement=11320"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "cat": {
+       "en": "Legendary",
+       "fr": "Légendaire",
+       "zh": "传奇"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Niveau d'objet 910"
+        ],
+        "en": [
+         "Item level 910"
+        ],
+        "zh": [
+         "物品等级 910"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Mythic+",
+       "fr": "Mythique+",
+       "zh": "史诗钥石"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Butin jusqu'à la clef +10"
+        ],
+        "en": [
+         "Loot up to the +10 key"
+        ],
+        "zh": [
+         "战利品最高至 +10 钥石"
+        ]
+       },
+       {
+        "fr": [
+         "Fin de donjon 865, coffre 880"
+        ],
+        "en": [
+         "End of dungeon 865, chest 880"
+        ],
+        "zh": [
+         "地下城结束 865，宝箱 880"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "World quests",
+       "fr": "Expéditions",
+       "zh": "世界任务"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Niveau d'objet plafonné à 840"
+        ],
+        "en": [
+         "Item level capped at 840"
+        ],
+        "zh": [
+         "物品等级上限 840"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Timewalking",
+       "fr": "Marcheurs du temps",
+       "zh": "时光漫游"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Donjons : niveau d'objet 820"
+        ],
+        "en": [
+         "Dungeons: item level 820"
+        ],
+        "zh": [
+         "地下城：物品等级 820"
+        ]
+       }
+      ]
+     }
+    ],
+    "changed": [
+     {
+      "cat": {
+       "en": "Currencies",
+       "fr": "Monnaies",
+       "zh": "货币"
+      },
+      "lines": [
+       {
+        "fr": [
+         {
+          "t": "Fournitures de guerre du Déclin de la Légion",
+          "l": "currency=1342"
+         },
+         " : converties en or"
+        ],
+        "en": [
+         {
+          "t": "Legionfall War Supplies",
+          "l": "currency=1342"
+         },
+         ": converted to gold"
+        ]
+       },
+       {
+        "fr": [
+         {
+          "t": "Éclats du Néant",
+          "l": "currency=1226"
+         },
+         " : convertis en or"
+        ],
+        "en": [
+         {
+          "t": "Nethershards",
+          "l": "currency=1226"
+         },
+         ": converted to gold"
+        ]
+       },
+       {
+        "fr": [
+         {
+          "t": "Essence d'éveil",
+          "l": "currency=1533"
+         },
+         " : convertie en or"
+        ],
+        "en": [
+         {
+          "t": "Wakening Essence",
+          "l": "currency=1533"
+         },
+         ": converted to gold"
+        ]
+       },
+       {
+        "fr": [
+         {
+          "t": "Argunite voilée",
+          "l": "currency=1508"
+         },
+         " : convertie en or"
+        ],
+        "en": [
+         {
+          "t": "Veiled Argunite",
+          "l": "currency=1508"
+         },
+         ": converted to gold"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "7-1-5",
+   "tier": "7.1.5",
+   "name": {
+    "en": "Update",
+    "fr": "Mise à jour",
+    "zh": "更新"
+   },
+   "blocks": {
+    "new": [
+     {
+      "cat": {
+       "en": "Raid",
+       "fr": "Raid",
+       "zh": "团队副本"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Palais Sacrenuit"
+        ],
+        "en": [
+         "The Nighthold"
+        ],
+        "zh": [
+         "暗夜要塞"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Timewalking",
+       "fr": "Marcheurs du temps",
+       "zh": "时光漫游"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Mists of Pandaria"
+        ],
+        "en": [
+         "Mists of Pandaria"
+        ],
+        "zh": [
+         "熊猫人之谜"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Questlines",
+       "fr": "Suites de quêtes",
+       "zh": "任务线"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Quête d'ingénierie : ",
+         {
+          "t": "Faveur du constructeur",
+          "l": "quest=46119"
+         }
+        ],
+        "en": [
+         "Engineering quest: ",
+         {
+          "t": "Builder's Favor",
+          "l": "quest=46119"
+         }
+        ]
+       },
+       {
+        "fr": [
+         "Vridiel : ",
+         {
+          "t": "L'essence d'un titan",
+          "l": "quest=45352"
+         }
+        ],
+        "en": [
+         "Vridiel: ",
+         {
+          "t": "Touch of a Titan",
+          "l": "quest=45352"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "cat": {
+       "en": "Legendary",
+       "fr": "Légendaire",
+       "zh": "传奇"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Niveau d'objet 940"
+        ],
+        "en": [
+         "Item level 940"
+        ],
+        "zh": [
+         "物品等级 940"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Mythic+",
+       "fr": "Mythique+",
+       "zh": "史诗钥石"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Butin jusqu'à la clef +15"
+        ],
+        "en": [
+         "Loot up to the +15 key"
+        ],
+        "zh": [
+         "战利品最高至 +15 钥石"
+        ]
+       },
+       {
+        "fr": [
+         "Fin de donjon 885, coffre 905"
+        ],
+        "en": [
+         "End of dungeon 885, chest 905"
+        ],
+        "zh": [
+         "地下城结束 885，宝箱 905"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Timewalking",
+       "fr": "Marcheurs du temps",
+       "zh": "时光漫游"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Donjons : niveau d'objet 820"
+        ],
+        "en": [
+         "Dungeons: item level 820"
+        ],
+        "zh": [
+         "地下城：物品等级 820"
+        ]
+       }
+      ]
+     }
+    ],
+    "changed": [
+     {
+      "cat": {
+       "en": "Currencies",
+       "fr": "Monnaies",
+       "zh": "货币"
+      },
+      "lines": [
+       {
+        "fr": [
+         {
+          "t": "Fournitures de guerre du Déclin de la Légion",
+          "l": "currency=1342"
+         },
+         " : converties en or"
+        ],
+        "en": [
+         {
+          "t": "Legionfall War Supplies",
+          "l": "currency=1342"
+         },
+         ": converted to gold"
+        ]
+       },
+       {
+        "fr": [
+         {
+          "t": "Éclats du Néant",
+          "l": "currency=1226"
+         },
+         " : convertis en or"
+        ],
+        "en": [
+         {
+          "t": "Nethershards",
+          "l": "currency=1226"
+         },
+         ": converted to gold"
+        ]
+       },
+       {
+        "fr": [
+         {
+          "t": "Essence d'éveil",
+          "l": "currency=1533"
+         },
+         " : convertie en or"
+        ],
+        "en": [
+         {
+          "t": "Wakening Essence",
+          "l": "currency=1533"
+         },
+         ": converted to gold"
+        ]
+       },
+       {
+        "fr": [
+         {
+          "t": "Argunite voilée",
+          "l": "currency=1508"
+         },
+         " : convertie en or"
+        ],
+        "en": [
+         {
+          "t": "Veiled Argunite",
+          "l": "currency=1508"
+         },
+         ": converted to gold"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "7-2",
+   "tier": "7.2",
+   "name": {
+    "en": "The Tomb of Sargeras",
+    "fr": "La tombe de Sargeras",
+    "zh": "萨格拉斯之墓"
+   },
+   "blocks": {
+    "new": [
+     {
+      "cat": {
+       "en": "Raid",
+       "fr": "Raid",
+       "zh": "团队副本"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Tombe de Sargeras"
+        ],
+        "en": [
+         "Tomb of Sargeras"
+        ],
+        "zh": [
+         "萨格拉斯之墓"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Zones",
+       "fr": "Zones",
+       "zh": "区域"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Le Rivage Brisé"
+        ],
+        "en": [
+         "The Broken Shore"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Dungeons",
+       "fr": "Donjons",
+       "zh": "地下城"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Cathédrale de la Nuit Éternelle"
+        ],
+        "en": [
+         "Cathedral of Eternal Night"
+        ],
+        "zh": [
+         "永夜大教堂"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Mythic+",
+       "fr": "Mythique+",
+       "zh": "史诗钥石"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Retour à Karazhan (bas)"
+        ],
+        "en": [
+         "Return to Karazhan (lower)"
+        ]
+       },
+       {
+        "fr": [
+         "Retour à Karazhan (haut)"
+        ],
+        "en": [
+         "Return to Karazhan (upper)"
+        ]
+       },
+       {
+        "fr": [
+         "Cathédrale de la Nuit Éternelle"
+        ],
+        "en": [
+         "Cathedral of Eternal Night"
+        ],
+        "zh": [
+         "永夜大教堂"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Questlines",
+       "fr": "Suites de quêtes",
+       "zh": "任务线"
+      },
+      "lines": [
+       {
+        "fr": [
+         {
+          "t": "Campagne du Déclin de la Légion",
+          "l": "storyline/campagne-du-d%C3%A9clin-de-la-l%C3%A9gion-309"
+         }
+        ],
+        "en": [
+         {
+          "t": "Legionfall campaign",
+          "l": "storyline/campagne-du-d%C3%A9clin-de-la-l%C3%A9gion-309"
+         }
+        ]
+       },
+       {
+        "fr": [
+         "Domaine de classe (partie 2) : Champions du Déclin"
+        ],
+        "en": [
+         "Class hall (part 2): Champions of Legionfall"
+        ]
+       },
+       {
+        "fr": [
+         "Domaine de classe (partie 3) : Monture de classe"
+        ],
+        "en": [
+         "Class hall (part 3): Class mount"
+        ]
+       },
+       {
+        "fr": [
+         "Arme prodigieuse : ",
+         {
+          "t": "Tour des mages",
+          "l": "quest=47000"
+         }
+        ],
+        "en": [
+         "Artifact weapon: ",
+         {
+          "t": "Mage Tower",
+          "l": "quest=47000"
+         }
+        ]
+       },
+       {
+        "fr": [
+         "Cathédrale de la Nuit Éternelle : ",
+         {
+          "t": "L'autel de l'Égide",
+          "l": "quest=46244"
+         }
+        ],
+        "en": [
+         "Cathedral of Eternal Night: ",
+         {
+          "t": "Altar of the Aegis",
+          "l": "quest=46244"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Events",
+       "fr": "Événements",
+       "zh": "事件"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Invasion de la Légion (îles Brisées)"
+        ],
+        "en": [
+         "Legion invasion (Broken Isles)"
+        ]
+       },
+       {
+        "fr": [
+         "Le Sentinax (Rivage Brisé)"
+        ],
+        "en": [
+         "The Sentinax (Broken Shore)"
+        ]
+       },
+       {
+        "fr": [
+         "Le Déclin de la Légion (Rivage Brisé)"
+        ],
+        "en": [
+         "Legionfall (Broken Shore)"
+        ]
+       },
+       {
+        "fr": [
+         "La Tour des mages (Rivage Brisé)"
+        ],
+        "en": [
+         "The Mage Tower (Broken Shore)"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "World bosses",
+       "fr": "World boss",
+       "zh": "世界首领"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Apocron"
+        ],
+        "en": [
+         "Apocron"
+        ],
+        "zh": [
+         "阿波克隆"
+        ]
+       },
+       {
+        "fr": [
+         "Brutallus"
+        ],
+        "en": [
+         "Brutallus"
+        ],
+        "zh": [
+         "布鲁塔卢斯"
+        ]
+       },
+       {
+        "fr": [
+         "Malificus"
+        ],
+        "en": [
+         "Malificus"
+        ],
+        "zh": [
+         "马利费库斯"
+        ]
+       },
+       {
+        "fr": [
+         "Si'vash"
+        ],
+        "en": [
+         "Si'vash"
+        ],
+        "zh": [
+         "丝瓦什"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "World quests",
+       "fr": "Expéditions",
+       "zh": "世界任务"
+      },
+      "lines": [
+       {
+        "fr": [
+         "57 expéditions au Rivage Brisé"
+        ],
+        "en": [
+         "57 world quests on the Broken Shore"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "NPCs",
+       "fr": "PNJ",
+       "zh": "NPC"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Intendants des gladiateurs à Dalaran"
+        ],
+        "en": [
+         "Gladiator quartermasters in Dalaran"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Artifact weapon",
+       "fr": "Arme prodigieuse",
+       "zh": "神器武器"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Deuxième rang de traits"
+        ],
+        "en": [
+         "Second tier of traits"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Class hall",
+       "fr": "Domaine de classe",
+       "zh": "职业大厅"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Derniers rangs de talents et troupes de choc"
+        ],
+        "en": [
+         "Final class hall talent ranks and shock troops"
+        ]
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "cat": {
+       "en": "Legendary",
+       "fr": "Légendaire",
+       "zh": "传奇"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Niveau d'objet 940"
+        ],
+        "en": [
+         "Item level 940"
+        ],
+        "zh": [
+         "物品等级 940"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Dungeons",
+       "fr": "Donjons",
+       "zh": "地下城"
+      },
+      "lines": [
+       {
+        "fr": [
+         "825 (NM), 845 (HM), 865 (MM)"
+        ],
+        "en": [
+         "825 (NM), 845 (HM), 865 (MM)"
+        ],
+        "zh": [
+         "825（普通）、845（英雄）、865（史诗）"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Mythic+",
+       "fr": "Mythique+",
+       "zh": "史诗钥石"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Butin jusqu'à la clef +10"
+        ],
+        "en": [
+         "Loot up to the +10 key"
+        ],
+        "zh": [
+         "战利品最高至 +10 钥石"
+        ]
+       },
+       {
+        "fr": [
+         "Fin de donjon 890, coffre 905"
+        ],
+        "en": [
+         "End of dungeon 890, chest 905"
+        ],
+        "zh": [
+         "地下城结束 890，宝箱 905"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "World quests",
+       "fr": "Expéditions",
+       "zh": "世界任务"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Niveau d'objet plafonné à 855"
+        ],
+        "en": [
+         "Item level capped at 855"
+        ],
+        "zh": [
+         "物品等级上限 855"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Timewalking",
+       "fr": "Marcheurs du temps",
+       "zh": "时光漫游"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Donjons : niveau d'objet 830"
+        ],
+        "en": [
+         "Dungeons: item level 830"
+        ],
+        "zh": [
+         "地下城：物品等级 830"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Artifact weapon",
+       "fr": "Arme prodigieuse",
+       "zh": "神器武器"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Connaissance plafonnée à 40"
+        ],
+        "en": [
+         "Knowledge capped at 40"
+        ],
+        "zh": [
+         "神器知识上限 40"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "PvP",
+       "fr": "JcJ",
+       "zh": "PvP"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Prestige jusqu'au rang 25"
+        ],
+        "en": [
+         "Prestige up to rank 25"
+        ],
+        "zh": [
+         "威望等级最高 25"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Currencies",
+       "fr": "Monnaies",
+       "zh": "货币"
+      },
+      "lines": [
+       {
+        "fr": [
+         {
+          "t": "Fournitures de guerre du Déclin de la Légion",
+          "l": "currency=1342"
+         }
+        ],
+        "en": [
+         {
+          "t": "Legionfall War Supplies",
+          "l": "currency=1342"
+         }
+        ]
+       },
+       {
+        "fr": [
+         {
+          "t": "Éclats du Néant",
+          "l": "currency=1226"
+         }
+        ],
+        "en": [
+         {
+          "t": "Nethershards",
+          "l": "currency=1226"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "changed": [
+     {
+      "cat": {
+       "en": "Currencies",
+       "fr": "Monnaies",
+       "zh": "货币"
+      },
+      "lines": [
+       {
+        "fr": [
+         {
+          "t": "Essence d'éveil",
+          "l": "currency=1533"
+         },
+         " : convertie en or"
+        ],
+        "en": [
+         {
+          "t": "Wakening Essence",
+          "l": "currency=1533"
+         },
+         ": converted to gold"
+        ]
+       },
+       {
+        "fr": [
+         {
+          "t": "Argunite voilée",
+          "l": "currency=1508"
+         },
+         " : convertie en or"
+        ],
+        "en": [
+         {
+          "t": "Veiled Argunite",
+          "l": "currency=1508"
+         },
+         ": converted to gold"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "7-2-5",
+   "tier": "7.2.5",
+   "name": {
+    "en": "Update",
+    "fr": "Mise à jour",
+    "zh": "更新"
+   },
+   "blocks": {
+    "new": [
+     {
+      "cat": {
+       "en": "Scenarios",
+       "fr": "Scénarios",
+       "zh": "场景战役"
+      },
+      "lines": [
+       {
+        "fr": [
+         {
+          "t": "Les morts de Chromie",
+          "l": "quest=47906"
+         }
+        ],
+        "en": [
+         {
+          "t": "The Deaths of Chromie",
+          "l": "quest=47906"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Timewalking",
+       "fr": "Marcheurs du temps",
+       "zh": "时光漫游"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Temple noir"
+        ],
+        "en": [
+         "Black Temple"
+        ],
+        "zh": [
+         "黑暗神殿"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "NPCs",
+       "fr": "PNJ",
+       "zh": "NPC"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Vormu à Shattrath (Outreterre)"
+        ],
+        "en": [
+         "Vormu in Shattrath (Outland)"
+        ]
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "cat": {
+       "en": "Legendary",
+       "fr": "Légendaire",
+       "zh": "传奇"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Niveau d'objet 970"
+        ],
+        "en": [
+         "Item level 970"
+        ],
+        "zh": [
+         "物品等级 970"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Mythic+",
+       "fr": "Mythique+",
+       "zh": "史诗钥石"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Butin jusqu'à la clef +15"
+        ],
+        "en": [
+         "Loot up to the +15 key"
+        ],
+        "zh": [
+         "战利品最高至 +15 钥石"
+        ]
+       },
+       {
+        "fr": [
+         "Fin de donjon 910, coffre 930"
+        ],
+        "en": [
+         "End of dungeon 910, chest 930"
+        ],
+        "zh": [
+         "地下城结束 910，宝箱 930"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Timewalking",
+       "fr": "Marcheurs du temps",
+       "zh": "时光漫游"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Donjons : niveau d'objet 850"
+        ],
+        "en": [
+         "Dungeons: item level 850"
+        ],
+        "zh": [
+         "地下城：物品等级 850"
+        ]
+       },
+       {
+        "fr": [
+         "Temple noir : niveau d'objet 900"
+        ],
+        "en": [
+         "Black Temple: item level 900"
+        ],
+        "zh": [
+         "黑暗神殿：物品等级 900"
+        ]
+       }
+      ]
+     }
+    ],
+    "changed": [
+     {
+      "cat": {
+       "en": "Quests",
+       "fr": "Quêtes",
+       "zh": "任务"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Vridiel : « ",
+         {
+          "t": "L'essence d'un titan",
+          "l": "quest=45352"
+         },
+         " » est remplacée par « ",
+         {
+          "t": "Pouvoir déstabilisé",
+          "l": "quest=47790"
+         },
+         " »"
+        ],
+        "en": [
+         "Vridiel: “",
+         {
+          "t": "Touch of a Titan",
+          "l": "quest=45352"
+         },
+         "” is replaced by “",
+         {
+          "t": "Unsettled Power",
+          "l": "quest=47790"
+         },
+         "”"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Currencies",
+       "fr": "Monnaies",
+       "zh": "货币"
+      },
+      "lines": [
+       {
+        "fr": [
+         {
+          "t": "Essence d'éveil",
+          "l": "currency=1533"
+         },
+         " : convertie en or"
+        ],
+        "en": [
+         {
+          "t": "Wakening Essence",
+          "l": "currency=1533"
+         },
+         ": converted to gold"
+        ]
+       },
+       {
+        "fr": [
+         {
+          "t": "Argunite voilée",
+          "l": "currency=1508"
+         },
+         " : convertie en or"
+        ],
+        "en": [
+         {
+          "t": "Veiled Argunite",
+          "l": "currency=1508"
+         },
+         ": converted to gold"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "7-3",
+   "tier": "7.3",
+   "name": {
+    "en": "Shadows of Argus",
+    "fr": "Les ombres d'Argus",
+    "zh": "阿古斯之影"
+   },
+   "blocks": {
+    "new": [
+     {
+      "cat": {
+       "en": "Raid",
+       "fr": "Raid",
+       "zh": "团队副本"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Antorus, le Trône ardent"
+        ],
+        "en": [
+         "Antorus, the Burning Throne"
+        ],
+        "zh": [
+         "安托鲁斯，燃烧王座"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Zones",
+       "fr": "Zones",
+       "zh": "区域"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Argus"
+        ],
+        "en": [
+         "Argus"
+        ],
+        "zh": [
+         "阿古斯"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Dungeons",
+       "fr": "Donjons",
+       "zh": "地下城"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Siège du Triumvirat"
+        ],
+        "en": [
+         "Seat of the Triumvirate"
+        ],
+        "zh": [
+         "执政团之座"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Questlines",
+       "fr": "Suites de quêtes",
+       "zh": "任务线"
+      },
+      "lines": [
+       {
+        "fr": [
+         {
+          "t": "Cap sur Argus",
+          "l": "storyline/cap-sur-argus-346"
+         }
+        ],
+        "en": [
+         {
+          "t": "Argus campaign",
+          "l": "storyline/cap-sur-argus-346"
+         }
+        ]
+       },
+       {
+        "fr": [
+         {
+          "t": "Points d'invasion",
+          "l": "quest=48461"
+         },
+         " (introduction)"
+        ],
+        "en": [
+         {
+          "t": "Invasion points",
+          "l": "quest=48461"
+         },
+         " (introduction)"
+        ]
+       },
+       {
+        "fr": [
+         "Arme prodigieuse : ",
+         {
+          "t": "Creuset de Halo-du-Néant",
+          "l": "quest=48559"
+         }
+        ],
+        "en": [
+         "Artifact weapon: ",
+         {
+          "t": "Netherlight Crucible",
+          "l": "quest=48559"
+         }
+        ]
+       },
+       {
+        "fr": [
+         {
+          "t": "Siège du triumvirat : le cimier de la Connaissance",
+          "l": "quest=47654"
+         }
+        ],
+        "en": [
+         {
+          "t": "Seat of the Triumvirate: The Crest of Knowledge",
+          "l": "quest=47654"
+         }
+        ]
+       },
+       {
+        "fr": [
+         "Raid : ",
+         {
+          "t": "Antorus, le Trône ardent",
+          "l": "quest=49014"
+         }
+        ],
+        "en": [
+         "Raid: ",
+         {
+          "t": "Antorus, the Burning Throne",
+          "l": "quest=49014"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Allied races",
+       "fr": "Races alliées",
+       "zh": "联盟种族"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Déblocage des races alliées (via ",
+         {
+          "t": "L'appel aux alliés",
+          "l": "quest=49929"
+         },
+         ")"
+        ],
+        "en": [
+         "Allied races unlocked (via ",
+         {
+          "t": "The Call for Allies",
+          "l": "quest=49929"
+         },
+         ")"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Emissaries",
+       "fr": "Émissaires",
+       "zh": "特使"
+      },
+      "lines": [
+       {
+        "fr": [
+         {
+          "t": "L'armée de la Lumière",
+          "l": "quest=48639"
+         }
+        ],
+        "en": [
+         {
+          "t": "Army of the Light",
+          "l": "quest=48639"
+         }
+        ]
+       },
+       {
+        "fr": [
+         {
+          "t": "Le Front argusséen",
+          "l": "quest=48642"
+         }
+        ],
+        "en": [
+         {
+          "t": "Argussian Reach",
+          "l": "quest=48642"
+         }
+        ]
+       },
+       {
+        "fr": [
+         {
+          "t": "Les armées du Déclin de la Légion",
+          "l": "quest=48641"
+         }
+        ],
+        "en": [
+         {
+          "t": "Armies of Legionfall",
+          "l": "quest=48641"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Events",
+       "fr": "Événements",
+       "zh": "事件"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Points d'invasion d'Argus"
+        ],
+        "en": [
+         "Argus invasion points"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "World bosses",
+       "fr": "World boss",
+       "zh": "世界首领"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Matrone Folnuna"
+        ],
+        "en": [
+         "Matron Folnuna"
+        ],
+        "zh": [
+         "主母芙努娜"
+        ]
+       },
+       {
+        "fr": [
+         "Inquisiteur Meto"
+        ],
+        "en": [
+         "Inquisitor Meto"
+        ],
+        "zh": [
+         "审判官梅托"
+        ]
+       },
+       {
+        "fr": [
+         "Sotanathor"
+        ],
+        "en": [
+         "Sotanathor"
+        ],
+        "zh": [
+         "索塔纳索尔"
+        ]
+       },
+       {
+        "fr": [
+         "Seigneur des fosses Vilemus"
+        ],
+        "en": [
+         "Pit Lord Vilemus"
+        ]
+       },
+       {
+        "fr": [
+         "Occularus"
+        ],
+        "en": [
+         "Occularus"
+        ],
+        "zh": [
+         "奥库拉鲁斯"
+        ]
+       },
+       {
+        "fr": [
+         "Maîtresse Alluradel"
+        ],
+        "en": [
+         "Mistress Alluradel"
+        ],
+        "zh": [
+         "妖女奥露拉黛儿"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "World quests",
+       "fr": "Expéditions",
+       "zh": "世界任务"
+      },
+      "lines": [
+       {
+        "fr": [
+         "113 expéditions à Argus"
+        ],
+        "en": [
+         "113 world quests on Argus"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "NPCs",
+       "fr": "PNJ",
+       "zh": "NPC"
+      },
+      "lines": [
+       {
+        "fr": [
+         {
+          "t": "Arcanomancien Vridiel",
+          "l": "npc=106655"
+         },
+         " vend l'",
+         {
+          "t": "Essence de titan éveillée",
+          "l": "item=154879"
+         }
+        ],
+        "en": [
+         {
+          "t": "Arcanomancer Vridiel",
+          "l": "npc=106655"
+         },
+         " sells the ",
+         {
+          "t": "Awoken Titan Essence",
+          "l": "item=154879"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Artifact weapon",
+       "fr": "Arme prodigieuse",
+       "zh": "神器武器"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Creuset de Halo-du-Néant"
+        ],
+        "en": [
+         "Netherlight Crucible"
+        ]
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "cat": {
+       "en": "Legendary",
+       "fr": "Légendaire",
+       "zh": "传奇"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Niveau d'objet 1000"
+        ],
+        "en": [
+         "Item level 1000"
+        ],
+        "zh": [
+         "物品等级 1000"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Dungeons",
+       "fr": "Donjons",
+       "zh": "地下城"
+      },
+      "lines": [
+       {
+        "fr": [
+         "845 (NM), 865 (HM), 885 (MM)"
+        ],
+        "en": [
+         "845 (NM), 865 (HM), 885 (MM)"
+        ],
+        "zh": [
+         "845（普通）、865（英雄）、885（史诗）"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Mythic+",
+       "fr": "Mythique+",
+       "zh": "史诗钥石"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Butin jusqu'à la clef +10"
+        ],
+        "en": [
+         "Loot up to the +10 key"
+        ],
+        "zh": [
+         "战利品最高至 +10 钥石"
+        ]
+       },
+       {
+        "fr": [
+         "Fin de donjon 915, coffre 935"
+        ],
+        "en": [
+         "End of dungeon 915, chest 935"
+        ],
+        "zh": [
+         "地下城结束 915，宝箱 935"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "World quests",
+       "fr": "Expéditions",
+       "zh": "世界任务"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Niveau d'objet plafonné à 890"
+        ],
+        "en": [
+         "Item level capped at 890"
+        ],
+        "zh": [
+         "物品等级上限 890"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Timewalking",
+       "fr": "Marcheurs du temps",
+       "zh": "时光漫游"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Donjons : niveau d'objet 880"
+        ],
+        "en": [
+         "Dungeons: item level 880"
+        ],
+        "zh": [
+         "地下城：物品等级 880"
+        ]
+       },
+       {
+        "fr": [
+         "Temple noir : niveau d'objet 930"
+        ],
+        "en": [
+         "Black Temple: item level 930"
+        ],
+        "zh": [
+         "黑暗神殿：物品等级 930"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Artifact weapon",
+       "fr": "Arme prodigieuse",
+       "zh": "神器武器"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Connaissance plafonnée à 55"
+        ],
+        "en": [
+         "Knowledge capped at 55"
+        ],
+        "zh": [
+         "神器知识上限 55"
+        ]
+       },
+       {
+        "fr": [
+         {
+          "t": "Essence de titan éveillée",
+          "l": "item=154879"
+         },
+         " (300 Essences d'éveil)"
+        ],
+        "en": [
+         {
+          "t": "Awoken Titan Essence",
+          "l": "item=154879"
+         },
+         " (300 Wakening Essences)"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Currencies",
+       "fr": "Monnaies",
+       "zh": "货币"
+      },
+      "lines": [
+       {
+        "fr": [
+         {
+          "t": "Essence d'éveil",
+          "l": "currency=1533"
+         }
+        ],
+        "en": [
+         {
+          "t": "Wakening Essence",
+          "l": "currency=1533"
+         }
+        ]
+       },
+       {
+        "fr": [
+         {
+          "t": "Argunite voilée",
+          "l": "currency=1508"
+         }
+        ],
+        "en": [
+         {
+          "t": "Veiled Argunite",
+          "l": "currency=1508"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "changed": [
+     {
+      "cat": {
+       "en": "Quests",
+       "fr": "Quêtes",
+       "zh": "任务"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Vridiel : « ",
+         {
+          "t": "Pouvoir déstabilisé",
+          "l": "quest=47790"
+         },
+         " » est remplacée par un objet à acheter : ",
+         {
+          "t": "Essence de titan éveillée",
+          "l": "item=154879"
+         }
+        ],
+        "en": [
+         "Vridiel: “",
+         {
+          "t": "Unsettled Power",
+          "l": "quest=47790"
+         },
+         "” is replaced by an item to buy: ",
+         {
+          "t": "Awoken Titan Essence",
+          "l": "item=154879"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "7-3-5",
+   "tier": "7.3.5",
+   "name": {
+    "en": "Update",
+    "fr": "Mise à jour",
+    "zh": "更新"
+   },
+   "blocks": {
+    "new": [
+     {
+      "cat": {
+       "en": "Timewalking",
+       "fr": "Marcheurs du temps",
+       "zh": "时光漫游"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Ulduar"
+        ],
+        "en": [
+         "Ulduar"
+        ],
+        "zh": [
+         "奥杜尔"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Questlines",
+       "fr": "Suites de quêtes",
+       "zh": "任务线"
+      },
+      "lines": [
+       {
+        "fr": [
+         {
+          "t": "Silithus : la Plaie",
+          "l": "storyline/silithus-la-plaie-576"
+         }
+        ],
+        "en": [
+         {
+          "t": "Silithus: The Wound",
+          "l": "storyline/silithus-la-plaie-576"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "NPCs",
+       "fr": "PNJ",
+       "zh": "NPC"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Vormu à Dalaran (Norfendre)"
+        ],
+        "en": [
+         "Vormu in Dalaran (Northrend)"
+        ]
+       },
+       {
+        "fr": [
+         {
+          "t": "Arcanomancien Vridiel",
+          "l": "npc=106655"
+         },
+         " vend l'",
+         {
+          "t": "Essence de titan purifiée",
+          "l": "item=157796"
+         }
+        ],
+        "en": [
+         {
+          "t": "Arcanomancer Vridiel",
+          "l": "npc=106655"
+         },
+         " sells the ",
+         {
+          "t": "Purified Titan Essence",
+          "l": "item=157796"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "PvP",
+       "fr": "JcJ",
+       "zh": "PvP"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Première victoire du jour : ",
+         {
+          "t": "Essences d'éveil",
+          "l": "currency=1533"
+         }
+        ],
+        "en": [
+         "First win of the day: ",
+         {
+          "t": "Wakening Essence",
+          "l": "currency=1533"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "items": [
+     {
+      "cat": {
+       "en": "Legendary",
+       "fr": "Légendaire",
+       "zh": "传奇"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Niveau d'objet 1000"
+        ],
+        "en": [
+         "Item level 1000"
+        ],
+        "zh": [
+         "物品等级 1000"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Mythic+",
+       "fr": "Mythique+",
+       "zh": "史诗钥石"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Butin jusqu'à la clef +15"
+        ],
+        "en": [
+         "Loot up to the +15 key"
+        ],
+        "zh": [
+         "战利品最高至 +15 钥石"
+        ]
+       },
+       {
+        "fr": [
+         "Fin de donjon 940, coffre 960"
+        ],
+        "en": [
+         "End of dungeon 940, chest 960"
+        ],
+        "zh": [
+         "地下城结束 940，宝箱 960"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Timewalking",
+       "fr": "Marcheurs du temps",
+       "zh": "时光漫游"
+      },
+      "lines": [
+       {
+        "fr": [
+         "Donjons : niveau d'objet 880"
+        ],
+        "en": [
+         "Dungeons: item level 880"
+        ],
+        "zh": [
+         "地下城：物品等级 880"
+        ]
+       },
+       {
+        "fr": [
+         "Temple noir : niveau d'objet 930"
+        ],
+        "en": [
+         "Black Temple: item level 930"
+        ],
+        "zh": [
+         "黑暗神殿：物品等级 930"
+        ]
+       },
+       {
+        "fr": [
+         "Ulduar : niveau d'objet 930"
+        ],
+        "en": [
+         "Ulduar: item level 930"
+        ],
+        "zh": [
+         "奥杜尔：物品等级 930"
+        ]
+       }
+      ]
+     },
+     {
+      "cat": {
+       "en": "Artifact weapon",
+       "fr": "Arme prodigieuse",
+       "zh": "神器武器"
+      },
+      "lines": [
+       {
+        "fr": [
+         {
+          "t": "Essence de titan purifiée",
+          "l": "item=157796"
+         },
+         " (1 000 Essences d'éveil)"
+        ],
+        "en": [
+         {
+          "t": "Purified Titan Essence",
+          "l": "item=157796"
+         },
+         " (1,000 Wakening Essences)"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -351,6 +351,34 @@ h4.subgroup { margin: 14px 0 10px; font-size: 14px; font-weight: 700; color: var
 footer { color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); padding: 18px 0 30px; }
 
 
+/* timeline tab */
+.tl-nav { display: flex; align-items: flex-start; margin: 0 0 18px; padding: 4px 0 8px; overflow-x: auto; }
+.tl-step { position: relative; flex: 1 1 0; min-width: 84px; display: flex; flex-direction: column; align-items: center; gap: 1px; padding: 30px 6px 8px; border: 0; background: none; color: var(--muted); font: inherit; text-align: center; cursor: pointer; border-radius: 10px; }
+.tl-step::before { content: ""; position: absolute; top: 10px; left: -50%; width: 100%; height: 2px; background: var(--accent); }
+.tl-step:first-child::before { display: none; }
+.tl-step::after { content: ""; position: absolute; top: 2px; left: 50%; width: 18px; height: 18px; margin-left: -9px; box-sizing: border-box; border-radius: 50%; background: var(--accent); border: 2px solid var(--accent); }
+.tl-step.minor::after { top: 5px; width: 12px; height: 12px; margin-left: -6px; }
+.tl-step b { font-size: 20px; line-height: 1.2; color: var(--text); font-weight: 600; }
+.tl-step.minor b { font-size: 16px; }
+.tl-step em { font-style: normal; font-size: 10.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; }
+.tl-step:hover b { color: var(--accent-strong); }
+.tl-step[aria-current="true"] { background: var(--accent-soft); }
+.tl-step[aria-current="true"] b { color: var(--accent-strong); }
+.tl-step[aria-current="true"]::after { background: var(--surface); box-shadow: 0 0 0 4px var(--accent-soft); }
+.tl-blocks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; padding: 6px 24px 24px; }
+.tl-block { --acc: var(--accent-strong); border: 1px solid var(--line); border-top: 3px solid var(--acc); border-radius: 10px; background: var(--surface-2); padding-bottom: 6px; min-width: 0; }
+.tl-items { --acc: var(--partial); }
+.tl-changed { --acc: var(--progress); grid-column: 1 / -1; }
+.tl-block h3 { margin: 0; padding: 12px 14px; font-size: 16px; border-bottom: 1px solid var(--line); }
+.tl-grp { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 4px 20px; padding: 10px 14px; border-top: 1px solid var(--line); }
+.tl-grp:first-of-type { border-top: 0; }
+.tl-grp h4 { margin: 2px 0 0; font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .2px; line-height: 1.4; color: var(--acc); }
+.tl-grp ul { margin: 0; padding: 0; list-style: none; }
+.tl-grp li { position: relative; margin: 0 0 5px; padding-left: 13px; font-size: 14px; line-height: 1.55; }
+.tl-grp li:last-child { margin-bottom: 0; }
+.tl-grp li::before { content: ""; position: absolute; left: 0; top: .66em; width: 6px; height: 6px; background: var(--acc); opacity: .75; }
+@media (max-width: 900px) { .tl-blocks { grid-template-columns: 1fr; padding: 6px 14px 18px; } .tl-grp { grid-template-columns: 1fr; gap: 3px; } }
+
 /* information tab */
 .ibody { padding: 6px 24px 26px; }
 .iintro { margin: 0 0 18px; padding: 12px 16px; border-left: 4px solid var(--accent); background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 0 12px 12px 0; color: var(--muted); font-size: 14px; line-height: 1.55; }
@@ -441,6 +469,7 @@ footer { color: var(--muted); font-size: 13px; border-top: 1px solid var(--line)
     <nav class="tabs" role="tablist">
       <button class="tab" role="tab" data-view="tracker" id="t-tracker"></button>
       <button class="tab" role="tab" data-view="updates" id="t-updates"></button>
+      <button class="tab" role="tab" data-view="timeline" id="t-timeline"></button>
       <button class="tab" role="tab" data-view="info" id="t-info"></button>
     </nav>
   </div>
@@ -471,7 +500,7 @@ const T = {
   en: {
     tagline: 'A World of Warcraft: Legion 7.3.5 server emulator, refined. Follow what works, what is in progress and every update.',
     repo: 'Repository', bug: 'Report a bug', updated: d => 'Tracker updated ' + d,
-    tracker: 'Development tracker', updates: 'Updates', info: 'Information',
+    tracker: 'Development tracker', updates: 'Updates', timeline: 'Timeline', tlloading: 'Loading…', tlfail: 'The timeline could not be loaded.', info: 'Information',
     infotopics: 'Topics', infowhy: 'Why', infoopt: 'Settings', infosame: 'Identical to retail', infoloading: 'Loading…', infofail: 'The information could not be loaded.',
     working: 'Working', partial: 'Partially working', progress: 'In progress', broken: 'Not working', untested: 'Untested',
     search: 'Search a dungeon, a class, a holiday…',
@@ -489,7 +518,7 @@ const T = {
   fr: {
     tagline: 'Un émulateur de serveur World of Warcraft: Legion 7.3.5, peaufiné. Suivez ce qui fonctionne, ce qui avance et chaque mise à jour.',
     repo: 'Dépôt', bug: 'Signaler un bug', updated: d => 'Suivi mis à jour le ' + d,
-    tracker: 'Suivi du développement', updates: 'Mises à jour', info: 'Informations',
+    tracker: 'Suivi du développement', updates: 'Mises à jour', timeline: 'Chronologie', tlloading: 'Chargement…', tlfail: 'La chronologie n’a pas pu être chargée.', info: 'Informations',
     infotopics: 'Sujets', infowhy: 'Pourquoi', infoopt: 'Réglages', infosame: 'Identique au retail', infoloading: 'Chargement…', infofail: 'Les informations n’ont pas pu être chargées.',
     working: 'Fonctionnel', partial: 'Partiellement fonctionnel', progress: 'En cours', broken: 'Non fonctionnel', untested: 'Non testé',
     search: 'Chercher un donjon, une classe, une fête…',
@@ -507,7 +536,7 @@ const T = {
   zh: {
     tagline: '经过精心打磨的《魔兽世界：军团再临》7.3.5 服务器模拟器。关注哪些功能可用、哪些正在开发，以及每一次更新。',
     repo: '代码仓库', bug: '报告问题', updated: d => '进度更新于 ' + d,
-    tracker: '开发进度', updates: '更新', info: '信息',
+    tracker: '开发进度', updates: '更新', timeline: '时间线', tlloading: '加载中……', tlfail: '无法加载时间线。', info: '信息',
     infotopics: '主题', infowhy: '原因', infoopt: '设置', infosame: '与正式服一致', infoloading: '加载中……', infofail: '无法加载信息。',
     working: '正常运行', partial: '部分可用', progress: '开发中', broken: '无法使用', untested: '未测试',
     search: '搜索副本、职业、节日……',
@@ -529,7 +558,7 @@ const store = {
 };
 let lang = new URLSearchParams(location.search).get('lang') || store.get('lang') || ((l => l.startsWith('fr') ? 'fr' : l.startsWith('zh') ? 'zh' : 'en')((navigator.language || 'en').toLowerCase()));
 if (!T[lang]) lang = 'en';
-let data, releases, upcoming = null, info = null, infoFailed = false, releasesFailed = false, query = '';
+let data, releases, upcoming = null, info = null, infoFailed = false, timeline = null, timelineFailed = false, releasesFailed = false, query = '';
 const active = new Set();
 const rendered = new Map();
 
@@ -566,6 +595,7 @@ function route() {
   const h = decodeURIComponent(location.hash.slice(1));
   if (h === 'updates' || h.startsWith('updates/')) return { view: 'updates', tag: h.split('/')[1] };
   if (h === 'info' || h.startsWith('info/')) return { view: 'info', id: h.split('/')[1] };
+  if (h === 'timeline' || h.startsWith('timeline/')) return { view: 'timeline', id: h.split('/')[1] };
   return { view: 'tracker', cat: h };
 }
 
@@ -907,6 +937,23 @@ function infoView(id) {
     <div class="ibody">${s.summary ? `<p class="isum">${esc(L(s.summary))}</p>` : ''}${infoChips(s.chips)}${rows}${why}</div></article></div>`;
 }
 
+/* ---------- timeline: what each patch tier opens and changes ---------- */
+const tlSeg = x => typeof x === 'string' ? esc(x)
+  : `<a class="whl" href="${WOWHEAD[lang]}${esc(x.l)}" target="_blank" rel="noopener" data-wh-icon-added="true">${esc(x.t)}</a>`;
+const tlLine = l => `<li>${(l[lang] || l.en).map(tlSeg).join('')}</li>`;
+function timelineView(id) {
+  if (timelineFailed) return `<p class="empty">${t('tlfail')}</p>`;
+  if (!timeline) return `<p class="empty">${t('tlloading')}</p>`;
+  const cur = timeline.tiers.find(x => x.id === id) || timeline.tiers[0];
+  const nav = timeline.tiers.map(x => `<button class="tl-step${x.tier.endsWith('.5') ? ' minor' : ''}" data-tl="${esc(x.id)}" aria-current="${x.id === cur.id}"><em>${esc(L(x.name))}</em><b>${esc(x.tier)}</b></button>`).join('');
+  const blocks = ['new', 'items', 'changed'].filter(k => cur.blocks[k]).map(k =>
+    `<section class="tl-block tl-${k}"><h3>${esc(L(timeline.blocks[k]))}</h3>${cur.blocks[k].map(g =>
+      `<div class="tl-grp"><h4>${esc(L(g.cat))}</h4><ul>${g.lines.map(tlLine).join('')}</ul></div>`).join('')}</section>`).join('');
+  return `<nav class="tl-nav" aria-label="${esc(t('timeline'))}">${nav}</nav>
+    <article class="release tl-card"><div class="rhead"><div class="rtitle"><h2 class="gradient-title">Patch ${esc(cur.tier)}</h2></div></div>
+    <div class="tl-blocks">${blocks}</div></article>`;
+}
+
 /* ---------- render ---------- */
 function render() {
   document.documentElement.lang = HTML_LANG[lang];
@@ -920,6 +967,7 @@ function render() {
   const r = route();
   document.getElementById('t-tracker').textContent = t('tracker');
   document.getElementById('t-info').textContent = t('info');
+  document.getElementById('t-timeline').textContent = t('timeline');
   document.getElementById('t-updates').innerHTML = esc(t('updates')) + (releases && releases.length ? ` <span class="pill">${esc(releases[0].tag)}</span>` : '');
   document.querySelectorAll('.tab').forEach(b => b.setAttribute('aria-selected', b.dataset.view === r.view));
   const main = document.getElementById('main');
@@ -928,6 +976,9 @@ function render() {
     if (window.$WowheadPower) $WowheadPower.refreshLinks();
   } else if (r.view === 'info') {
     main.innerHTML = infoView(r.id);
+  } else if (r.view === 'timeline') {
+    main.innerHTML = timelineView(r.id);
+    if (window.$WowheadPower && main.querySelector('a.whl')) $WowheadPower.refreshLinks();
   } else {
     const focused = document.activeElement && document.activeElement.id === 'search';
     const pos = focused ? document.activeElement.selectionStart : 0;
@@ -945,9 +996,12 @@ document.addEventListener('click', e => {
   if (tab) {
     if (tab.dataset.view === 'updates') location.hash = 'updates';
     else if (tab.dataset.view === 'info') location.hash = 'info';
+    else if (tab.dataset.view === 'timeline') location.hash = 'timeline';
     else { history.pushState(null, '', location.pathname + location.search); render(); }
     return;
   }
+  const tl = e.target.closest('[data-tl]');
+  if (tl) { location.hash = 'timeline/' + tl.dataset.tl; return; }
   const iv = e.target.closest('[data-info]');
   if (iv) { location.hash = 'info/' + iv.dataset.info; toTop(); return; }
   const v = e.target.closest('.ver');
@@ -972,6 +1026,7 @@ render();
 fetch('status.json', { cache: 'no-cache' }).then(r => r.json()).then(d => { data = d; render(); })
   .catch(() => { document.getElementById('main').innerHTML = '<p class="empty">status.json ?</p>'; });
 fetch('info.json', { cache: 'no-cache' }).then(r => r.json()).then(d => { info = d; render(); }).catch(() => { infoFailed = true; render(); });
+fetch('timeline.json', { cache: 'no-cache' }).then(r => r.json()).then(d => { timeline = d; render(); }).catch(() => { timelineFailed = true; render(); });
 fetch('upcoming.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => { upcoming = d; if (releases) render(); }).catch(() => {});
 // the early notes are shown here in the layout of the later ones; GitHub keeps them as published
 Promise.all([fetch('releases.json', { cache: 'no-cache' }).then(r => r.json()),

@@ -5668,61 +5668,242 @@
           ],
           "title_fr": "Raids",
           "title_zh": "团队副本"
-        },
+        }
+      ],
+      "title_fr": "Donjons et raids",
+      "title_zh": "地下城与团队副本",
+      "layout": "hero",
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/achievement_dungeon_blackrookhold.jpg",
+      "era": "legion"
+    },
+    {
+      "title": "Timewalking",
+      "title_fr": "Marcheurs du temps",
+      "title_zh": "时光漫游",
+      "layout": "hero",
+      "icon": "images/systemes/spell_holy_borrowedtime.jpg",
+      "era": "legion",
+      "id": "timewalking",
+      "groups": [
         {
-          "title": "Timewalking",
+          "title": "The Burning Crusade",
           "items": [
             {
-              "name": "Burning Crusade dungeons",
+              "name": "The Arcatraz",
               "status": "untested",
-              "name_fr": "Donjons de Burning Crusade",
-              "name_zh": "燃烧的远征地下城",
+              "name_fr": "L’Arcatraz",
+              "image": "images/marcheurs/tempestkeep.jpg",
               "patch": "7.0"
             },
             {
-              "name": "Wrath of the Lich King dungeons",
+              "name": "The Black Morass",
               "status": "untested",
-              "name_fr": "Donjons de Wrath of the Lich King",
-              "name_zh": "巫妖王之怒地下城",
+              "name_fr": "Le Noir Marécage",
+              "image": "images/marcheurs/cavernsoftime.jpg",
               "patch": "7.0"
             },
             {
-              "name": "Cataclysm dungeons",
+              "name": "Mana-Tombs",
               "status": "untested",
-              "name_fr": "Donjons de Cataclysm",
-              "name_zh": "大地的裂变地下城",
+              "name_fr": "Tombes-mana",
+              "image": "images/marcheurs/auchindoun.jpg",
               "patch": "7.0"
             },
             {
-              "name": "Mists of Pandaria dungeons",
+              "name": "The Shattered Halls",
               "status": "untested",
-              "name_fr": "Donjons de Mists of Pandaria",
-              "name_zh": "熊猫人之谜地下城",
+              "name_fr": "Les Salles brisées",
+              "image": "images/marcheurs/hellfirecitadel.jpg",
+              "patch": "7.0"
+            },
+            {
+              "name": "The Slave Pens",
+              "status": "untested",
+              "name_fr": "Les Enclos aux esclaves",
+              "image": "images/marcheurs/coilfangreservoir.jpg",
+              "patch": "7.0"
+            },
+            {
+              "name": "Magisters’ Terrace",
+              "status": "untested",
+              "name_fr": "Terrasse des Magistères",
+              "image": "images/marcheurs/magistersterrace.jpg",
+              "patch": "7.0"
+            },
+            {
+              "name": "Black Temple (raid)",
+              "status": "untested",
+              "name_fr": "Temple noir (raid)",
+              "image": "images/marcheurs/blacktemple.jpg",
+              "planned": true,
+              "patch": "7.2.5"
+            }
+          ]
+        },
+        {
+          "title": "Wrath of the Lich King",
+          "items": [
+            {
+              "name": "Ahn’kahet: The Old Kingdom",
+              "status": "untested",
+              "name_fr": "Ahn’kahet : l’Ancien royaume",
+              "image": "images/marcheurs/ahnkahettheoldkingdom.jpg",
+              "patch": "7.0"
+            },
+            {
+              "name": "Gundrak",
+              "status": "untested",
+              "name_fr": "Gundrak",
+              "image": "images/marcheurs/gundrak.jpg",
+              "patch": "7.0"
+            },
+            {
+              "name": "Halls of Lightning",
+              "status": "untested",
+              "name_fr": "Les salles de Foudre",
+              "image": "images/marcheurs/hallsoflightning.jpg",
+              "patch": "7.0"
+            },
+            {
+              "name": "The Nexus",
+              "status": "untested",
+              "name_fr": "Le Nexus",
+              "image": "images/marcheurs/thenexus.jpg",
+              "patch": "7.0"
+            },
+            {
+              "name": "Utgarde Pinnacle",
+              "status": "untested",
+              "name_fr": "Cime d’Utgarde",
+              "image": "images/marcheurs/utgardepinnacle.jpg",
+              "patch": "7.0"
+            },
+            {
+              "name": "Pit of Saron",
+              "status": "untested",
+              "name_fr": "Fosse de Saron",
+              "image": "images/marcheurs/pitofsaron.jpg",
+              "patch": "7.0"
+            },
+            {
+              "name": "Ulduar (raid)",
+              "status": "untested",
+              "name_fr": "Ulduar (raid)",
+              "image": "images/marcheurs/ulduar.jpg",
+              "planned": true,
+              "patch": "7.3.5"
+            }
+          ]
+        },
+        {
+          "title": "Cataclysm",
+          "items": [
+            {
+              "name": "The Vortex Pinnacle",
+              "status": "untested",
+              "name_fr": "La cime du Vortex",
+              "image": "images/marcheurs/thevortexpinnacle.jpg",
+              "patch": "7.0"
+            },
+            {
+              "name": "The Stonecore",
+              "status": "untested",
+              "name_fr": "Le Cœur-de-Pierre",
+              "image": "images/marcheurs/thestonecore.jpg",
+              "patch": "7.0"
+            },
+            {
+              "name": "Grim Batol",
+              "status": "untested",
+              "name_fr": "Grim Batol",
+              "image": "images/marcheurs/grimbatol.jpg",
+              "patch": "7.0"
+            },
+            {
+              "name": "Throne of the Tides",
+              "status": "untested",
+              "name_fr": "Trône des marées",
+              "image": "images/marcheurs/throneofthetides.jpg",
+              "patch": "7.0"
+            },
+            {
+              "name": "Lost City of the Tol’vir",
+              "status": "untested",
+              "name_fr": "Cité perdue des Tol’vir",
+              "patch": "7.0"
+            },
+            {
+              "name": "End Time",
+              "status": "untested",
+              "name_fr": "La Fin des temps",
+              "image": "images/marcheurs/endtime.jpg",
+              "patch": "7.0"
+            }
+          ]
+        },
+        {
+          "title": "Mists of Pandaria",
+          "items": [
+            {
+              "name": "Gate of the Setting Sun",
+              "status": "untested",
+              "name_fr": "Porte du Soleil couchant",
+              "image": "images/marcheurs/gateofthesettingsun.jpg",
               "planned": true,
               "patch": "7.1.5"
             },
             {
-              "name": "Black Temple",
+              "name": "Siege of Niuzao Temple",
               "status": "untested",
-              "name_fr": "Temple noir",
-              "name_zh": "黑暗神殿",
+              "name_fr": "Siège du temple de Niuzao",
               "planned": true,
-              "patch": "7.2.5"
+              "patch": "7.1.5"
             },
             {
-              "name": "Ulduar",
+              "name": "Stormstout Brewery",
               "status": "untested",
-              "name_fr": "Ulduar",
-              "name_zh": "奥杜尔",
+              "name_fr": "Brasserie Brune d’Orage",
+              "image": "images/marcheurs/stormstoutbrewery.jpg",
               "planned": true,
-              "patch": "7.3.5"
+              "patch": "7.1.5"
+            },
+            {
+              "name": "Mogu’shan Palace",
+              "status": "untested",
+              "name_fr": "Palais Mogu’shan",
+              "image": "images/marcheurs/mogushanpalace.jpg",
+              "planned": true,
+              "patch": "7.1.5"
+            },
+            {
+              "name": "Shado-Pan Monastery",
+              "status": "untested",
+              "name_fr": "Monastère des Pandashan",
+              "planned": true,
+              "patch": "7.1.5"
+            },
+            {
+              "name": "Temple of the Jade Serpent",
+              "status": "untested",
+              "name_fr": "Temple du Serpent de jade",
+              "image": "images/marcheurs/templeofthejadeserpent.jpg",
+              "planned": true,
+              "patch": "7.1.5"
             }
-          ],
-          "title_fr": "Marcheurs du temps",
-          "title_zh": "时光漫游"
-        },
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Scenarios",
+      "title_fr": "Scénarios",
+      "title_zh": "场景战役",
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/achievement_dungeon_theviolethold.jpg",
+      "era": "legion",
+      "id": "scenarios",
+      "groups": [
         {
-          "title": "Scenarios",
+          "title": null,
           "items": [
             {
               "name": "The Deaths of Chromie",
@@ -5734,16 +5915,9 @@
               "planned": true,
               "patch": "7.2.5"
             }
-          ],
-          "title_fr": "Scénarios",
-          "title_zh": "场景战役"
+          ]
         }
-      ],
-      "title_fr": "Donjons et raids",
-      "title_zh": "地下城与团队副本",
-      "layout": "hero",
-      "icon": "https://wow.zamimg.com/images/wow/icons/large/achievement_dungeon_blackrookhold.jpg",
-      "era": "legion"
+      ]
     },
     {
       "title": "World bosses",

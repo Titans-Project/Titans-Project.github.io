@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "sections": [
     {
       "title": "Systems",
@@ -5312,7 +5312,6 @@
               "name_fr": "Le Cauchemar d’émeraude",
               "name_zh": "翡翠梦魇",
               "image": "images/instances/the-emerald-nightmare.jpg",
-              "planned": true,
               "patch": "7.0"
             },
             {

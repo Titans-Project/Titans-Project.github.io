@@ -5830,6 +5830,7 @@
               "name": "Lost City of the Tol’vir",
               "status": "untested",
               "name_fr": "Cité perdue des Tol’vir",
+              "image": "images/marcheurs/lostcityofthetolvir.jpg",
               "patch": "7.0"
             },
             {
@@ -5856,6 +5857,7 @@
               "name": "Siege of Niuzao Temple",
               "status": "untested",
               "name_fr": "Siège du temple de Niuzao",
+              "image": "images/marcheurs/siegeofniuzaotemple.jpg",
               "planned": true,
               "patch": "7.1.5"
             },
@@ -5879,6 +5881,7 @@
               "name": "Shado-Pan Monastery",
               "status": "untested",
               "name_fr": "Monastère des Pandashan",
+              "image": "images/marcheurs/shadopanmonastery.jpg",
               "planned": true,
               "patch": "7.1.5"
             },

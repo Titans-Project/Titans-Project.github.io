@@ -1,5 +1,15 @@
 {
  "updated": "2026-12-04",
+ "dev": {
+  "en": "Current development",
+  "fr": "Développement en cours",
+  "zh": "当前开发"
+ },
+ "soon": {
+  "en": "Coming later",
+  "fr": "À venir",
+  "zh": "即将推出"
+ },
  "blocks": {
   "new": {
    "en": "What opens",
@@ -22,9 +32,9 @@
    "id": "7-0",
    "tier": "7.0",
    "name": {
-    "en": "Launch",
-    "fr": "Lancement",
-    "zh": "上线"
+    "en": "Legion",
+    "fr": "Legion",
+    "zh": "军团再临"
    },
    "blocks": {
     "new": [
@@ -655,7 +665,8 @@
       ]
      }
     ]
-   }
+   },
+   "state": "dev"
   },
   {
    "id": "7-1",
@@ -1057,7 +1068,8 @@
       ]
      }
     ]
-   }
+   },
+   "state": "soon"
   },
   {
    "id": "7-1-5",
@@ -1299,7 +1311,8 @@
       ]
      }
     ]
-   }
+   },
+   "state": "soon"
   },
   {
    "id": "7-2",
@@ -1871,7 +1884,8 @@
       ]
      }
     ]
-   }
+   },
+   "state": "soon"
   },
   {
    "id": "7-2-5",
@@ -2108,7 +2122,8 @@
       ]
      }
     ]
-   }
+   },
+   "state": "soon"
   },
   {
    "id": "7-3",
@@ -2734,7 +2749,8 @@
       ]
      }
     ]
-   }
+   },
+   "state": "soon"
   },
   {
    "id": "7-3-5",
@@ -2976,7 +2992,8 @@
       ]
      }
     ]
-   }
+   },
+   "state": "soon"
   }
  ]
 }

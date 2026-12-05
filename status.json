@@ -1581,10 +1581,11 @@
             },
             {
               "name": "Demon Noggin",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Tête de démon",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/ability_warlock_demonicempowerment.jpg",
-              "wowhead": "item=147312"
+              "wowhead": "item=147312",
+              "new": "2026-12-05"
             },
             {
               "name": "Dimensional Ripper - Area 52",
@@ -1679,10 +1680,11 @@
             },
             {
               "name": "Emerald Winds",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Vents d'émeraude",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_herb_felblossom.jpg",
-              "wowhead": "item=139773"
+              "wowhead": "item=139773",
+              "new": "2026-12-05"
             },
             {
               "name": "Enchanted Bobber",
@@ -1994,10 +1996,11 @@
             },
             {
               "name": "Gamon's Braid",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Tresse de Gamon",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_pelt_15.jpg",
-              "wowhead": "item=118937"
+              "wowhead": "item=118937",
+              "new": "2026-12-05"
             },
             {
               "name": "Gastropod Shell",
@@ -2676,10 +2679,11 @@
             },
             {
               "name": "Moonfang Shroud",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Voile de Croc-de-Lune",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/ability_mount_whitedirewolf.jpg",
-              "wowhead": "item=101571"
+              "wowhead": "item=101571",
+              "new": "2026-12-05"
             },
             {
               "name": "Moonfang's Paw",
@@ -2918,10 +2922,11 @@
             },
             {
               "name": "Path of Elothir",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Voie d'Elothir",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_holiday_summerfest_petals.jpg",
-              "wowhead": "item=130158"
+              "wowhead": "item=130158",
+              "new": "2026-12-05"
             },
             {
               "name": "Pendant of the Scarab Storm",
@@ -3330,10 +3335,11 @@
             },
             {
               "name": "Shoe Shine Kit",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Trousse de brillant à chaussures",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_box_04.jpg",
-              "wowhead": "item=129055"
+              "wowhead": "item=129055",
+              "new": "2026-12-05"
             },
             {
               "name": "Shushen's Spittoon",
@@ -3591,10 +3597,11 @@
             },
             {
               "name": "Tadpole Cloudseeder",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Têtard pond-nuages",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_wand_22.jpg",
-              "wowhead": "item=136935"
+              "wowhead": "item=136935",
+              "new": "2026-12-05"
             },
             {
               "name": "Tasty Talador Lunch",
@@ -3870,10 +3877,11 @@
             },
             {
               "name": "Turnip Paint \"Gun\"",
-              "status": "untested",
+              "status": "working",
               "name_fr": "« Fusil » à peinture pour navet",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_food_41.jpg",
-              "wowhead": "item=88377"
+              "wowhead": "item=88377",
+              "new": "2026-12-05"
             },
             {
               "name": "Turnip Punching Bag",
@@ -3997,10 +4005,11 @@
             },
             {
               "name": "Walking Kalimdor with the Earthmother",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Visite de Kalimdor aux côtés de la Terre-Mère",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_misc_map09.jpg",
-              "wowhead": "item=150744"
+              "wowhead": "item=150744",
+              "new": "2026-12-05"
             },
             {
               "name": "Wand of Simulated Life",
@@ -4075,10 +4084,11 @@
             },
             {
               "name": "Will of Northrend",
-              "status": "untested",
+              "status": "working",
               "name_fr": "Volonté du Norfendre",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_jewelry_trinket_04.jpg",
-              "wowhead": "item=129938"
+              "wowhead": "item=129938",
+              "new": "2026-12-05"
             },
             {
               "name": "Wind-Up Train Wrecker",
@@ -4236,6 +4246,16 @@
               "note_zh": "基础代码已就绪，尚未测试",
               "icon": "images/autres/spell_nature_callstorm.jpg",
               "planned": true
+            },
+            {
+              "name": "Alcaz Island revamp",
+              "status": "untested",
+              "name_fr": "Refonte de l’île d’Alcaz",
+              "detail": "Dustwallow Marsh: Doctor Weavil, mechanical hunter pets",
+              "detail_fr": "Marécage d’Âprefange : Docteur Dément, familiers mécaniques de chasseur",
+              "planned": true,
+              "patch": "7.1",
+              "detail_zh": "尘泥沼泽：韦维尔博士、机械猎人宠物"
             }
           ]
         },
@@ -4363,15 +4383,6 @@
               "detail_zh": "破碎海滩的裂口",
               "planned": true,
               "patch": "7.2"
-            },
-            {
-              "name": "Alcaz Island revamp",
-              "status": "untested",
-              "name_fr": "Refonte de l’île d’Alcaz",
-              "detail": "Doctor Weavil, mechanical hunter pets",
-              "detail_fr": "Docteur Dément, familiers mécaniques de chasseur",
-              "planned": true,
-              "patch": "7.1"
             }
           ]
         },
@@ -5308,7 +5319,10 @@
               "name_fr": "Silithus : la Plaie",
               "wowhead": "storyline/silithus-la-plaie-576",
               "planned": true,
-              "patch": "7.3.5"
+              "patch": "7.3.5",
+              "detail": "May not work yet, to be reworked for the release",
+              "detail_fr": "Peut ne pas fonctionner, à retravailler pour la release",
+              "detail_zh": "可能尚无法正常运行，需在正式版前重做"
             }
           ],
           "title_fr": "Silithus"

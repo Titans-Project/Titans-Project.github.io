@@ -667,6 +667,21 @@
               "icon": "https://wow.zamimg.com/images/wow/icons/large/trade_archaeology.jpg"
             }
           ]
+        },
+        {
+          "title": "Profession quests",
+          "items": [
+            {
+              "name": "Engineering: Builder's Favor",
+              "status": "untested",
+              "name_fr": "Ingénierie : Faveur du constructeur",
+              "wowhead": "quest=46119",
+              "planned": true,
+              "patch": "7.1.5"
+            }
+          ],
+          "title_fr": "Quêtes de métier",
+          "title_zh": "专业任务"
         }
       ],
       "era": "general"
@@ -4260,6 +4275,14 @@
               "name_zh": "死亡矿井宠物对战地下城",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/inv_pet_achievement_win5000pvp.jpg",
               "planned": true
+            },
+            {
+              "name": "Raiding with Leashes IV",
+              "status": "untested",
+              "name_fr": "Raid de mascottes IV",
+              "wowhead": "achievement=11320",
+              "planned": true,
+              "patch": "7.1"
             }
           ]
         }
@@ -4275,25 +4298,6 @@
       "title_zh": "破碎群岛",
       "icon": "https://wow.zamimg.com/images/wow/icons/large/achievement_zone_brokenshore.jpg",
       "groups": [
-        {
-          "title": "Legion introduction",
-          "title_fr": "Introduction de Legion",
-          "title_zh": "军团再临介绍",
-          "items": [
-            {
-              "name": "Assault on the Broken Shore (scenario)",
-              "status": "partial",
-              "name_fr": "Assaut sur le rivage Brisé (scénario)",
-              "name_zh": "突袭破碎海滩（场景战役）"
-            },
-            {
-              "name": "Arrival in Dalaran",
-              "status": "working",
-              "name_fr": "Arrivée à Dalaran",
-              "name_zh": "抵达达拉然"
-            }
-          ]
-        },
         {
           "title": "Zones",
           "title_fr": "Zones",
@@ -4357,7 +4361,17 @@
               "detail": "Breach of the Broken Shore",
               "detail_fr": "Percée sur le rivage Brisé",
               "detail_zh": "破碎海滩的裂口",
+              "planned": true,
               "patch": "7.2"
+            },
+            {
+              "name": "Alcaz Island revamp",
+              "status": "untested",
+              "name_fr": "Refonte de l’île d’Alcaz",
+              "detail": "Doctor Weavil, mechanical hunter pets",
+              "detail_fr": "Docteur Dément, familiers mécaniques de chasseur",
+              "planned": true,
+              "patch": "7.1"
             }
           ]
         },
@@ -4366,20 +4380,6 @@
           "title_fr": "Suramar",
           "title_zh": "苏拉玛",
           "items": [
-            {
-              "name": "Nightfallen campaign",
-              "status": "untested",
-              "name_fr": "Campagne des Souffrenuit",
-              "name_zh": "夜落精灵战役",
-              "patch": "7.0"
-            },
-            {
-              "name": "Insurrection",
-              "status": "untested",
-              "name_fr": "Insurrection",
-              "name_zh": "起义",
-              "patch": "7.1"
-            },
             {
               "name": "Suramar City: disguises and guards",
               "status": "untested",
@@ -4393,43 +4393,6 @@
               "name_fr": "Mana ancien et lignes telluriques",
               "name_zh": "远古魔力与魔力线",
               "patch": "7.0"
-            },
-            {
-              "name": "Shal'Aran and the Nightfallen reputation",
-              "status": "untested",
-              "name_fr": "Shal'Aran et la réputation des Souffrenuit",
-              "name_zh": "沙拉兰与夜落精灵声望",
-              "patch": "7.0"
-            }
-          ]
-        },
-        {
-          "title": "World quests",
-          "title_fr": "Expéditions",
-          "title_zh": "世界任务",
-          "items": [
-            {
-              "name": "Emissaries",
-              "status": "working",
-              "name_fr": "Émissaires",
-              "name_zh": "使者",
-              "patch": "7.0"
-            },
-            {
-              "name": "Emissary – Legionfall",
-              "status": "untested",
-              "name_fr": "Émissaire – Déclin de la Légion",
-              "name_zh": "使者 – 军团陨落",
-              "planned": true,
-              "patch": "7.2"
-            },
-            {
-              "name": "Emissaries – Argus",
-              "status": "untested",
-              "name_fr": "Émissaires – Argus",
-              "name_zh": "使者 – 阿古斯",
-              "planned": true,
-              "patch": "7.3"
             }
           ]
         }
@@ -5128,6 +5091,344 @@
       "era": "legion"
     },
     {
+      "title": "Story and questlines",
+      "title_fr": "Histoire et suites de quêtes",
+      "title_zh": "剧情与任务线",
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/achievement_quests_completed_08.jpg",
+      "era": "legion",
+      "id": "story-and-questlines",
+      "groups": [
+        {
+          "title": "Legion introduction",
+          "items": [
+            {
+              "name": "Assault on the Broken Shore (scenario)",
+              "status": "partial",
+              "name_fr": "Assaut sur le rivage Brisé (scénario)",
+              "name_zh": "突袭破碎海滩（场景战役）"
+            },
+            {
+              "name": "Arrival in Dalaran",
+              "status": "working",
+              "name_fr": "Arrivée à Dalaran",
+              "name_zh": "抵达达拉然"
+            }
+          ],
+          "title_fr": "Introduction de Legion",
+          "title_zh": "军团再临介绍"
+        },
+        {
+          "title": "Suramar campaign",
+          "items": [
+            {
+              "name": "Nightfallen campaign",
+              "status": "untested",
+              "name_fr": "Campagne des Souffrenuit",
+              "name_zh": "夜落精灵战役",
+              "patch": "7.0"
+            },
+            {
+              "name": "Insurrection",
+              "status": "untested",
+              "name_fr": "Insurrection",
+              "name_zh": "起义",
+              "planned": true,
+              "patch": "7.1"
+            }
+          ],
+          "title_fr": "Campagne de Suramar",
+          "title_zh": "苏拉玛战役"
+        },
+        {
+          "title": "Class hall",
+          "items": [
+            {
+              "name": "Part 1: main campaign",
+              "status": "untested",
+              "name_fr": "Partie 1 : campagne principale",
+              "name_zh": "第一部分：主线战役",
+              "patch": "7.0"
+            },
+            {
+              "name": "Part 2: Champions of Legionfall",
+              "status": "untested",
+              "name_fr": "Partie 2 : Champions du Déclin",
+              "name_zh": "第二部分",
+              "wowhead": "quest=47137",
+              "planned": true,
+              "patch": "7.2"
+            },
+            {
+              "name": "Part 3: class mount",
+              "status": "untested",
+              "name_fr": "Partie 3 : monture de classe",
+              "name_zh": "第三部分：职业坐骑",
+              "planned": true,
+              "patch": "7.2"
+            }
+          ],
+          "title_fr": "Domaine de classe",
+          "title_zh": "职业大厅"
+        },
+        {
+          "title": "Broken Isles questlines",
+          "items": [
+            {
+              "name": "Karazhan attunement",
+              "status": "untested",
+              "name_fr": "Harmonisation de Karazhan",
+              "wowhead": "storyline/retour-%C3%A0-karazhan-294",
+              "planned": true,
+              "patch": "7.1"
+            },
+            {
+              "name": "The Conquest of Helya",
+              "status": "untested",
+              "name_fr": "La conquête de Helya",
+              "wowhead": "quest=44721",
+              "planned": true,
+              "patch": "7.1"
+            },
+            {
+              "name": "The Hunt for Illidan Stormrage",
+              "status": "untested",
+              "name_fr": "La traque d'Illidan Hurlorage",
+              "wowhead": "storyline/la-traque-d-illidan-hurlorage-336",
+              "planned": true,
+              "patch": "7.1"
+            },
+            {
+              "name": "Falcosaurs: pet and mount",
+              "status": "untested",
+              "name_fr": "Falcosaures : mascotte et monture",
+              "planned": true,
+              "patch": "7.1"
+            },
+            {
+              "name": "Mage Tower and the Council of Six (artifact traits)",
+              "status": "untested",
+              "name_fr": "Tour des mages et conseil des Six (traits de l’arme)",
+              "wowhead": "quest=47000",
+              "planned": true,
+              "patch": "7.2"
+            },
+            {
+              "name": "Cathedral of Eternal Night: Altar of the Aegis",
+              "status": "untested",
+              "name_fr": "Cathédrale de la Nuit Éternelle : l’autel de l’Égide",
+              "wowhead": "quest=46244",
+              "planned": true,
+              "patch": "7.2"
+            }
+          ],
+          "title_fr": "Suites de quêtes des îles Brisées"
+        },
+        {
+          "title": "Vridiel and the titan essences",
+          "items": [
+            {
+              "name": "Touch of a Titan",
+              "status": "untested",
+              "name_fr": "L’essence d’un titan",
+              "wowhead": "quest=45352",
+              "planned": true,
+              "patch": "7.1.5"
+            },
+            {
+              "name": "Unsettled Power",
+              "status": "untested",
+              "name_fr": "Pouvoir déstabilisé",
+              "wowhead": "quest=47790",
+              "planned": true,
+              "patch": "7.2.5"
+            },
+            {
+              "name": "Awoken Titan Essence",
+              "status": "untested",
+              "name_fr": "Essence de titan éveillée",
+              "wowhead": "item=154879",
+              "planned": true,
+              "patch": "7.3"
+            },
+            {
+              "name": "Purified Titan Essence",
+              "status": "untested",
+              "name_fr": "Essence de titan purifiée",
+              "wowhead": "item=157796",
+              "planned": true,
+              "patch": "7.3.5"
+            }
+          ],
+          "title_fr": "Vridiel et les essences de titan"
+        },
+        {
+          "title": "Argus questlines",
+          "items": [
+            {
+              "name": "Argus campaign",
+              "status": "untested",
+              "name_fr": "Campagne d’Argus",
+              "wowhead": "storyline/cap-sur-argus-346",
+              "planned": true,
+              "patch": "7.3"
+            },
+            {
+              "name": "Invasion points introduction",
+              "status": "untested",
+              "name_fr": "Introduction des points d’invasion",
+              "wowhead": "quest=48461",
+              "planned": true,
+              "patch": "7.3"
+            },
+            {
+              "name": "Seat of the Triumvirate: Crest of Knowledge",
+              "status": "untested",
+              "name_fr": "Siège du triumvirat : le cimier de la Connaissance",
+              "wowhead": "quest=47654",
+              "planned": true,
+              "patch": "7.3"
+            },
+            {
+              "name": "Antorus, the Burning Throne: access and the death of a Titan",
+              "status": "untested",
+              "name_fr": "Antorus, le Trône ardent : accès et mort d’un Titan",
+              "wowhead": "quest=49014",
+              "planned": true,
+              "patch": "7.3"
+            }
+          ],
+          "title_fr": "Suites de quêtes d’Argus"
+        },
+        {
+          "title": "Silithus",
+          "items": [
+            {
+              "name": "Silithus: The Wound",
+              "status": "untested",
+              "name_fr": "Silithus : la Plaie",
+              "wowhead": "storyline/silithus-la-plaie-576",
+              "planned": true,
+              "patch": "7.3.5"
+            }
+          ],
+          "title_fr": "Silithus"
+        }
+      ]
+    },
+    {
+      "title": "World quests and reputations",
+      "title_fr": "Expéditions et réputations",
+      "title_zh": "世界任务与声望",
+      "icon": "https://wow.zamimg.com/images/wow/icons/large/achievement_reputation_01.jpg",
+      "era": "legion",
+      "id": "world-quests-and-reputations",
+      "groups": [
+        {
+          "title": "World quests",
+          "items": [
+            {
+              "name": "Emissaries",
+              "status": "working",
+              "name_fr": "Émissaires",
+              "name_zh": "使者",
+              "patch": "7.0"
+            },
+            {
+              "name": "Emissary – Legionfall",
+              "status": "untested",
+              "name_fr": "Émissaire – Déclin de la Légion",
+              "name_zh": "使者 – 军团陨落",
+              "planned": true,
+              "patch": "7.2"
+            },
+            {
+              "name": "Emissaries – Argus",
+              "status": "untested",
+              "name_fr": "Émissaires – Argus",
+              "name_zh": "使者 – 阿古斯",
+              "planned": true,
+              "patch": "7.3"
+            },
+            {
+              "name": "Helya's troops",
+              "status": "untested",
+              "name_fr": "Troupes de Hel",
+              "planned": true,
+              "patch": "7.1"
+            },
+            {
+              "name": "Falcosaur invasions",
+              "status": "untested",
+              "name_fr": "Invasions de falcosaures",
+              "planned": true,
+              "patch": "7.1"
+            },
+            {
+              "name": "Broken Shore world quests",
+              "status": "untested",
+              "name_fr": "Expéditions du Rivage Brisé",
+              "planned": true,
+              "patch": "7.2"
+            },
+            {
+              "name": "Argus world quests",
+              "status": "untested",
+              "name_fr": "Expéditions d’Argus",
+              "planned": true,
+              "patch": "7.3"
+            }
+          ],
+          "title_fr": "Expéditions",
+          "title_zh": "世界任务"
+        },
+        {
+          "title": "Reputations",
+          "items": [
+            {
+              "name": "Shal'Aran and the Nightfallen reputation",
+              "status": "untested",
+              "name_fr": "Shal'Aran et la réputation des Souffrenuit",
+              "name_zh": "沙拉兰与夜落精灵声望",
+              "patch": "7.0"
+            },
+            {
+              "name": "Talon's Vengeance",
+              "status": "broken",
+              "name_fr": "Serre vengeresse",
+              "detail": "Not available yet",
+              "detail_fr": "Pas encore disponible",
+              "wowhead": "faction=2018",
+              "planned": true,
+              "patch": "7.1"
+            },
+            {
+              "name": "Armies of Legionfall",
+              "status": "untested",
+              "name_fr": "Armées du Déclin de la Légion",
+              "planned": true,
+              "patch": "7.2"
+            },
+            {
+              "name": "Army of the Light",
+              "status": "untested",
+              "name_fr": "Armée de la Lumière",
+              "planned": true,
+              "patch": "7.3"
+            },
+            {
+              "name": "Argussian Reach",
+              "status": "untested",
+              "name_fr": "Front argusséen",
+              "planned": true,
+              "patch": "7.3"
+            }
+          ],
+          "title_fr": "Réputations",
+          "title_zh": "声望"
+        }
+      ]
+    },
+    {
       "title": "Argus",
       "title_fr": "Argus",
       "title_zh": "阿古斯",
@@ -5353,6 +5654,75 @@
           ],
           "title_fr": "Raids",
           "title_zh": "团队副本"
+        },
+        {
+          "title": "Timewalking",
+          "items": [
+            {
+              "name": "Burning Crusade dungeons",
+              "status": "untested",
+              "name_fr": "Donjons de Burning Crusade",
+              "name_zh": "燃烧的远征地下城",
+              "patch": "7.0"
+            },
+            {
+              "name": "Wrath of the Lich King dungeons",
+              "status": "untested",
+              "name_fr": "Donjons de Wrath of the Lich King",
+              "name_zh": "巫妖王之怒地下城",
+              "patch": "7.0"
+            },
+            {
+              "name": "Cataclysm dungeons",
+              "status": "untested",
+              "name_fr": "Donjons de Cataclysm",
+              "name_zh": "大地的裂变地下城",
+              "patch": "7.0"
+            },
+            {
+              "name": "Mists of Pandaria dungeons",
+              "status": "untested",
+              "name_fr": "Donjons de Mists of Pandaria",
+              "name_zh": "熊猫人之谜地下城",
+              "planned": true,
+              "patch": "7.1.5"
+            },
+            {
+              "name": "Black Temple",
+              "status": "untested",
+              "name_fr": "Temple noir",
+              "name_zh": "黑暗神殿",
+              "planned": true,
+              "patch": "7.2.5"
+            },
+            {
+              "name": "Ulduar",
+              "status": "untested",
+              "name_fr": "Ulduar",
+              "name_zh": "奥杜尔",
+              "planned": true,
+              "patch": "7.3.5"
+            }
+          ],
+          "title_fr": "Marcheurs du temps",
+          "title_zh": "时光漫游"
+        },
+        {
+          "title": "Scenarios",
+          "items": [
+            {
+              "name": "The Deaths of Chromie",
+              "status": "broken",
+              "name_fr": "Les morts de Chromie",
+              "detail": "Not available yet",
+              "detail_fr": "Pas encore disponible",
+              "wowhead": "quest=47906",
+              "planned": true,
+              "patch": "7.2.5"
+            }
+          ],
+          "title_fr": "Scénarios",
+          "title_zh": "场景战役"
         }
       ],
       "title_fr": "Donjons et raids",
@@ -5603,7 +5973,8 @@
               "desc": "The Legion invades Azsuna, Val'sharah, Highmountain and Stormheim in turn: world quests, a scenario and a final commander to bring down.",
               "desc_fr": "La Légion envahit tour à tour Azsuna, Val'sharah, Haut-Roc et Tornheim : expéditions, scénario et commandant final à abattre.",
               "desc_zh": "军团依次入侵阿苏纳、瓦尔莎拉、至高岭和风暴峡湾：包含世界任务、一个场景战役，以及需要击败的最终指挥官。",
-              "patch": "7.0"
+              "planned": true,
+              "patch": "7.2"
             },
             {
               "name": "Sentinax – Broken Shore",

@@ -213,74 +213,6 @@
       "era": "general"
     },
     {
-      "title": "Allied races",
-      "title_fr": "Races alliées",
-      "title_zh": "同盟种族",
-      "icon": "images/races/lightforged.png",
-      "layout": "races",
-      "groups": [
-        {
-          "title": "Void Elf",
-          "title_fr": "Elfe du Vide",
-          "title_zh": "虚空精灵",
-          "items": [
-            {
-              "name": "Recruitment scenario",
-              "status": "working",
-              "new": "2026-12-03",
-              "name_fr": "Scénario de recrutement",
-              "name_zh": "招募场景",
-              "icon": "images/races/voidelf.png"
-            }
-          ]
-        },
-        {
-          "title": "Lightforged Draenei",
-          "title_fr": "Draeneï sancteforgé",
-          "title_zh": "光铸德莱尼",
-          "items": [
-            {
-              "name": "Recruitment scenario",
-              "status": "working",
-              "new": "2026-12-03",
-              "name_fr": "Scénario de recrutement",
-              "name_zh": "招募场景",
-              "icon": "images/races/lightforged.png"
-            }
-          ]
-        },
-        {
-          "title": "Highmountain Tauren",
-          "title_fr": "Tauren de Haut-Roc",
-          "title_zh": "至高岭牛头人",
-          "items": [
-            {
-              "name": "Recruitment scenario",
-              "status": "progress",
-              "name_fr": "Scénario de recrutement",
-              "name_zh": "招募场景",
-              "icon": "images/races/highmountain.png"
-            }
-          ]
-        },
-        {
-          "title": "Nightborne",
-          "title_fr": "Sacrenuit",
-          "title_zh": "夜之子",
-          "items": [
-            {
-              "name": "Recruitment scenario",
-              "status": "progress",
-              "name_fr": "Scénario de recrutement",
-              "name_zh": "招募场景",
-              "icon": "images/races/nightborne.png"
-            }
-          ]
-        }
-      ],
-      "era": "general"
-    },
-    {
       "title": "Classes and talents",
       "groups": [
         {
@@ -5495,6 +5427,74 @@
               "status": "broken",
               "name_fr": "Creuset de Lumière-du-Néant (reliques)",
               "name_zh": "虚空之光熔炉（圣物）"
+            }
+          ]
+        }
+      ],
+      "era": "legion"
+    },
+    {
+      "title": "Allied races",
+      "title_fr": "Races alliées",
+      "title_zh": "同盟种族",
+      "icon": "images/races/lightforged.png",
+      "layout": "races",
+      "groups": [
+        {
+          "title": "Void Elf",
+          "title_fr": "Elfe du Vide",
+          "title_zh": "虚空精灵",
+          "items": [
+            {
+              "name": "Recruitment scenario",
+              "status": "working",
+              "new": "2026-12-03",
+              "name_fr": "Scénario de recrutement",
+              "name_zh": "招募场景",
+              "icon": "images/races/voidelf.png"
+            }
+          ]
+        },
+        {
+          "title": "Lightforged Draenei",
+          "title_fr": "Draeneï sancteforgé",
+          "title_zh": "光铸德莱尼",
+          "items": [
+            {
+              "name": "Recruitment scenario",
+              "status": "working",
+              "new": "2026-12-03",
+              "name_fr": "Scénario de recrutement",
+              "name_zh": "招募场景",
+              "icon": "images/races/lightforged.png"
+            }
+          ]
+        },
+        {
+          "title": "Highmountain Tauren",
+          "title_fr": "Tauren de Haut-Roc",
+          "title_zh": "至高岭牛头人",
+          "items": [
+            {
+              "name": "Recruitment scenario",
+              "status": "progress",
+              "name_fr": "Scénario de recrutement",
+              "name_zh": "招募场景",
+              "icon": "images/races/highmountain.png"
+            }
+          ]
+        },
+        {
+          "title": "Nightborne",
+          "title_fr": "Sacrenuit",
+          "title_zh": "夜之子",
+          "items": [
+            {
+              "name": "Recruitment scenario",
+              "status": "progress",
+              "name_fr": "Scénario de recrutement",
+              "name_zh": "招募场景",
+              "icon": "images/races/nightborne.png"
             }
           ]
         }

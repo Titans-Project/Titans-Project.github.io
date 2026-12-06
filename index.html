@@ -148,11 +148,24 @@ main { padding: 24px 0 56px; }
 .dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; flex: none; }
 
 /* word from the developer: a message bubble coming from the avatar */
-.dnote { display: flex; gap: 18px; align-items: flex-start; margin: 22px 0 0; }
-.dnote .av { flex: none; line-height: 0; border-radius: 50%; padding: 3px; background: linear-gradient(140deg, var(--accent), color-mix(in srgb, var(--accent) 25%, transparent)); box-shadow: var(--shadow); }
-.dnote img { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; background: var(--surface-2); border: 2px solid var(--bg); }
+.dnote { display: flex; gap: 18px; align-items: stretch; margin: 22px 0 0; }
+.dnote .avwrap { position: relative; flex: none; align-self: flex-start; width: 130px; height: 130px; }
+/* status: the round badge, ringed in orange like on GitHub, unfolds into a card from the corner of the photo */
+.dnote { --st: 46px; --warn: #d29922; }
+.dnote .stat { position: absolute; z-index: 5; left: calc(100% - var(--st) + 3px); top: calc(100% - var(--st) + 3px); width: var(--st); height: var(--st); display: flex; overflow: hidden; border-radius: calc(var(--st) / 2); background: var(--surface); border: 1px solid var(--warn); box-shadow: var(--shadow); cursor: pointer; outline: none;
+  transition: width .3s cubic-bezier(.3,.8,.3,1), height .3s cubic-bezier(.3,.8,.3,1), border-radius .3s ease, box-shadow .3s ease; animation: stat-call 2.8s ease-out 1.2s infinite; }
+.dnote .stat .e { flex: none; width: calc(var(--st) - 2px); height: calc(var(--st) - 2px); display: grid; place-items: center; font-size: 23px; line-height: 1; }
+.dnote .stat .txt { flex: none; width: 236px; padding: 8px 14px 0 4px; font-size: 13.5px; line-height: 1.45; color: var(--text); opacity: 0; transition: opacity .12s ease; }
+.dnote .stat .txt b { display: block; margin-bottom: 2px; font-size: 14px; }
+.dnote .stat:hover, .dnote .stat:focus { width: 300px; height: var(--h, 112px); border-radius: 14px; box-shadow: 0 10px 30px rgba(0,0,0,.45); animation: none; }
+.dnote .stat:hover .txt, .dnote .stat:focus .txt { opacity: 1; transition: opacity .2s ease .1s; }
+.dnote .stat:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@keyframes stat-call { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--warn) 70%, transparent); } 70%, 100% { box-shadow: 0 0 0 9px color-mix(in srgb, var(--warn) 0%, transparent); } }
+@media (prefers-reduced-motion: reduce) { .dnote .stat, .dnote .stat .txt { transition: none; animation: none; } }
+.dnote .av { position: absolute; inset: 0; display: block; line-height: 0; border-radius: 50%; }
+.dnote img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; background: var(--surface-2); border: 1px solid var(--line); }
 .dnote .bubble { position: relative; flex: 1; min-width: 0; padding: 14px 18px 16px; background: var(--accent-soft); border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); border-radius: 4px 16px 16px 16px; box-shadow: var(--shadow); }
-.dnote .bubble::before { content: ""; position: absolute; left: -8px; top: 20px; width: 14px; height: 14px; background: var(--accent-soft); border-left: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); border-bottom: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); transform: rotate(45deg); }
+.dnote .bubble::before { content: ""; position: absolute; left: -8px; top: 40px; width: 14px; height: 14px; background: var(--accent-soft); border-left: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); border-bottom: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); transform: rotate(45deg); }
 .dnote .who { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin-bottom: 8px; }
 .dnote .who a { font-weight: 700; font-size: 15px; color: var(--text); text-decoration: none; }
 .dnote .who a:hover { text-decoration: underline; }
@@ -161,7 +174,8 @@ main { padding: 24px 0 56px; }
 .dnote p { margin: 0; font-size: 15px; line-height: 1.55; color: var(--text); }
 @media (max-width: 600px) {
   .dnote { flex-direction: column; gap: 12px; }
-  .dnote img { width: 44px; height: 44px; }
+  .dnote { --av: 100px; --st: 38px; }
+  .dnote .avwrap { width: var(--av); height: var(--av); }
   .dnote .bubble { width: 100%; border-radius: 16px; }
   .dnote .bubble::before { left: 22px; top: -8px; border-left: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); border-bottom: 0; border-top: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); }
 }
@@ -515,6 +529,7 @@ const T = {
     search: 'Search a dungeon, a class, a holiday…',
     notelabel: 'Announcement', noterole: 'Developer',
     note: 'Legion is one of the most complete expansions, with an impressive amount of content and many complex systems still to fix. Some features will therefore be postponed to the "release" version: I am focusing first on the basics and the initial content, as it makes little sense to build late content while more fundamental parts are still missing.',
+    statusheight: 117, statustitle: 'Taking a break', statustext: 'I am taking a little time for myself. I still work on it from time to time, but I am not in continuous development right now.',
     back: '← All categories', results: n => n + (n === 1 ? ' result' : ' results'), none: 'Nothing matches.', page: 'Page', allspecs: 'All specializations',
     versions: 'Versions', latest: 'Latest update', pre: 'Pre-release', ongh: 'View on GitHub', released: d => 'Released ' + d,
     fixes: n => n > 1 ? 'fixes' : 'fix', changes: n => n > 1 ? 'changes' : 'change', crashes: n => n > 1 ? 'crashes fixed' : 'crash fixed', leaks: n => n > 1 ? 'memory leaks fixed' : 'memory leak fixed', loading: 'Loading the release notes…', noreleases: 'The release notes could not be loaded.', indev: 'In progress', devbadge: 'Already pushed', devupdated: d => 'Updated ' + d, devnote: 'The fixes pushed since the last version: they are already in the repository, and the list grows as new ones land until the next version gathers them.',
@@ -533,6 +548,7 @@ const T = {
     search: 'Chercher un donjon, une classe, une fête…',
     notelabel: 'Annonce', noterole: 'Développeur',
     note: 'Legion est l’une des extensions les plus complètes, avec une quantité de contenu impressionnante et beaucoup de systèmes complexes encore à corriger. Certaines fonctionnalités seront donc reportées à la version "release" : je me concentre d’abord sur les bases et le contenu initial, car cela n’aurait pas de sens de coder du contenu tardif alors que des éléments plus fondamentaux ne sont pas encore faits.',
+    statusheight: 137, statustitle: 'En pause', statustext: 'Je prends un peu de temps pour moi. Je continue de travailler dessus de temps en temps, mais je ne suis pas en développement continu en ce moment.',
     back: '← Toutes les catégories', results: n => n + ' résultat' + (n > 1 ? 's' : ''), none: 'Aucun résultat.', page: 'Page', allspecs: 'Toutes les spécialisations',
     versions: 'Versions', latest: 'Dernière mise à jour', pre: 'Préversion', ongh: 'Voir sur GitHub', released: d => 'Publiée le ' + d,
     fixes: n => n > 1 ? 'correctifs' : 'correctif', changes: n => n > 1 ? 'changements' : 'changement', crashes: n => n > 1 ? 'plantages corrigés' : 'plantage corrigé', leaks: n => n > 1 ? 'fuites mémoire corrigées' : 'fuite mémoire corrigée', loading: 'Chargement des notes de version…', noreleases: 'Les notes de version n’ont pas pu être chargées.', indev: 'En cours', devbadge: 'Déjà poussés', devupdated: d => 'Mise à jour le ' + d, devnote: 'Les correctifs poussés depuis la dernière version : ils sont déjà dans le dépôt, et la liste s’allonge au fil des corrections jusqu’à ce que la prochaine version les regroupe.',
@@ -551,6 +567,7 @@ const T = {
     search: '搜索副本、职业、节日……',
     notelabel: '公告', noterole: '开发者',
     note: '军团再临是最完整的资料片之一，内容数量惊人，仍有许多复杂的系统需要修复。因此，部分功能将推迟到“正式发布”版本：我会先专注于基础功能和初始内容，因为在更基础的部分尚未完成时，去开发后期内容是没有意义的。',
+    statusheight: 97, statustitle: '暂时休息', statustext: '我正在给自己留一点时间。我仍会时不时地继续开发，但目前没有持续投入。',
     back: '← 所有分类', results: n => n + ' 条结果', none: '没有匹配的结果。', page: '页', allspecs: '所有专精',
     versions: '版本', latest: '最新更新', pre: '预发布版', ongh: '在 GitHub 上查看', released: d => '发布于 ' + d,
     fixes: n => '项修复', changes: n => '项更改', crashes: n => '个崩溃已修复', leaks: n => '处内存泄漏已修复', loading: '正在加载更新说明……', noreleases: '无法加载更新说明。', indev: '开发中', devbadge: '已推送', devupdated: d => '更新于 ' + d, devnote: '自上一个版本以来已推送的修复：它们已经在代码仓库中，随着新的修复陆续加入，列表会不断增长，直到下一个版本将它们汇总。',
@@ -620,8 +637,21 @@ function matches(it, s, g) {
 
 // no overall bar: one figure for the whole game would misread the work done; each category keeps its own bar
 // a short word from the developer, above the search bar on the home page
+const DEV_STATUS = true;
+// the photo is as tall as the announcement next to it (and round, so as wide)
+function fitDevPhoto() {
+  const w = document.querySelector('.dnote .avwrap'), b = document.querySelector('.dnote .bubble');
+  if (!w || !b) return;
+  if (matchMedia('(max-width: 600px)').matches) { w.style.width = w.style.height = ''; return; }
+  w.style.width = w.style.height = Math.min(Math.max(b.offsetHeight, 96), 240) + 'px';
+}
+new MutationObserver(fitDevPhoto).observe(document.body, { childList: true, subtree: true });
+addEventListener('resize', fitDevPhoto);
+if (document.fonts) document.fonts.ready.then(fitDevPhoto);
 function devnote() {
-  return `<aside class="dnote"><a class="av" href="https://github.com/Apheleos" target="_blank" rel="noopener"><img src="https://avatars.githubusercontent.com/u/25911899?s=112" alt="Apheleos" width="56" height="56"></a>
+  // status next to the photo, as on GitHub: set DEV_STATUS to false when the development is back to full speed
+  const status = DEV_STATUS ? `<div class="stat" style="--h:${t('statusheight')}px" tabindex="0" role="note" aria-label="${esc(t('statustitle'))}"><span class="e">🎮</span><span class="txt"><b>${esc(t('statustitle'))}</b>${esc(t('statustext'))}</span></div>` : '';
+  return `<aside class="dnote"><div class="avwrap"><a class="av" href="https://github.com/Apheleos" target="_blank" rel="noopener"><img src="https://avatars.githubusercontent.com/u/25911899?s=240" alt="Apheleos" width="240" height="240"></a>${status}</div>
     <div class="bubble"><div class="who"><a href="https://github.com/Apheleos" target="_blank" rel="noopener">Apheleos</a><span class="role">${esc(t('noterole'))}</span><span class="tag">${esc(t('notelabel'))}</span></div><p>${esc(t('note'))}</p></div></aside>`;
 }
 

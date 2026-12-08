@@ -179,11 +179,6 @@ main { padding: 24px 0 56px; }
   .dnote .bubble { width: 100%; border-radius: 16px; }
   .dnote .bubble::before { left: 22px; top: -8px; border-left: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); border-bottom: 0; border-top: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); }
 }
-.searchrow { margin: 18px 0 6px; }
-.search { width: 100%; border: 1px solid var(--line); background: var(--surface); color: var(--text); border-radius: 12px; padding: 11px 14px 11px 40px; font: inherit;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%238a8f96' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='7' cy='7' r='5'/%3E%3Cpath d='m11 11 3.5 3.5'/%3E%3C/svg%3E");
-  background-repeat: no-repeat; background-position: 14px 50%; }
-.search:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
 
 /* category cards */
 .cats { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; margin-top: 12px; }
@@ -526,7 +521,6 @@ const T = {
     tracker: 'Development tracker', updates: 'Updates', timeline: 'Timeline', tlloading: 'Loading…', tlfail: 'The timeline could not be loaded.', info: 'Information',
     infotopics: 'Topics', infowhy: 'Why', infoopt: 'Settings', infosame: 'Identical to retail', infoloading: 'Loading…', infofail: 'The information could not be loaded.',
     working: 'Working', partial: 'Partially working', progress: 'In progress', broken: 'Not working', untested: 'Untested',
-    search: 'Search a dungeon, a class, a holiday…',
     notelabel: 'Announcement', noterole: 'Developer',
     note: 'Legion is one of the most complete expansions, with an impressive amount of content and many complex systems still to fix. Some features will therefore be postponed to the "release" version: I am focusing first on the basics and the initial content, as it makes little sense to build late content while more fundamental parts are still missing.',
     statusheight: 117, statustitle: 'Taking a break', statustext: 'I am taking a little time for myself. I still work on it from time to time, but I am not in continuous development right now.',
@@ -545,7 +539,6 @@ const T = {
     tracker: 'Suivi du développement', updates: 'Mises à jour', timeline: 'Chronologie', tlloading: 'Chargement…', tlfail: 'La chronologie n’a pas pu être chargée.', info: 'Informations',
     infotopics: 'Sujets', infowhy: 'Pourquoi', infoopt: 'Réglages', infosame: 'Identique au retail', infoloading: 'Chargement…', infofail: 'Les informations n’ont pas pu être chargées.',
     working: 'Fonctionnel', partial: 'Partiellement fonctionnel', progress: 'En cours', broken: 'Non fonctionnel', untested: 'Non testé',
-    search: 'Chercher un donjon, une classe, une fête…',
     notelabel: 'Annonce', noterole: 'Développeur',
     note: 'Legion est l’une des extensions les plus complètes, avec une quantité de contenu impressionnante et beaucoup de systèmes complexes encore à corriger. Certaines fonctionnalités seront donc reportées à la version "release" : je me concentre d’abord sur les bases et le contenu initial, car cela n’aurait pas de sens de coder du contenu tardif alors que des éléments plus fondamentaux ne sont pas encore faits.',
     statusheight: 137, statustitle: 'En pause', statustext: 'Je prends un peu de temps pour moi. Je continue de travailler dessus de temps en temps, mais je ne suis pas en développement continu en ce moment.',
@@ -564,7 +557,6 @@ const T = {
     tracker: '开发进度', updates: '更新', timeline: '时间线', tlloading: '加载中……', tlfail: '无法加载时间线。', info: '信息',
     infotopics: '主题', infowhy: '原因', infoopt: '设置', infosame: '与正式服一致', infoloading: '加载中……', infofail: '无法加载信息。',
     working: '正常运行', partial: '部分可用', progress: '开发中', broken: '无法使用', untested: '未测试',
-    search: '搜索副本、职业、节日……',
     notelabel: '公告', noterole: '开发者',
     note: '军团再临是最完整的资料片之一，内容数量惊人，仍有许多复杂的系统需要修复。因此，部分功能将推迟到“正式发布”版本：我会先专注于基础功能和初始内容，因为在更基础的部分尚未完成时，去开发后期内容是没有意义的。',
     statusheight: 97, statustitle: '暂时休息', statustext: '我正在给自己留一点时间。我仍会时不时地继续开发，但目前没有持续投入。',
@@ -584,7 +576,7 @@ const store = {
 };
 let lang = new URLSearchParams(location.search).get('lang') || store.get('lang') || ((l => l.startsWith('fr') ? 'fr' : l.startsWith('zh') ? 'zh' : 'en')((navigator.language || 'en').toLowerCase()));
 if (!T[lang]) lang = 'en';
-let data, releases, upcoming = null, info = null, infoFailed = false, timeline = null, timelineFailed = false, releasesFailed = false, query = '';
+let data, releases, upcoming = null, info = null, infoFailed = false, timeline = null, timelineFailed = false, releasesFailed = false;
 const active = new Set();
 const rendered = new Map();
 
@@ -629,14 +621,11 @@ function route() {
 function matches(it, s, g) {
   if ((s.planned || it.planned) && active.size) return false;
   if (active.size && !(it.parts ? it.parts.some(p => active.has(p.status)) : active.has(it.status))) return false;
-  if (!query) return true;
-  const hay = ['name', 'detail', 'group', 'note'].flatMap(k => [it[k], it[k + '_fr'], it[k + '_zh']])
-    .concat([s.title, s.title_fr, s.title_zh, g.title, g.title_fr, g.title_zh]).filter(Boolean).join(' ').toLowerCase();
-  return query.split(/\s+/).every(w => hay.includes(w));
+  return true;
 }
 
 // no overall bar: one figure for the whole game would misread the work done; each category keeps its own bar
-// a short word from the developer, above the search bar on the home page
+// a short word from the developer, at the top of the home page
 const DEV_STATUS = true;
 // the photo is as tall as the announcement next to it (and round, so as wide)
 function fitDevPhoto() {
@@ -653,10 +642,6 @@ function devnote() {
   const status = DEV_STATUS ? `<div class="stat" style="--h:${t('statusheight')}px" tabindex="0" role="note" aria-label="${esc(t('statustitle'))}"><span class="e">🎮</span><span class="txt"><b>${esc(t('statustitle'))}</b>${esc(t('statustext'))}</span></div>` : '';
   return `<aside class="dnote"><div class="avwrap"><a class="av" href="https://github.com/Apheleos" target="_blank" rel="noopener"><img src="https://avatars.githubusercontent.com/u/25911899?s=240" alt="Apheleos" width="240" height="240"></a>${status}</div>
     <div class="bubble"><div class="who"><a href="https://github.com/Apheleos" target="_blank" rel="noopener">Apheleos</a><span class="role">${esc(t('noterole'))}</span><span class="tag">${esc(t('notelabel'))}</span></div><p>${esc(t('note'))}</p></div></aside>`;
-}
-
-function overview() {
-  return `<div class="searchrow"><input class="search" id="search" type="search" placeholder="${esc(t('search'))}" value="${esc(query)}"></div>`;
 }
 
 // an entry with a Wowhead page (toys, legendary items) links to it; Wowhead's script adds the tooltip
@@ -827,10 +812,9 @@ function tracker(cat) {
   if (!data) return `<p class="empty">…</p>`;
   const s = data.sections.find(x => secId(x) === cat);
   let body;
-  if (query) body = results();
-  else if (s) body = section(s);
+  if (s) body = section(s);
   else body = home() + (active.size ? results().replace(/^<div class="view-head">[\s\S]*?<\/div>/, '') : '');
-  return (!s && !query ? devnote() : '') + overview() + body;
+  return (!s ? devnote() : '') + body;
 }
 
 /* ---------- updates ---------- */
@@ -1019,11 +1003,8 @@ function render() {
     main.innerHTML = timelineView(r.id);
     if (window.$WowheadPower && main.querySelector('a.whl')) $WowheadPower.refreshLinks();
   } else {
-    const focused = document.activeElement && document.activeElement.id === 'search';
-    const pos = focused ? document.activeElement.selectionStart : 0;
     main.innerHTML = tracker(r.cat);
     if (window.$WowheadPower && main.querySelector('a.whl')) $WowheadPower.refreshLinks();
-    if (focused) { const s = document.getElementById('search'); s.focus(); s.setSelectionRange(pos, pos); }
   }
 }
 
@@ -1049,13 +1030,12 @@ document.addEventListener('click', e => {
   if (chip) { const k = chip.dataset.st; active.has(k) ? active.delete(k) : active.add(k); render(); return; }
   const c = e.target.closest('[data-cat]');
   if (c) {
-    if (c.id === 'clear') { query = ''; active.clear(); }
+    if (c.id === 'clear') active.clear();
     const h = c.dataset.cat;
     if (h) location.hash = h; else { history.pushState(null, '', location.pathname + location.search); render(); }
     toTop();
   }
 });
-document.addEventListener('input', e => { if (e.target.id === 'search') { query = e.target.value.trim().toLowerCase(); render(); } });
 window.addEventListener('hashchange', render);
 window.addEventListener('popstate', render);
 // marked is deferred: once loaded, the notes can be drawn

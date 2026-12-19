@@ -31,51 +31,9 @@
     "zh": "内容阶段"
    },
    "summary": {
-    "en": "Retail 7.3.5 opens all the content of Legion at once. Reforged moves forward in tiers, one per patch.",
-    "fr": "Le retail 7.3.5 ouvre tout le contenu de Legion d'un coup. Notre serveur avance par paliers, un par patch.",
-    "zh": "正式服 7.3.5 一次性开放军团再临的全部内容，而 Reforged 按阶段推进，每个补丁一个阶段。"
-   },
-   "chips": {
-    "label": {
-     "en": "Game.Patch",
-     "fr": "Game.Patch",
-     "zh": "Game.Patch"
-    },
-    "items": [
-     {
-      "k": "1",
-      "v": "7.0"
-     },
-     {
-      "k": "2",
-      "v": "7.1"
-     },
-     {
-      "k": "3",
-      "v": "7.1.5"
-     },
-     {
-      "k": "4",
-      "v": "7.2"
-     },
-     {
-      "k": "5",
-      "v": "7.2.5"
-     },
-     {
-      "k": "6",
-      "v": "7.3"
-     },
-     {
-      "k": "7",
-      "v": "7.3.5",
-      "def": {
-       "en": "default",
-       "fr": "défaut",
-       "zh": "默认"
-      }
-     }
-    ]
+    "en": "Seven tiers, from 7.0 to 7.3.5. The Game.Patch setting picks the highest open tier, 7.3.5 by default.",
+    "fr": "Sept paliers, de 7.0 à 7.3.5. Le réglage Game.Patch choisit le palier le plus haut ouvert, 7.3.5 par défaut.",
+    "zh": "共七个阶段，从 7.0 到 7.3.5。Game.Patch 设置决定开放的最高阶段，默认为 7.3.5。"
    },
    "rows": [
     {

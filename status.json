@@ -192,7 +192,7 @@
           "items": [
             {
               "name": "Goblin introduction",
-              "status": "untested",
+              "status": "partial",
               "name_fr": "Introduction des gobelins",
               "name_zh": "地精种族介绍",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/achievement_goblinhead.jpg"

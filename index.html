@@ -180,6 +180,28 @@ main { padding: 24px 0 56px; }
   .dnote .bubble::before { left: 22px; top: -8px; border-left: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); border-bottom: 0; border-top: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); }
 }
 
+/* history of an entry: its commits, in a frame over the page */
+.hist { cursor: pointer; }
+.hist:hover, .hist:focus-visible { border-color: color-mix(in srgb, var(--accent) 55%, var(--line)); outline: none; }
+.hist:focus-visible { box-shadow: 0 0 0 2px var(--accent); }
+.hmodal { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 20px; background: rgba(5,7,4,.72); backdrop-filter: blur(3px); }
+.hdialog { width: min(640px, 100%); max-height: min(80vh, 720px); display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 24px 60px rgba(0,0,0,.6); overflow: hidden; }
+.hhead { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; padding: 18px 22px 14px; border-bottom: 1px solid var(--line); }
+.hsub { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent-strong); }
+.hhead h3 { margin: 2px 0 2px; font-size: 20px; }
+.hcount { font-size: 13px; color: var(--muted); }
+.hclose { flex: none; width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--line); background: var(--surface-2); color: var(--text); font-size: 22px; line-height: 1; cursor: pointer; }
+.hclose:hover { border-color: var(--accent); }
+.hdialog ol { list-style: none; margin: 0; padding: 6px 22px 16px; overflow-y: auto; }
+.hdialog li { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.hdialog li:last-child { border-bottom: 0; }
+.hrow { display: flex; align-items: center; gap: 10px; margin-bottom: 4px; }
+.hrow time { font-size: 12.5px; color: var(--muted); }
+.hrel { padding: 1px 9px; border-radius: 999px; font-size: 11px; font-weight: 700; color: var(--text); background: var(--surface-2); border: 1px solid var(--line); }
+.hrel.latest { color: var(--accent-strong); background: var(--accent-soft); border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
+.hdialog li a { color: var(--text); text-decoration: none; line-height: 1.45; overflow-wrap: anywhere; }
+.hdialog li a:hover { text-decoration: underline; }
+
 /* category cards */
 .cats { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; margin-top: 12px; }
 h2.era { font-family: 'Metallophile Sp8', Georgia, serif; font-weight: 500; font-size: 26px; margin: 30px 0 0; display: flex; align-items: center; gap: 14px; color: var(--accent-strong); }
@@ -523,6 +545,7 @@ const T = {
     working: 'Working', partial: 'Partially working', progress: 'In progress', broken: 'Not working', untested: 'Untested',
     notelabel: 'Announcement', noterole: 'Developer',
     note: 'Legion is one of the most complete expansions, with an impressive amount of content and many complex systems still to fix. Some features will therefore be postponed to the "release" version: I am focusing first on the basics and the initial content, as it makes little sense to build late content while more fundamental parts are still missing.',
+    history: 'Development history', histlatest: 'Latest fixes', histclose: 'Close', histcommits: n => n + (n > 1 ? ' commits' : ' commit'), histhint: 'Click to see the commits',
     statusheight: 117, statustitle: 'Taking a break', statustext: 'I am taking a little time for myself. I still work on it from time to time, but I am not in continuous development right now.',
     back: '← All categories', results: n => n + (n === 1 ? ' result' : ' results'), none: 'Nothing matches.', page: 'Page', allspecs: 'All specializations',
     versions: 'Versions', latest: 'Latest update', pre: 'Pre-release', ongh: 'View on GitHub', released: d => 'Released ' + d,
@@ -541,6 +564,7 @@ const T = {
     working: 'Fonctionnel', partial: 'Partiellement fonctionnel', progress: 'En cours', broken: 'Non fonctionnel', untested: 'Non testé',
     notelabel: 'Annonce', noterole: 'Développeur',
     note: 'Legion est l’une des extensions les plus complètes, avec une quantité de contenu impressionnante et beaucoup de systèmes complexes encore à corriger. Certaines fonctionnalités seront donc reportées à la version "release" : je me concentre d’abord sur les bases et le contenu initial, car cela n’aurait pas de sens de coder du contenu tardif alors que des éléments plus fondamentaux ne sont pas encore faits.',
+    history: 'Historique du développement', histlatest: 'Derniers correctifs', histclose: 'Fermer', histcommits: n => n + ' commit' + (n > 1 ? 's' : ''), histhint: 'Cliquer pour voir les commits',
     statusheight: 137, statustitle: 'En pause', statustext: 'Je prends un peu de temps pour moi. Je continue de travailler dessus de temps en temps, mais je ne suis pas en développement continu en ce moment.',
     back: '← Toutes les catégories', results: n => n + ' résultat' + (n > 1 ? 's' : ''), none: 'Aucun résultat.', page: 'Page', allspecs: 'Toutes les spécialisations',
     versions: 'Versions', latest: 'Dernière mise à jour', pre: 'Préversion', ongh: 'Voir sur GitHub', released: d => 'Publiée le ' + d,
@@ -559,6 +583,7 @@ const T = {
     working: '正常运行', partial: '部分可用', progress: '开发中', broken: '无法使用', untested: '未测试',
     notelabel: '公告', noterole: '开发者',
     note: '军团再临是最完整的资料片之一，内容数量惊人，仍有许多复杂的系统需要修复。因此，部分功能将推迟到“正式发布”版本：我会先专注于基础功能和初始内容，因为在更基础的部分尚未完成时，去开发后期内容是没有意义的。',
+    history: '开发历史', histlatest: '最新修复', histclose: '关闭', histcommits: n => n + ' 个提交', histhint: '点击查看提交',
     statusheight: 97, statustitle: '暂时休息', statustext: '我正在给自己留一点时间。我仍会时不时地继续开发，但目前没有持续投入。',
     back: '← 所有分类', results: n => n + ' 条结果', none: '没有匹配的结果。', page: '页', allspecs: '所有专精',
     versions: '版本', latest: '最新更新', pre: '预发布版', ongh: '在 GitHub 上查看', released: d => '发布于 ' + d,
@@ -576,7 +601,7 @@ const store = {
 };
 let lang = new URLSearchParams(location.search).get('lang') || store.get('lang') || ((l => l.startsWith('fr') ? 'fr' : l.startsWith('zh') ? 'zh' : 'en')((navigator.language || 'en').toLowerCase()));
 if (!T[lang]) lang = 'en';
-let data, releases, upcoming = null, info = null, infoFailed = false, timeline = null, timelineFailed = false, releasesFailed = false;
+let data, releases, history = {}, upcoming = null, info = null, infoFailed = false, timeline = null, timelineFailed = false, releasesFailed = false;
 const active = new Set();
 const rendered = new Map();
 
@@ -647,7 +672,15 @@ function devnote() {
 // an entry with a Wowhead page (toys, legendary items) links to it; Wowhead's script adds the tooltip
 const whName = it => it.wowhead ? `<a class="whl" href="${WOWHEAD[lang]}${esc(it.wowhead)}" target="_blank" rel="noopener" data-wh-icon-added="true">${esc(tr(it, 'name'))}</a>` : esc(tr(it, 'name'));
 
-function tile(it, s, showWhere) {
+// an entry with commits behind it opens its history in a frame
+function withHistory(html, it) {
+  const h = history[it.name];
+  if (!h) return html;
+  return html.replace(/^<div class="/, '<div tabindex="0" role="button" data-hist="' + esc(it.name) + '" title="' + esc(t('histhint')) + '" class="hist ');
+}
+function tile(it, s, showWhere) { return withHistory(tileBase(it, s, showWhere), it); }
+function heroCard(it, s) { return withHistory(heroCardBase(it, s), it); }
+function tileBase(it, s, showWhere) {
   const st = it.status;
   const detail = it.detail ? `<div class="detail">${esc(tr(it, 'detail'))}</div>` : '';
   const grp = it.group ? `<div class="detail">${esc(tr(it, 'group'))}</div>` : '';
@@ -664,7 +697,7 @@ function tile(it, s, showWhere) {
   return `<div class="tile with-icon ${cls}"${sty}><img class="ticon${wide}" src="${esc(it.icon)}" alt="" loading="lazy"><div class="tbody">${body}</div>${ownPlanned ? `<div class="plannedrow"><span class="plannedline">${esc(t('planned'))}</span></div>` : ''}</div>`;
 }
 
-function heroCard(it, s) {
+function heroCardBase(it, s) {
   if (s && s.planned) {
     return `<div class="herocard${it.image ? '' : ' noimg'}">${it.image ? `<img src="${esc(it.image)}" alt="" loading="lazy">` : ''}
     <div class="body"><div class="w"><div class="name">${esc(tr(it, 'name'))}</div></div></div></div>`;
@@ -1036,6 +1069,29 @@ document.addEventListener('click', e => {
     toTop();
   }
 });
+function openHistory(name) {
+  const rows = history[name]; if (!rows) return;
+  const it = (() => { for (const sc of data.sections) for (const g of sc.groups) for (const i of g.items) if (i.name === name) return i; })() || { name };
+  const fmt = d => new Date(d + 'T12:00:00').toLocaleDateString(lang === 'zh' ? 'zh-CN' : lang === 'fr' ? 'fr-FR' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+  const list = rows.map(([h, d, m, r]) => `<li><div class="hrow"><time>${esc(fmt(d))}</time><span class="hrel${r ? '' : ' latest'}">${esc(r || t('histlatest'))}</span></div>
+    <a href="https://github.com/Titans-Project/LegionCore-Reforged/commit/${esc(h)}" target="_blank" rel="noopener">${esc(m)}</a></li>`).join('');
+  const box = document.createElement('div');
+  box.className = 'hmodal';
+  box.innerHTML = `<div class="hdialog" role="dialog" aria-modal="true" aria-label="${esc(t('history'))}"><div class="hhead"><div><div class="hsub">${esc(t('history'))}</div><h3>${esc(tr(it, 'name'))}</h3><div class="hcount">${t('histcommits')(rows.length)}</div></div><button type="button" class="hclose" aria-label="${esc(t('histclose'))}">×</button></div><ol>${list}</ol></div>`;
+  document.body.appendChild(box);
+  document.body.style.overflow = 'hidden';
+  box.querySelector('.hclose').focus();
+}
+function closeHistory() { const b = document.querySelector('.hmodal'); if (b) { b.remove(); document.body.style.overflow = ''; } }
+document.addEventListener('click', e => {
+  if (e.target.closest('.hclose') || e.target.classList.contains('hmodal')) { closeHistory(); return; }
+  const h = e.target.closest('[data-hist]');
+  if (h && !e.target.closest('a')) openHistory(h.dataset.hist);
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') closeHistory();
+  else if ((e.key === 'Enter' || e.key === ' ') && e.target.dataset && e.target.dataset.hist) { e.preventDefault(); openHistory(e.target.dataset.hist); }
+});
 window.addEventListener('hashchange', render);
 window.addEventListener('popstate', render);
 // marked is deferred: once loaded, the notes can be drawn
@@ -1044,6 +1100,7 @@ window.addEventListener('DOMContentLoaded', render);
 render();
 fetch('status.json', { cache: 'no-cache' }).then(r => r.json()).then(d => { data = d; render(); })
   .catch(() => { document.getElementById('main').innerHTML = '<p class="empty">status.json ?</p>'; });
+fetch('history.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).then(d => { history = d; render(); }).catch(() => {});
 fetch('info.json', { cache: 'no-cache' }).then(r => r.json()).then(d => { info = d; render(); }).catch(() => { infoFailed = true; render(); });
 fetch('timeline.json', { cache: 'no-cache' }).then(r => r.json()).then(d => { timeline = d; render(); }).catch(() => { timelineFailed = true; render(); });
 fetch('upcoming.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => { upcoming = d; if (releases) render(); }).catch(() => {});

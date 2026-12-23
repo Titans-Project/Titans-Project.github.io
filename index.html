@@ -578,7 +578,7 @@ const T = {
     repo: 'Repository', bug: 'Report a bug', updated: d => 'Tracker updated ' + d,
     tracker: 'Development tracker', updates: 'Updates', timeline: 'Timeline', tlloading: 'Loading…', tlfail: 'The timeline could not be loaded.', info: 'Information',
     infotopics: 'Topics', infowhy: 'Why', infoopt: 'Settings', infosame: 'Identical to retail', infoloading: 'Loading…', infofail: 'The information could not be loaded.',
-    working: 'Working', partial: 'Partially working', progress: 'In progress', broken: 'Not working', untested: 'Untested',
+    full: 'Fully working', working: 'Working', partial: 'Partially working', progress: 'In progress', broken: 'Not working', untested: 'Untested',
     notelabel: 'Announcement', noterole: 'Developer',
     note: 'Legion is one of the most complete expansions, with an impressive amount of content and many complex systems still to fix. Some features will therefore be postponed to the "release" version: I am focusing first on the basics and the initial content, as it makes little sense to build late content while more fundamental parts are still missing.',
     history: 'Development history', histlatest: 'Latest fixes', histclose: 'Close', histcommits: n => n + (n > 1 ? ' commits' : ' commit'), histhint: 'Click to see the commits',
@@ -597,7 +597,7 @@ const T = {
     repo: 'Dépôt', bug: 'Signaler un bug', updated: d => 'Suivi mis à jour le ' + d,
     tracker: 'Suivi du développement', updates: 'Mises à jour', timeline: 'Chronologie', tlloading: 'Chargement…', tlfail: 'La chronologie n’a pas pu être chargée.', info: 'Informations',
     infotopics: 'Sujets', infowhy: 'Pourquoi', infoopt: 'Réglages', infosame: 'Identique au retail', infoloading: 'Chargement…', infofail: 'Les informations n’ont pas pu être chargées.',
-    working: 'Fonctionnel', partial: 'Partiellement fonctionnel', progress: 'En cours', broken: 'Non fonctionnel', untested: 'Non testé',
+    full: 'Entièrement fonctionnel', working: 'Fonctionnel', partial: 'Partiellement fonctionnel', progress: 'En cours', broken: 'Non fonctionnel', untested: 'Non testé',
     notelabel: 'Annonce', noterole: 'Développeur',
     note: 'Legion est l’une des extensions les plus complètes, avec une quantité de contenu impressionnante et beaucoup de systèmes complexes encore à corriger. Certaines fonctionnalités seront donc reportées à la version "release" : je me concentre d’abord sur les bases et le contenu initial, car cela n’aurait pas de sens de coder du contenu tardif alors que des éléments plus fondamentaux ne sont pas encore faits.',
     history: 'Historique du développement', histlatest: 'Derniers correctifs', histclose: 'Fermer', histcommits: n => n + ' commit' + (n > 1 ? 's' : ''), histhint: 'Cliquer pour voir les commits',
@@ -616,7 +616,7 @@ const T = {
     repo: '代码仓库', bug: '报告问题', updated: d => '进度更新于 ' + d,
     tracker: '开发进度', updates: '更新', timeline: '时间线', tlloading: '加载中……', tlfail: '无法加载时间线。', info: '信息',
     infotopics: '主题', infowhy: '原因', infoopt: '设置', infosame: '与正式服一致', infoloading: '加载中……', infofail: '无法加载信息。',
-    working: '正常运行', partial: '部分可用', progress: '开发中', broken: '无法使用', untested: '未测试',
+    full: '完全正常运行', working: '正常运行', partial: '部分可用', progress: '开发中', broken: '无法使用', untested: '未测试',
     notelabel: '公告', noterole: '开发者',
     note: '军团再临是最完整的资料片之一，内容数量惊人，仍有许多复杂的系统需要修复。因此，部分功能将推迟到“正式发布”版本：我会先专注于基础功能和初始内容，因为在更基础的部分尚未完成时，去开发后期内容是没有意义的。',
     history: '开发历史', histlatest: '最新修复', histclose: '关闭', histcommits: n => n + ' 个提交', histhint: '点击查看提交',
@@ -663,7 +663,9 @@ const NEW_DAYS = 14;
 const isNew = it => !!it.new && !it.planned && (Date.now() - new Date(it.new + 'T12:00:00Z')) / 864e5 <= NEW_DAYS;
 const sectionNew = s => !s.planned && s.groups.some(g => g.items.some(isNew));
 const newTag = it => isNew(it) ? `<span class="newtag" title="${esc(t('newsince'))} ${esc(fmtDate(it.new))}">${esc(t('newtag'))}</span>` : '';
-const label = (st, who) => `<span class="label" style="--c:var(--${st})"><span class="dot" style="background:var(--${st})"></span><span class="t">${who ? esc(who) + ' : ' : ''}${t(st)}</span></span>`;
+const label = (st, who, key = st) => `<span class="label" style="--c:var(--${st})"><span class="dot" style="background:var(--${st})"></span><span class="t">${who ? esc(who) + ' : ' : ''}${t(key)}</span></span>`;
+// "full": true on a working entry spells out that nothing is left to fix
+const stkey = it => it.full && it.status === 'working' ? 'full' : it.status;
 const pips = list => `<div class="pips" aria-hidden="true">${points(list).map(i => `<span class="pip" style="background:var(--${i.status})"></span>`).join('')}</div>`;
 // entries planned for the release are not counted in the statuses, but the bar keeps their share, in hatched grey
 const plannedPoints = s => points(s.groups.flatMap(g => g.items.filter(i => s.planned || i.planned))).length;
@@ -726,7 +728,7 @@ function tileBase(it, s, showWhere) {
   // a category planned for the release shows its cards without status: one veil covers them all (see section)
   const ownPlanned = !!(it.planned && !(s && s.planned));   // one entry planned in a category that is not
   const noStatus = !!(s && s.planned) || ownPlanned;
-  const body = `<div class="name">${name}${newTag(it)}</div>${grp}${detail}${ownPlanned ? '' : note}${ownPlanned ? (it.icon ? '' : `<div class="plannedline">${esc(t('planned'))}</div>`) : noStatus ? '' : `<div class="labels">${it.parts ? it.parts.map(p => label(p.status, tr(p, 'label'))).join('') : label(st) + (it.also ? label(it.also) : '')}</div>`}${where}`;
+  const body = `<div class="name">${name}${newTag(it)}</div>${grp}${detail}${ownPlanned ? '' : note}${ownPlanned ? (it.icon ? '' : `<div class="plannedline">${esc(t('planned'))}</div>`) : noStatus ? '' : `<div class="labels">${it.parts ? it.parts.map(p => label(p.status, tr(p, 'label'))).join('') : label(st, null, stkey(it)) + (it.also ? label(it.also) : '')}</div>`}${where}`;
   const cls = ownPlanned ? 'neutral plannedown' : noStatus ? 'neutral' : `${st}-c`, sty = noStatus ? '' : ` style="--c:var(--${st})"`;
   if (!it.icon) return `<div class="tile ${cls}"${sty}>${body}</div>`;
   const wide = it.icon.includes('/boss/') ? ' wide' : '';
@@ -788,7 +790,7 @@ function featureBase(it) {
   const note = it.note ? `<div class="note">${esc(tr(it, 'note'))}</div>` : '';
   return `<div class="feature"><div class="pic"><img class="art" src="${esc(it.image)}" alt="" loading="lazy">${icon}</div>
     <div class="txt"><h4>${esc(tr(it, 'name'))}</h4>${desc}${note}</div>
-    <div class="badges"><span class="badge ${st}"><span class="dot" style="background:var(--${st})"></span>${t(st)}</span>${it.also ? `<span class="badge ${it.also}"><span class="dot" style="background:var(--${it.also})"></span>${t(it.also)}</span>` : ''}</div></div>`;
+    <div class="badges"><span class="badge ${st}"><span class="dot" style="background:var(--${st})"></span>${t(stkey(it))}</span>${it.also ? `<span class="badge ${it.also}"><span class="dot" style="background:var(--${it.also})"></span>${t(it.also)}</span>` : ''}</div></div>`;
 }
 
 function groupHtml(g, s) {

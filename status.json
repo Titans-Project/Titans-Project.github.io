@@ -172,6 +172,7 @@
             {
               "name": "Death Knight introduction",
               "status": "working",
+              "full": true,
               "name_fr": "Introduction du chevalier de la mort",
               "name_zh": "死亡骑士职业介绍",
               "icon": "images/classes/classicon_deathknight.jpg"
@@ -179,6 +180,7 @@
             {
               "name": "Demon Hunter introduction",
               "status": "working",
+              "full": true,
               "name_fr": "Introduction du chasseur de démons",
               "name_zh": "恶魔猎手职业介绍",
               "icon": "images/classes/classicon_demonhunter.jpg"
@@ -201,6 +203,7 @@
             {
               "name": "Worgen introduction",
               "status": "working",
+              "full": true,
               "new": "2026-12-23",
               "name_fr": "Introduction des worgens",
               "name_zh": "狼人种族介绍",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-23",
   "sections": [
     {
       "title": "Systems",
@@ -193,13 +193,15 @@
             {
               "name": "Goblin introduction",
               "status": "partial",
+              "also": "progress",
               "name_fr": "Introduction des gobelins",
               "name_zh": "地精种族介绍",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/achievement_goblinhead.jpg"
             },
             {
               "name": "Worgen introduction",
-              "status": "progress",
+              "status": "working",
+              "new": "2026-12-23",
               "name_fr": "Introduction des worgens",
               "name_zh": "狼人种族介绍",
               "icon": "https://wow.zamimg.com/images/wow/icons/large/achievement_worganhead.jpg"

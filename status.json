@@ -5043,6 +5043,7 @@
       "groups": [
         {
           "title": "Legion introduction",
+          "chain": true,
           "items": [
             {
               "name": "Assault on the Broken Shore (scenario)",
@@ -5052,7 +5053,6 @@
             },
             {
               "name": "Arrival in Dalaran",
-              "follows": true,
               "status": "working",
               "name_fr": "Arrivée à Dalaran",
               "name_zh": "抵达达拉然"

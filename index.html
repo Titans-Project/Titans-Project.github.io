@@ -289,10 +289,11 @@ h4.subgroup { margin: 14px 0 10px; font-size: 14px; font-weight: 700; color: var
 .untested-c .label { color: var(--untested-text); }
 .labels { display: flex; flex-wrap: wrap; gap: 4px 12px; }
 .tile .labels:has(.label + .label) { flex-direction: column; gap: 2px; }
-/* a quest that carries on from the card before: a small arrow joins the two */
-.tile.follows { position: relative; }
-.tile.follows::before { content: "→"; position: absolute; top: 50%; left: -18px; width: 18px; height: 18px; margin-top: -9px; border-radius: 50%; border: 1px solid var(--line); background: var(--surface); color: var(--accent-strong); font-size: 12px; font-weight: 700; line-height: 16px; text-align: center; }
-@media (max-width: 520px) { .tile.follows::before { content: "↓"; top: -5px; left: 50%; margin: -9px 0 0 -9px; } }
+/* a chain of quests: the cards are joined by a line */
+.tiles.chain { column-gap: 36px; row-gap: 22px; }
+.tiles.chain > .tile { position: relative; }
+.tiles.chain > .tile + .tile::before { content: ""; position: absolute; top: 50%; right: 100%; margin: -1px 4px 0 0; width: 36px; height: 2px; background: var(--accent-strong); opacity: .7; }
+@media (max-width: 520px) { .tiles.chain > .tile + .tile::before { top: auto; bottom: 100%; right: auto; left: 17px; margin: 0; width: 2px; height: 22px; } }
 .tile.with-icon { flex-direction: row; align-items: center; gap: 12px; }
 .tile .tbody { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
 .tile .ticon { flex: none; width: 40px; height: 40px; border-radius: 8px; border: 1px solid rgba(0,0,0,.45); box-shadow: 0 1px 4px rgba(0,0,0,.3); }
@@ -713,7 +714,7 @@ function withHistory(html, it) {
   if (!h) return html;
   return html.replace(/^<div class="/, '<div tabindex="0" role="button" data-hist="' + esc(it.name) + '" title="' + esc(t('histhint')) + '" class="hist ');
 }
-function tile(it, s, showWhere) { const html = withHistory(tileBase(it, s, showWhere), it); return it.follows && !showWhere ? html.replace('class="tile', 'class="tile follows') : html; }
+function tile(it, s, showWhere) { return withHistory(tileBase(it, s, showWhere), it); }
 function heroCard(it, s) { return withHistory(heroCardBase(it, s), it); }
 function tileBase(it, s, showWhere) {
   const st = it.status;
@@ -811,6 +812,7 @@ function groupHtml(g, s) {
   if (!list.length) return '';
   const render = l => s.layout === 'feature' ? `<div class="features">${l.map(feature).join('')}</div>`
     : s.layout === 'hero' ? `<div class="heroes">${l.map(it => heroCard(it, s)).join('')}</div>`
+    : g.chain ? `<div class="tiles chain">${l.map(it => tile(it, s)).join('')}</div>`
     : `<div class="tiles">${l.map(it => tile(it, s)).join('')}</div>`;
   // entries with a patch (7.0, 7.2, 7.3...) are listed under a heading per patch, oldest first
   if (list.some(i => i.patch)) {

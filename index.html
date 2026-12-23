@@ -938,7 +938,7 @@ function renderMarkdown(r) {
     first.replaceWith(tag);
     const next = tag.nextSibling;
     if (next && next.nodeType === 3) {
-      const sm = next.textContent.match(/^\s*((?:Core|Scripts|DB|Hotfixes|README|Tools)(?:\/[^:]+)?:)\s?/);
+      const sm = next.textContent.match(/^\s*((?:Core|Scripts|DB|Hotfixes|README|Tools|Gilneas)(?:\/[^:]+)?:)\s?/);
       if (sm) {
         const scope = document.createElement('span');
         scope.className = 'scope';
@@ -964,7 +964,7 @@ function linkWowhead(box, links) {
   const re = new RegExp('(?<![\\w\'’])(' + links.map(l => escRe(l[0])).join('|') + ')(?![\\w’])', 'g');
   const base = WOWHEAD[lang];
   const walker = document.createTreeWalker(box, NodeFilter.SHOW_TEXT, {
-    acceptNode: n => n.parentElement.closest('a, code, .scope, .tag, h2, th, td') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
+    acceptNode: n => n.parentElement.closest('a, code, .scope, .tag, h2, h3, th, td') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
   });
   const nodes = [];
   while (walker.nextNode()) nodes.push(walker.currentNode);

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "sections": [
     {
       "title": "Systems",
@@ -129,7 +129,8 @@
               "name": "Class trial",
               "name_fr": "Essai de classe",
               "name_zh": "职业试玩",
-              "status": "broken",
+              "status": "partial",
+              "new": "2026-12-24",
               "also": "progress",
               "icon": "images/systemes/achievement_level_100.jpg"
             }

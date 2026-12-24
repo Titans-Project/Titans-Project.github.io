@@ -151,7 +151,7 @@ main { padding: 24px 0 56px; }
 .dnote { display: flex; gap: 18px; align-items: stretch; margin: 22px 0 0; }
 .dnote .avwrap { position: relative; flex: none; align-self: flex-start; width: 130px; height: 130px; }
 /* status: the round badge, ringed in orange like on GitHub, unfolds into a card from the corner of the photo */
-.dnote { --st: 46px; --warn: #d29922; }
+.dnote { --st: 58px; --warn: #d29922; }
 .dnote .stat { position: absolute; z-index: 5; left: calc(100% - var(--st) + 3px); top: calc(100% - var(--st) + 3px); width: var(--st); height: var(--st); display: flex; overflow: hidden; border-radius: calc(var(--st) / 2); background: var(--surface); border: 1px solid var(--warn); box-shadow: var(--shadow); cursor: pointer; outline: none;
   transition: width .3s cubic-bezier(.3,.8,.3,1), height .3s cubic-bezier(.3,.8,.3,1), border-radius .3s ease, box-shadow .3s ease; animation: stat-call 2.8s ease-out 1.2s infinite; }
 .dnote .stat .e { flex: none; width: calc(var(--st) - 2px); height: calc(var(--st) - 2px); display: grid; place-items: center; font-size: 23px; line-height: 1; }
@@ -162,6 +162,18 @@ main { padding: 24px 0 56px; }
 .dnote .stat:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 @keyframes stat-call { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--warn) 70%, transparent); } 70%, 100% { box-shadow: 0 0 0 9px color-mix(in srgb, var(--warn) 0%, transparent); } }
 @media (prefers-reduced-motion: reduce) { .dnote .stat, .dnote .stat .txt { transition: none; animation: none; } }
+/* the little Santa of the end of year message: he sways and waves while the snow falls */
+.santa { width: 100%; height: 100%; }
+.santa .body { transform-origin: 32px 58px; animation: santa-sway 2.6s ease-in-out infinite; }
+.santa .hand { transform-origin: 48px 47px; animation: santa-wave 1.3s ease-in-out infinite; }
+.santa .snow circle { fill: #fff; animation: santa-snow 3s linear infinite; }
+.santa .snow circle:nth-child(2) { animation-delay: -1.1s; }
+.santa .snow circle:nth-child(3) { animation-delay: -2s; }
+.santa .snow circle:nth-child(4) { animation-delay: -.5s; }
+@keyframes santa-sway { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
+@keyframes santa-wave { 0%, 100% { transform: rotate(-14deg); } 50% { transform: rotate(22deg); } }
+@keyframes santa-snow { from { transform: translateY(-8px); opacity: 0; } 15%, 80% { opacity: .9; } to { transform: translateY(58px); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .santa * { animation: none !important; } }
 .dnote .av { position: absolute; inset: 0; display: block; line-height: 0; border-radius: 50%; }
 .dnote img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; background: var(--surface-2); border: 1px solid var(--line); }
 .dnote .bubble { position: relative; flex: 1; min-width: 0; padding: 14px 18px 16px; background: var(--accent-soft); border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); border-radius: 4px 16px 16px 16px; box-shadow: var(--shadow); }
@@ -703,6 +715,16 @@ function matches(it, s, g) {
 // no overall bar: one figure for the whole game would misread the work done; each category keeps its own bar
 // a short word from the developer, at the top of the home page
 const DEV_STATUS = true;
+const SANTA = `<svg class="santa" viewBox="0 0 64 64" aria-hidden="true">
+<g class="body"><path d="M15 64c1-12 8-18 17-18s16 6 17 18z" fill="#c62f2f"/><path d="M29.500 47h5v17h-5z" fill="#fff"/>
+<circle cx="32" cy="33" r="13" fill="#f2c39b"/>
+<path d="M19 34c0 14 7 21 13 21s13-7 13-21c-3 5-6 4-8 3-2 2-8 2-10 0-2 1-5 2-8-3z" fill="#fff"/>
+<path d="M32 36c-2-3-8-2-9 2 3 2 7 1 9-1 2 2 6 3 9 1-1-4-7-5-9-2z" fill="#eef0f2"/>
+<circle cx="32" cy="34" r="2.800" fill="#e58a7a"/><circle cx="26.500" cy="30" r="1.700" fill="#2b2320"/><circle cx="37.500" cy="30" r="1.700" fill="#2b2320"/>
+<path d="M19 24c1-12 9-18 17-16 8 2 13 8 15 17-4-4-7-5-9-4l3 4z" fill="#c62f2f"/>
+<rect x="17" y="21" width="30" height="7" rx="3.500" fill="#fff"/><circle cx="51" cy="26" r="4.500" fill="#fff"/></g>
+<g class="hand"><path d="M47 50l5-9" stroke="#c62f2f" stroke-width="6" stroke-linecap="round"/><circle cx="53" cy="39" r="4" fill="#2f7d46"/></g>
+<g class="snow"><circle cx="9" cy="6" r="1.600"/><circle cx="55" cy="4" r="1.300"/><circle cx="14" cy="2" r="1.100"/><circle cx="47" cy="8" r="1.500"/></g></svg>`;
 // the photo is as tall as the announcement next to it (and round, so as wide)
 function fitDevPhoto() {
   const w = document.querySelector('.dnote .avwrap'), b = document.querySelector('.dnote .bubble');
@@ -715,7 +737,7 @@ addEventListener('resize', fitDevPhoto);
 if (document.fonts) document.fonts.ready.then(fitDevPhoto);
 function devnote() {
   // status next to the photo, as on GitHub: set DEV_STATUS to false when the development is back to full speed
-  const status = DEV_STATUS ? `<div class="stat" style="--h:${t('statusheight')}px" tabindex="0" role="note" aria-label="${esc(t('statustitle'))}"><span class="e">🎄</span><span class="txt"><b>${esc(t('statustitle'))}</b>${esc(t('statustext'))}</span></div>` : '';
+  const status = DEV_STATUS ? `<div class="stat" style="--h:${t('statusheight')}px" tabindex="0" role="note" aria-label="${esc(t('statustitle'))}"><span class="e">${SANTA}</span><span class="txt"><b>${esc(t('statustitle'))}</b>${esc(t('statustext'))}</span></div>` : '';
   return `<aside class="dnote"><div class="avwrap"><a class="av" href="https://github.com/Apheleos" target="_blank" rel="noopener"><img src="https://avatars.githubusercontent.com/u/25911899?s=240" alt="Apheleos" width="240" height="240"></a>${status}</div>
     <div class="bubble"><div class="who"><a href="https://github.com/Apheleos" target="_blank" rel="noopener">Apheleos</a><span class="role">${esc(t('noterole'))}</span><span class="tag">${esc(t('notelabel'))}</span></div><p>${esc(t('note'))}</p></div></aside>`;
 }

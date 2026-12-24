@@ -200,7 +200,7 @@ main { padding: 24px 0 56px; }
 .hist:hover, .hist:focus-visible { border-color: color-mix(in srgb, var(--accent) 55%, var(--line)); outline: none; }
 .hist:focus-visible { box-shadow: 0 0 0 2px var(--accent); }
 .hmodal { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 20px; background: rgba(5,7,4,.72); backdrop-filter: blur(3px); }
-.hdialog { width: min(960px, 100%); max-height: min(86vh, 820px); display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 24px 60px rgba(0,0,0,.6); overflow: hidden; }
+.hdialog { width: min(1280px, 100%); max-height: min(86vh, 820px); display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 24px 60px rgba(0,0,0,.6); overflow: hidden; }
 .hhead { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; padding: 18px 22px 14px; border-bottom: 1px solid var(--line); }
 .hsub { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent-strong); }
 .hhead h3 { margin: 2px 0 2px; font-size: 20px; }
@@ -215,6 +215,11 @@ main { padding: 24px 0 56px; }
 .hbadge { padding: 4px 14px; border-radius: 999px; font-size: 16px; font-weight: 800; letter-spacing: .01em; color: var(--text); background: var(--surface); border: 1px solid var(--line); }
 .hgroup.latest .hbadge { color: var(--accent-strong); border-color: color-mix(in srgb, var(--accent) 55%, var(--line)); }
 .hsubt { flex: 1; min-width: 0; font-size: 13px; color: var(--muted); }
+.loc { flex: none; display: inline-flex; gap: 6px; font-size: 12.5px; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.loc .a { color: var(--working); }
+.loc .d { color: var(--broken); }
+.hcount .loc, .hn .loc { margin-left: 10px; font-size: inherit; }
+.rstat .loc { font-size: 14px; }
 .hn { flex: none; font-size: 12.5px; font-weight: 600; color: var(--muted); }
 .hgroup ul { list-style: none; margin: 0; padding: 4px 0; }
 .hgroup li { display: grid; grid-template-columns: 96px minmax(0, 1fr) auto; gap: 14px; align-items: center; padding: 10px 16px; }
@@ -226,7 +231,12 @@ main { padding: 24px 0 56px; }
 .hmsg .tag { margin-right: 0; align-self: center; }
 .hmsg a { color: var(--text); text-decoration: none; line-height: 1.45; overflow-wrap: anywhere; }
 .hmsg a:hover { text-decoration: underline; }
-.hmeta { display: flex; align-items: center; gap: 8px; }
+/* lines added, lines removed, ticket and commit: one column each, aligned from a row to the next */
+.hmeta { display: grid; grid-template-columns: 54px 46px 40px 60px; align-items: center; column-gap: 6px; }
+.hmeta .loc { display: contents; }
+.hmeta .loc .a { text-align: right; }
+.hmeta .hiss { grid-column: 3; justify-self: center; }
+.hmeta .hhash { grid-column: 4; }
 .hiss, .hhash { font-size: 12px; text-decoration: none; color: var(--muted); }
 .hiss { padding: 1px 8px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); }
 .hhash { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
@@ -581,7 +591,7 @@ const T = {
     full: 'Fully working', working: 'Working', partial: 'Partially working', progress: 'In progress', broken: 'Not working', untested: 'Untested',
     notelabel: 'Announcement', noterole: 'Developer',
     note: 'Legion is one of the most complete expansions, with an impressive amount of content and many complex systems still to fix. Some features will therefore be postponed to the "release" version: I am focusing first on the basics and the initial content, as it makes little sense to build late content while more fundamental parts are still missing.',
-    history: 'Development history', histlatest: 'Latest fixes', histclose: 'Close', histcommits: n => n + (n > 1 ? ' commits' : ' commit'), histhint: 'Click to see the commits',
+    history: 'Development history', histlatest: 'Latest fixes', histclose: 'Close', loclines: 'Lines added and removed', locword: 'lines', histcommits: n => n + (n > 1 ? ' commits' : ' commit'), histhint: 'Click to see the commits',
     statusheight: 117, statustitle: 'Taking a break', statustext: 'I am taking a little time for myself. I still work on it from time to time, but I am not in continuous development right now.',
     back: '← All categories', results: n => n + (n === 1 ? ' result' : ' results'), none: 'Nothing matches.', page: 'Page', allspecs: 'All specializations',
     versions: 'Versions', latest: 'Latest update', pre: 'Pre-release', ongh: 'View on GitHub', released: d => 'Released ' + d,
@@ -600,7 +610,7 @@ const T = {
     full: 'Entièrement fonctionnel', working: 'Fonctionnel', partial: 'Partiellement fonctionnel', progress: 'En cours', broken: 'Non fonctionnel', untested: 'Non testé',
     notelabel: 'Annonce', noterole: 'Développeur',
     note: 'Legion est l’une des extensions les plus complètes, avec une quantité de contenu impressionnante et beaucoup de systèmes complexes encore à corriger. Certaines fonctionnalités seront donc reportées à la version "release" : je me concentre d’abord sur les bases et le contenu initial, car cela n’aurait pas de sens de coder du contenu tardif alors que des éléments plus fondamentaux ne sont pas encore faits.',
-    history: 'Historique du développement', histlatest: 'Derniers correctifs', histclose: 'Fermer', histcommits: n => n + ' commit' + (n > 1 ? 's' : ''), histhint: 'Cliquer pour voir les commits',
+    history: 'Historique du développement', histlatest: 'Derniers correctifs', histclose: 'Fermer', loclines: 'Lignes ajoutées et supprimées', locword: 'lignes', histcommits: n => n + ' commit' + (n > 1 ? 's' : ''), histhint: 'Cliquer pour voir les commits',
     statusheight: 137, statustitle: 'En pause', statustext: 'Je prends un peu de temps pour moi. Je continue de travailler dessus de temps en temps, mais je ne suis pas en développement continu en ce moment.',
     back: '← Toutes les catégories', results: n => n + ' résultat' + (n > 1 ? 's' : ''), none: 'Aucun résultat.', page: 'Page', allspecs: 'Toutes les spécialisations',
     versions: 'Versions', latest: 'Dernière mise à jour', pre: 'Préversion', ongh: 'Voir sur GitHub', released: d => 'Publiée le ' + d,
@@ -619,7 +629,7 @@ const T = {
     full: '完全正常运行', working: '正常运行', partial: '部分可用', progress: '开发中', broken: '无法使用', untested: '未测试',
     notelabel: '公告', noterole: '开发者',
     note: '军团再临是最完整的资料片之一，内容数量惊人，仍有许多复杂的系统需要修复。因此，部分功能将推迟到“正式发布”版本：我会先专注于基础功能和初始内容，因为在更基础的部分尚未完成时，去开发后期内容是没有意义的。',
-    history: '开发历史', histlatest: '最新修复', histclose: '关闭', histcommits: n => n + ' 个提交', histhint: '点击查看提交',
+    history: '开发历史', histlatest: '最新修复', histclose: '关闭', loclines: '新增和删除的行数', locword: '行', histcommits: n => n + ' 个提交', histhint: '点击查看提交',
     statusheight: 97, statustitle: '暂时休息', statustext: '我正在给自己留一点时间。我仍会时不时地继续开发，但目前没有持续投入。',
     back: '← 所有分类', results: n => n + ' 条结果', none: '没有匹配的结果。', page: '页', allspecs: '所有专精',
     versions: '版本', latest: '最新更新', pre: '预发布版', ongh: '在 GitHub 上查看', released: d => '发布于 ' + d,
@@ -637,7 +647,7 @@ const store = {
 };
 let lang = new URLSearchParams(location.search).get('lang') || store.get('lang') || ((l => l.startsWith('fr') ? 'fr' : l.startsWith('zh') ? 'zh' : 'en')((navigator.language || 'en').toLowerCase()));
 if (!T[lang]) lang = 'en';
-let data, releases, commitLog = {}, upcoming = null, info = null, infoFailed = false, timeline = null, timelineFailed = false, releasesFailed = false;
+let data, releases, locStats = null, commitLog = {}, upcoming = null, info = null, infoFailed = false, timeline = null, timelineFailed = false, releasesFailed = false;
 const active = new Set();
 const rendered = new Map();
 
@@ -1010,13 +1020,15 @@ function updates(tag) {
       ${i === 0 ? `<span class="latest">${t('latest')}</span>` : ''}<b>${esc(x.tag)}</b><span>${fmtDate(x.date)}</span></button>`).join('');
   const chips = [['fix', st.fix, 'fixes'], ['change', st.change, 'changes'], ['crash', st.crash, 'crashes'], ['leak', st.leak, 'leaks']]
     .filter(c => c[1]).map(([k, n, l]) => `<span class="rstat"><span class="tag ${k}" style="margin:0">${k === 'leak' ? 'leak' : k}</span><b>${n}</b> ${T[lang][l](n)}</span>`).join('');
+  const work = locStats && locStats[dev ? '' : r.tag];
+  const worked = work ? `<span class="rstat"><b>${work[0].toLocaleString(locale())}</b> commits</span><span class="rstat">${locBadge(work[1], work[2])} ${t('locword')}</span>` : '';
   const badge = dev ? '' : r.prerelease ? `<span class="pre">${t('pre')}</span>` : '';
   const meta = dev ? `<span>${T[lang].devupdated(fmtDate(r.date))}</span>`
     : `<span>${T[lang].released(fmtDate(r.date))}</span><a class="gh" href="${esc(r.url)}" target="_blank" rel="noopener">${t('ongh')} ↗</a>`;
   return `<div class="updates"><aside class="versions"><div class="vtitle">${t('versions')}</div>${list}</aside>
     <article class="release">${r.banner ? `<div class="banner${r.small_banner ? ' small' : ''}"><img src="${esc(r.banner)}" alt="${dev ? esc(tr(r, 'title')) : 'Version ' + esc(r.tag)}"></div>` : ''}
     ${r.art ? `<div class="rart"><img src="${esc(r.art)}" alt=""><div class="rart-txt">` : ''}<div class="rhead"><div class="rtitle"><h2 class="gradient-title">${dev ? esc(tr(r, 'title')) : 'Version ' + esc(r.tag)}</h2>${badge}</div><div class="meta">${meta}</div></div>
-    ${chips ? `<div class="rstats">${chips}</div>` : ''}${dev ? `<p class="devnote">${t('devnote')}</p>` : ''}${r.art ? '</div></div>' : ''}<div class="md">${renderMarkdown(r)}</div></article></div>`;
+    ${chips || worked ? `<div class="rstats">${chips}${worked}</div>` : ''}${dev ? `<p class="devnote">${t('devnote')}</p>` : ''}${r.art ? '</div></div>' : ''}<div class="md">${renderMarkdown(r)}</div></article></div>`;
 }
 
 /* ---------- information: what differs from retail, and why ---------- */
@@ -1114,6 +1126,10 @@ document.addEventListener('click', e => {
     toTop();
   }
 });
+// lines added and removed, as on GitHub
+const locale = () => lang === 'zh' ? 'zh-CN' : lang === 'fr' ? 'fr-FR' : 'en-GB';
+const locBadge = (a, d) => `<span class="loc" title="${esc(t('loclines'))}"><span class="a">+${a.toLocaleString(locale())}</span><span class="d">−${d.toLocaleString(locale())}</span></span>`;
+const locSum = rows => rows.some(r => r.length > 5) ? locBadge(rows.reduce((n, r) => n + (r[5] || 0), 0), rows.reduce((n, r) => n + (r[6] || 0), 0)) : '';
 function openHistory(name) {
   const rows = commitLog[name]; if (!rows) return;
   let label = name;
@@ -1126,21 +1142,21 @@ function openHistory(name) {
   const groups = [];
   for (const row of rows) { const r = row[3]; let g = groups.find(x => x.r === r); if (!g) groups.push(g = { r, rows: [] }); g.rows.push(row); }
   const shortDate = d => new Date(d + 'T12:00:00').toLocaleDateString(lang === 'zh' ? 'zh-CN' : lang === 'fr' ? 'fr-FR' : 'en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
-  const commitRow = ([h, d, m, , k]) => {
+  const commitRow = ([h, d, m, , k, add, del]) => {
     const iss = m.match(/\s*\(#(\d+)\)\s*$/), text = iss ? m.slice(0, iss.index) : m;
     const sc = text.match(/^([A-Za-z][A-Za-z0-9 /&.+-]{1,36}):\s+(.*)$/);
     return `<li><time datetime="${esc(d)}" title="${esc(fmt(d))}">${esc(shortDate(d))}</time>
       <div class="hmsg"><span class="tag ${k || 'fix'}">${{ crash: 'Crash', change: 'Change', other: 'Other' }[k] || 'Fix'}</span>${sc ? `<span class="hscope">${esc(sc[1])}:</span>` : ''}<a href="https://github.com/Titans-Project/LegionCore-Reforged/commit/${esc(h)}" target="_blank" rel="noopener">${esc(sc ? sc[2] : text)}</a></div>
-      <div class="hmeta">${iss ? `<a class="hiss" href="https://github.com/Titans-Project/LegionCore-Reforged/issues/${iss[1]}" target="_blank" rel="noopener">#${iss[1]}</a>` : ''}<a class="hhash" href="https://github.com/Titans-Project/LegionCore-Reforged/commit/${esc(h)}" target="_blank" rel="noopener">${esc(h)}</a></div></li>`;
+      <div class="hmeta">${add == null ? '' : locBadge(add, del)}${iss ? `<a class="hiss" href="https://github.com/Titans-Project/LegionCore-Reforged/issues/${iss[1]}" target="_blank" rel="noopener">#${iss[1]}</a>` : ''}<a class="hhash" href="https://github.com/Titans-Project/LegionCore-Reforged/commit/${esc(h)}" target="_blank" rel="noopener">${esc(h)}</a></div></li>`;
   };
   const list = groups.map(g => {
     const rel = g.r && (releases || []).find(x => x.tag === g.r);
     const sub = g.r ? (rel ? T[lang].released(fmt(rel.date)) : '') : '';
-    return `<section class="hgroup${g.r ? '' : ' latest'}"><header><div class="hbadge">${esc(g.r || t('histlatest'))}</div><div class="hsubt">${esc(sub)}</div><div class="hn">${t('histcommits')(g.rows.length)}</div></header><ul>${g.rows.map(commitRow).join('')}</ul></section>`;
+    return `<section class="hgroup${g.r ? '' : ' latest'}"><header><div class="hbadge">${esc(g.r || t('histlatest'))}</div><div class="hsubt">${esc(sub)}</div><div class="hn">${t('histcommits')(g.rows.length)}${locSum(g.rows)}</div></header><ul>${g.rows.map(commitRow).join('')}</ul></section>`;
   }).join('');
   const box = document.createElement('div');
   box.className = 'hmodal';
-  box.innerHTML = `<div class="hdialog" role="dialog" aria-modal="true" aria-label="${esc(t('history'))}"><div class="hhead"><div><div class="hsub">${esc(t('history'))}</div><h3>${esc(label)}</h3><div class="hcount">${t('histcommits')(rows.length)}</div></div><button type="button" class="hclose" aria-label="${esc(t('histclose'))}">×</button></div><div class="hbody">${list}</div></div>`;
+  box.innerHTML = `<div class="hdialog" role="dialog" aria-modal="true" aria-label="${esc(t('history'))}"><div class="hhead"><div><div class="hsub">${esc(t('history'))}</div><h3>${esc(label)}</h3><div class="hcount">${t('histcommits')(rows.length)}${locSum(rows)}</div></div><button type="button" class="hclose" aria-label="${esc(t('histclose'))}">×</button></div><div class="hbody">${list}</div></div>`;
   document.body.appendChild(box);
   document.body.style.overflow = 'hidden';
   box.querySelector('.hclose').focus();
@@ -1164,6 +1180,7 @@ render();
 fetch('status.json', { cache: 'no-cache' }).then(r => r.json()).then(d => { data = d; render(); })
   .catch(() => { document.getElementById('main').innerHTML = '<p class="empty">status.json ?</p>'; });
 fetch('history.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).then(d => { commitLog = d; render(); }).catch(() => {});
+fetch('stats.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => { locStats = d; render(); }).catch(() => {});
 fetch('info.json', { cache: 'no-cache' }).then(r => r.json()).then(d => { info = d; render(); }).catch(() => { infoFailed = true; render(); });
 fetch('timeline.json', { cache: 'no-cache' }).then(r => r.json()).then(d => { timeline = d; render(); }).catch(() => { timelineFailed = true; render(); });
 fetch('upcoming.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => { upcoming = d; if (releases) render(); }).catch(() => {});
